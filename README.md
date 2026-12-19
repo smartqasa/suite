@@ -1,12 +1,12 @@
 # SmartQasa Suite
 
-SmartQasa Suite brings Dash, HA Utilities, Blueprints, Essentials, and Scene Plus together in one proprietary app for Home Assistant OS.
+**AMD64 preview for Home Assistant OS**
 
-**Private preview for authorized AMD64 systems.** This catalog lists the app publicly. Installing it requires separate access to the private image.
+SmartQasa Suite brings Dash, HA Utilities, Blueprints, Essentials and Scene Plus together in one proprietary app. Home Assistant downloads the public image without registry credentials.
 
 ## Add the repository
 
-Sign in to Home Assistant as an administrator. Use the button below to open the repository dialog, then select **Add**.
+Open the repository dialog in Home Assistant, then select **Add**.
 
 [![Add the SmartQasa Suite repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fsmartqasa%2Fsuite)
 
@@ -18,7 +18,6 @@ Sign in to Home Assistant as an administrator. Use the button below to open the 
 
 ## Install SmartQasa Suite
 
-1. Confirm your SmartQasa installer has set up private registry access for this system.
-2. Find **SmartQasa Suite** in **Settings → Apps → Install app**. Choose the entry from this repository.
-3. Select **Install**. The app stays stopped and Start on boot is off.
-4. Read the **Documentation** tab before selecting **Start**. The first start previews changes by default. Review the app log with your installer before applying them.
+1. Go to **Settings → Apps → Install app** and choose **SmartQasa Suite** from this repository.
+2. Select **Install**. The app stays stopped with **Start on boot** off.
+3. Read the [first-start guide](smartqasa_suite/DOCS.md). Leave `dry_run` on, select **Start** and review the proposed changes in **Log**.

@@ -1,24 +1,24 @@
 # SmartQasa Suite
 
-This preview supports authorized Home Assistant OS systems on AMD64.
-A SmartQasa installer must arrange registry access before installation.
-Never enter registry credentials in Suite options.
+This preview supports Home Assistant OS on AMD64. Installation downloads the
+public image without registry credentials and leaves the app stopped.
 
-## First start
+## Preview changes
 
-Installing the app leaves it stopped. Keep **Dry run** on and
-**Migrate existing** off for your first start. Select **Start**, then
-review the **Log** tab. The preview checks files without changing
-Home Assistant configuration or restarting Core.
+Keep `dry_run` on and `migrate_existing` off. Select **Start**, then open
+**Log**. The preview checks files without changing Home Assistant configuration
+or restarting Core. It does not validate secrets or run automations.
 
-If the log reports a conflict, keep the existing files and review them
-with your installer. Files from a previous installation can remain after
-uninstalling an app. Avoid running two installers together.
+## Apply changes
 
-## Before applying changes
+1. Make a full Home Assistant backup. Resolve any conflicts reported in the
+   log. Earlier installations can leave files behind. Avoid running two
+   installers together.
+2. Set `smartqasa_system_pin` and `monitor_auth_token` in Home Assistant
+   secrets. Review device automations and the system health and Watchman
+   reports sent to SmartQasa monitoring.
+3. Turn off `dry_run`, save and restart Suite. This can change configuration
+   files and restart Home Assistant Core. Check **Log** for `installed` or
+   `current`.
 
-Make a full Home Assistant backup. Have your installer verify the site
-configuration, required secrets, monitoring and device automations.
-Turning off **Dry run** and restarting Suite can change files and restart
-Home Assistant Core. Updating a running app can start the new version
-immediately.
+Updating a running app can start the new version immediately.
