@@ -14,9 +14,9 @@ use. With either setting, Suite includes Dash, HA Utilities, Blueprints,
 Essentials and Scene Plus. The setting has no effect on licensing,
 authentication, permissions or network activity.
 
-## Configuration in 0.1.4
+## Configuration in 0.1.5
 
-Suite now places the UI automation, scene and script includes and Wake on
+Suite places the UI automation, scene and script includes and Wake on
 LAN in Home Assistant's main `configuration.yaml`. Managed upgrades preserve
 compatible site entries and keep existing UI files in place. Review any
 populated file reported as unreferenced before enabling it.
@@ -34,9 +34,10 @@ changes at those paths.
 
 1. Make a full Home Assistant backup. Resolve any conflicts reported in the
    log. Avoid running two installers together.
-2. Set `smartqasa_system_pin` and `monitor_auth_token` in Home Assistant
-   secrets. Review device automations and the system health and Watchman
-   reports sent to SmartQasa monitoring.
+2. Set `monitor_auth_token` in Home Assistant secrets. Review device automations
+   and the system health and Watchman reports sent to SmartQasa monitoring.
+   Suite needs no PIN to install. Home Assistant restores the existing System
+   PIN helper when available. Legacy Admin Mode requires both PIN helpers.
 3. Turn off `dry_run`, save and restart Suite. This can change configuration
    files and restart Home Assistant Core. Check **Log** for `installed` or
    `current`.
