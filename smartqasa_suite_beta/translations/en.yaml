@@ -1,0 +1,9 @@
+configuration:
+  full_install:
+    name: Full install
+    description: Reserved for future use. Both settings install the same five components
+      and all nine packages.
+  recovery_id:
+    name: Recovery ID
+    description: Use the recovery ID from the Suite log only when retrying or recovering
+      an installation.
