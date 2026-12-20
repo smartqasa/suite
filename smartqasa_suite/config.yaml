@@ -1,12 +1,13 @@
 name: SmartQasa Suite
 slug: smartqasa_suite
-version: 0.1.5
+version: 0.1.9
 description: SmartQasa Dash, HA Utilities, Blueprints, Essentials and Scene Plus for
-  AMD64. No registry login required.
+  Home Assistant.
 url: https://github.com/smartqasa/suite
 image: ghcr.io/smartqasa/suite
 arch:
 - amd64
+- aarch64
 startup: application
 boot: manual
 init: true
@@ -17,9 +18,7 @@ hassio_api: true
 hassio_role: homeassistant
 homeassistant_api: true
 options:
-  dry_run: true
   full_install: false
 schema:
-  dry_run: bool
   full_install: bool
   recovery_id: str?

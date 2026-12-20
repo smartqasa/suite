@@ -1,45 +1,29 @@
 # SmartQasa Suite
 
-This preview supports Home Assistant OS on AMD64. Installation downloads the
-public image without registry credentials and leaves the app stopped.
+SmartQasa Suite runs on Home Assistant OS on AMD64 and ARM64. Choose one Suite channel per system. Stable and Beta use the same files.
 
-## Preview changes
+## Upgrading from 0.1.5
 
-`dry_run` is on by default. Select **Start**, then open **Log**.
-The preview checks files without changing Home Assistant configuration
-or restarting Core. It does not validate secrets or run automations.
+**Dry run has been removed.** Updating a running app starts 0.1.9 immediately, even if Dry run was enabled. Suite can replace local edits and restart Home Assistant Core. To choose when to apply changes, stop Suite before updating and select **Start** when ready.
 
-**Full install** (`full_install`) defaults to off and is reserved for future
-use. With either setting, Suite includes Dash, HA Utilities, Blueprints,
-Essentials and Scene Plus. The setting has no effect on licensing,
-authentication, permissions or network activity.
+## Before starting or updating
 
-## Configuration in 0.1.5
+1. Make a full Home Assistant backup including configuration and app data. Keep customizations outside the files Suite ships. Suite backs up and replaces those files, including locally edited copies. It preserves your Dash layout and site automations, scripts and scenes.
+2. Set `monitor_auth_token` in Home Assistant secrets. Review the device automations and the system health and Watchman reports sent to SmartQasa monitoring. Installation requires no system PIN.
+3. Remove any calls to the old component update actions from your own automations. Use **Settings → Updates** for Suite releases. Backups, Core restarts, host reboots and tablet maintenance remain available.
 
-Suite places the UI automation, scene and script includes and Wake on
-LAN in Home Assistant's main `configuration.yaml`. Managed upgrades preserve
-compatible site entries and keep existing UI files in place. Review any
-populated file reported as unreferenced before enabling it.
+## Install and verify
 
-Only applying changes creates the nine YAML files in
-`/config/smartqasa/packages/`. On a fresh site the installer adds
-`packages: !include_dir_named smartqasa/packages` under `homeassistant`.
-Keep any existing site packages registered.
+1. Select **Install**. Home Assistant downloads the matching image and leaves the app stopped.
+2. Select **Start**. Suite checks and applies changes immediately. It can register packages in `configuration.yaml` and restart Home Assistant Core.
+3. Open **Log** and look for `installed` or `current` to confirm setup finished.
 
-On first install, Suite automatically recognizes identical files and
-reviewed versions from earlier releases. It stops if it finds unrecognized
-changes at those paths.
+**Full install** is reserved for future use. Both settings include all five components and the nine YAML files in `/config/smartqasa/packages/`.
 
-## Apply changes
+## Updates and repairs
 
-1. Make a full Home Assistant backup. Resolve any conflicts reported in the
-   log. Avoid running two installers together.
-2. Set `monitor_auth_token` in Home Assistant secrets. Review device automations
-   and the system health and Watchman reports sent to SmartQasa monitoring.
-   Suite needs no PIN to install. Home Assistant restores the existing System
-   PIN helper when available. Legacy Admin Mode requires both PIN helpers.
-3. Turn off `dry_run`, save and restart Suite. This can change configuration
-   files and restart Home Assistant Core. Check **Log** for `installed` or
-   `current`.
+Suite 0.1.9 backs up and removes recognized `managed.json` records, unmodified copies of the old HA Utilities updater and the discontinued `smartqasa.jpg` at current and former SmartQasa media paths. This includes custom copies of that image. Fully still uses `wallpaper.jpg` and the same screensaver URL.
 
-Updating a running app starts the new version with your saved `dry_run` setting.
+Restart Suite to restore missing Suite files. Dash changes request a browser refresh. Backend changes trigger a configuration check and can restart Core.
+
+If the installer rolls back, fix the issue shown in **Log**. To retry the same release, enter the logged **Recovery ID**, restart Suite and clear the option after a successful install.

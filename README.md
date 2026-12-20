@@ -17,6 +17,6 @@ Choose one app per Home Assistant system. Both use the same SmartQasa files and 
 
 1. Use the button above or open **Settings → Apps → Install app → ⋮ → Repositories → Add** and enter `https://github.com/smartqasa/suite`.
 2. Choose your channel in the App Store and select **Install**. The app stays stopped. No GitHub sign-in is needed.
-3. Read the app’s **Documentation** before selecting **Start**. Starting Beta backs up and replaces files at Suite’s installation paths, including local edits, and can restart Home Assistant Core.
+3. Read the app’s **Documentation** before selecting **Start**. Starting Suite backs up and replaces files at Suite’s installation paths, including local edits, and can restart Home Assistant Core.
 
-Use **Settings → Updates** to update the installed channel. Stable supports Home Assistant OS on 64-bit Intel and AMD systems. Beta also supports 64-bit ARM systems, including Home Assistant Green, Yellow and Blue, Raspberry Pi 4 and 5, and ODROID-N2+. Home Assistant selects the matching download automatically.
+Use **Settings → Updates** to update the installed channel. Both channels support Home Assistant OS on 64-bit Intel, AMD and ARM systems, including Home Assistant Green, Yellow and Blue, Raspberry Pi 4 and 5, and ODROID-N2+. Home Assistant selects the matching download automatically.
