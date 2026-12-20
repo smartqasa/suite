@@ -1,3 +1,13 @@
+## 0.1.15
+
+- Open **More → Phases & Modes** in Dash to add, rename, reorder or remove site phases and modes. Renaming a phase keeps its weekly times.
+- The Administration popup now labels the PIN section **Admin Mode**.
+- Essentials scripts and automations now use the `smartqasa_` prefix. Dash, monitoring blueprints and the phase scheduler use the new names.
+
+**Before updating**, back up Home Assistant and Suite. Review site-specific references such as `script.system_run_phase` and change them to `script.smartqasa_run_phase` when upgrading. Suite logs old references it finds in active site YAML and Dash layouts. It leaves those files untouched. See the **Documentation** tab for details.
+
+Includes Dash 7.0.3-beta.8. Updating from 0.1.14 restarts Home Assistant Core and refreshes Dash.
+
 ## 0.1.14
 
 - Suite now installs, updates and repairs Lucide Icons automatically alongside HA Utilities and Scene Plus.

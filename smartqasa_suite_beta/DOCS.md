@@ -15,6 +15,20 @@ From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Hom
 
 **Full install** is reserved for future use. Both settings include the same nine YAML packages under `/config/smartqasa/packages/`.
 
+## Upgrading to 0.1.15
+
+The 11 Essentials scripts and 10 automations now use `smartqasa_` in place of `system_`. For example, `script.system_run_phase` becomes `script.smartqasa_run_phase` and `automation.system_startup_actions` becomes `automation.smartqasa_startup_actions`. Helper IDs stay the same.
+
+1. Back up Home Assistant and the Suite app. Check your scripts, automations, dashboards and external routines for references to Essentials.
+2. Update those references when you upgrade. Change only the IDs that belong to Essentials. Suite reports literal references it finds in active site YAML and the Dash layout in the app log. Check templates that build names dynamically and external clients separately.
+3. After the restart, check your schedule and any customized script settings or voice assistant exposure. The scheduler regenerates its trigger automatically.
+
+## Phases & Modes
+
+Open **More → Phases & Modes** as a Home Assistant administrator or with Admin Mode active. Edit the lists, choose **Save** and confirm any renames or removals. To remove the current phase or mode, select another one on Home first.
+
+A renamed phase keeps its weekly times. A new phase starts with all days skipped. Removing a phase removes its weekly schedule. Review any site routines that refer to a previous name.
+
 ## Admin PIN in Beta 0.1.12
 
 Dash uses one private Admin PIN per site. Home Assistant stores a salted hash and verifies the PIN locally.
