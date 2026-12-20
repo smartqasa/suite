@@ -19,4 +19,4 @@ Choose one app per Home Assistant system. Both use the same SmartQasa files and 
 2. Choose your channel in the App Store and select **Install**. The app stays stopped. No GitHub sign-in is needed.
 3. Read the app’s **Documentation** before selecting **Start**. Starting Beta applies changes immediately and can restart Home Assistant Core.
 
-Use **Settings → Updates** to update the installed channel. Both currently support Home Assistant OS on 64-bit Intel and AMD systems.
+Use **Settings → Updates** to update the installed channel. Stable supports Home Assistant OS on 64-bit Intel and AMD systems. Beta also supports 64-bit ARM systems, including Home Assistant Green, Yellow and Blue, Raspberry Pi 4 and 5, and ODROID-N2+. Home Assistant selects the matching download automatically.

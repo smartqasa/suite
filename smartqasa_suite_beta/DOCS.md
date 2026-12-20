@@ -2,6 +2,10 @@
 
 Use Beta to try changes before they reach the stable release. Choose one Suite channel per system. Beta uses the same files as Stable and cannot take over an existing Stable installation.
 
+## Supported systems
+
+From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Home Assistant selects the correct image when you install or update the app.
+
 ## First start
 
 1. Back up the Home Assistant configuration and app data.
