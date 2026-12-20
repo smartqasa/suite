@@ -19,9 +19,7 @@ From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Hom
 
 Dash uses one private Admin PIN per site. Home Assistant stores a salted hash and verifies the PIN locally.
 
-**Before updating**, check whether any older dashboards or custom automations depend on the PIN helpers or the Admin Mode switch. Suite retires those helpers and their automations. The update keeps an existing private PIN. It leaves site-owned settings, history and backups in place.
-
-**To set up Admin Mode**, sign in to Dash over HTTPS as a Home Assistant administrator. Open **More → Administration → Set Admin PIN** and enter a new 6–32 digit PIN twice. Choose a fresh code because older values may remain in history or backups. If you forget the PIN, use **Change Admin PIN** to replace it. Only a Home Assistant administrator can do this.
+Only a Home Assistant administrator can set or change the PIN, even while Admin Mode is active. Sign in to Dash over HTTPS and open **More → Administration**. Select **Set Admin PIN** or **Change Admin PIN** and enter the new PIN twice. Use 6–32 digits.
 
 **More → Activate Admin Mode** unlocks Administration for one hour on all signed-in Dash displays at the site. Select **Terminate Admin Mode** to end it early. Changing the PIN or restarting Core also ends the session for everyone.
 
