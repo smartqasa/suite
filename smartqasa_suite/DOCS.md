@@ -2,15 +2,17 @@
 
 SmartQasa Suite runs on Home Assistant OS on AMD64 and ARM64. Choose one Suite channel per system. Stable and Beta use the same files.
 
-## Upgrading from 0.1.5
+## Updating to 0.1.13
 
-**Dry run has been removed.** Updating a running app starts 0.1.9 immediately, even if Dry run was enabled. Suite can replace local edits and restart Home Assistant Core. To choose when to apply changes, stop Suite before updating and select **Start** when ready.
+**Plan for a Home Assistant Core restart and a Dash refresh when updating from 0.1.9.** Use **Settings → Updates**. Updating a running app applies changes immediately. To choose when the restart happens, stop Suite before updating and select **Start** when ready.
+
+If you are upgrading from 0.1.5, Suite applies changes even if you previously enabled **Dry run**. That option has been removed.
 
 ## Before starting or updating
 
-1. Make a full Home Assistant backup including configuration and app data. Keep customizations outside the files Suite ships. Suite backs up and replaces those files, including locally edited copies. It preserves your Dash layout and site automations, scripts and scenes.
-2. Set `monitor_auth_token` in Home Assistant secrets. Review the device automations and the system health and Watchman reports sent to SmartQasa monitoring. Installation requires no system PIN.
-3. Remove any calls to the old component update actions from your own automations. Use **Settings → Updates** for Suite releases. Backups, Core restarts, host reboots and tablet maintenance remain available.
+1. Make a full Home Assistant backup including configuration and app data. Keep customizations outside the files Suite ships. Suite backs up and replaces those files, including locally edited copies. It preserves your Dash layout and site automations, scripts and scenes. Lucide Icons follows the separate settings below.
+2. Set `monitor_auth_token` in Home Assistant secrets. Review the device automations and the system health and Watchman reports sent to SmartQasa monitoring.
+3. Remove any calls to the old component update actions from your own automations. Backups, Core restarts, host reboots and tablet maintenance remain available.
 
 ## Install and verify
 
@@ -18,11 +20,35 @@ SmartQasa Suite runs on Home Assistant OS on AMD64 and ARM64. Choose one Suite c
 2. Select **Start**. Suite checks and applies changes immediately. It can register packages in `configuration.yaml` and restart Home Assistant Core.
 3. Open **Log** and look for `installed` or `current` to confirm setup finished.
 
-**Full install** is reserved for future use. Both settings include all five components and the nine YAML files in `/config/smartqasa/packages/`.
+**Full install** is reserved for future use. Both settings include the same nine YAML packages under `/config/smartqasa/packages/`. The separate **Lucide Icons** setting controls the icon picker.
+
+## Admin PIN
+
+Dash uses one private Admin PIN per site. Home Assistant stores a salted hash and verifies the PIN locally.
+
+Only a Home Assistant administrator can set or change the PIN, even while Admin Mode is active. Sign in to Dash over HTTPS and open **More → Administration**. Select **Set Admin PIN** or **Change Admin PIN** and enter the new PIN twice. Use 6–32 digits.
+
+**More → Activate Admin Mode** unlocks Administration for one hour on all signed-in Dash displays at the site. Select **Terminate Admin Mode** to end it early. Changing the PIN or restarting Core also ends the session for everyone.
+
+Admin Mode stays off until a PIN is set. If the site explicitly sets `dash_pin: false` in HA Utilities, PIN access remains disabled.
+
+## Lucide Icons
+
+Suite includes 2,458 searchable icons for Home Assistant. Dash also has its own built-in icons.
+
+| Lucide Icons setting | What Suite does |
+| --- | --- |
+| **Auto** (default) | Installs the picker if missing and updates copies managed by Suite. Leaves an existing external installation alone. |
+| **Adopt** | Takes over a complete, matching SmartQasa copy. Use this only after ending management by another installer. Return to **Auto** after adoption. |
+| **Preserve** | Leaves all picker files in place and stops managing them. Also skips installing the picker on a new system. |
+
+Check `lucide_icons` in the app log. `managed` means Suite handles updates. `adoption_available` means an existing copy matches. `external` and `preserved` mean Suite left it alone.
+
+If the log indicates setup is needed, add **Lucide Icons** once under **Settings → Devices & services → Add integration**. Keep an existing entry. Reload the browser and search for `lucide:sofa` in Home Assistant’s icon picker.
 
 ## Updates and repairs
 
-Suite 0.1.9 backs up and removes recognized `managed.json` records, unmodified copies of the old HA Utilities updater and the discontinued `smartqasa.jpg` at current and former SmartQasa media paths. This includes custom copies of that image. Fully still uses `wallpaper.jpg` and the same screensaver URL.
+Suite backs up and removes recognized `managed.json` records, unmodified copies of the old HA Utilities updater and the discontinued `smartqasa.jpg` at current and former SmartQasa media paths. This includes custom copies of that image. Fully still uses `wallpaper.jpg` and the same screensaver URL.
 
 Restart Suite to restore missing Suite files. Dash changes request a browser refresh. Backend changes trigger a configuration check and can restart Core.
 
