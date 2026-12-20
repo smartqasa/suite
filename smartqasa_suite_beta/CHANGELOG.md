@@ -1,3 +1,10 @@
+## 0.1.13
+
+- On phones, Dash now shows slightly smaller Area titles on Home and in rooms.
+- Control tile labels on phones use the same font and size as Device tile labels. Tablet layouts are unchanged.
+
+Includes Dash 7.0.3-beta.7. Updating from 0.1.12 requests a browser refresh.
+
 ## 0.1.12
 
 - Dash now uses one private Admin PIN per site. Home Assistant verifies the PIN and stores only a salted hash.
