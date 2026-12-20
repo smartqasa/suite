@@ -1,6 +1,6 @@
 # SmartQasa Suite (BETA)
 
-Use Beta to try changes before they reach the stable release. Choose one Suite channel per system. Beta uses the same files as Stable and cannot take over an existing Stable installation.
+Use Beta to try changes before they reach the stable release. Choose one Suite channel per system. Beta uses the same files as Stable. Stop Stable before starting Beta and keep only one installer running.
 
 ## Supported systems
 
@@ -19,6 +19,8 @@ From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Hom
 
 Choose **Settings → Updates** to install a new Beta release. Updating a running app starts the new version automatically. For a stopped app, select **Start** after updating.
 
-Restarting Beta restores missing Suite files when the installation records match. Repairing Dash requests a browser refresh. Repairing backend files requires a configuration check and can restart Core. Suite stops if it finds conflicting edits. Restore missing site configuration or layouts from your backup.
+**Starting with 0.1.8, Beta backs up and replaces edited files at the paths it ships.** This also works with files from a previous installation, even if the app data is gone. Keep customizations outside these paths. Your existing Dash layout, site automations, scripts and scenes stay in place.
+
+A restart restores missing Suite files. Changes to Dash request a browser refresh. Backend changes trigger a configuration check and can restart Core. Let the installer finish before editing the same files.
 
 If installation rolls back, review the cause in **Log**. To retry the same build after fixing the issue, enter the logged **Recovery ID**, restart Beta, then clear that option after success.
