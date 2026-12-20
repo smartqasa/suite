@@ -1,3 +1,12 @@
+## 0.1.16
+
+- Suite now updates references to the 11 Essentials scripts and 10 automations renamed in 0.1.15. It checks active site YAML, included files and the Dash layout.
+- Suite backs up each file it changes. The `reference_files` count in the app log shows how many files changed. If a rename would create duplicate keys or conflicting Dash scene buttons, Suite stops before writing.
+
+**Before updating**, back up Home Assistant and the Suite app. Check external routines, dashboards stored by Home Assistant and templates that build entity IDs from separate strings. See the **Documentation** tab for details.
+
+Includes Dash 7.0.3-beta.8. Updating from 0.1.15 restarts Core if site YAML changes. A Dash layout change requests a browser refresh.
+
 ## 0.1.15
 
 - Open **More → Phases & Modes** in Dash to add, rename, reorder or remove site phases and modes. Renaming a phase keeps its weekly times.

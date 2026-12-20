@@ -15,13 +15,16 @@ From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Hom
 
 **Full install** is reserved for future use. Both settings include the same nine YAML packages under `/config/smartqasa/packages/`.
 
-## Upgrading to 0.1.15
+## Upgrading to 0.1.16
 
-The 11 Essentials scripts and 10 automations now use `smartqasa_` in place of `system_`. For example, `script.system_run_phase` becomes `script.smartqasa_run_phase` and `automation.system_startup_actions` becomes `automation.smartqasa_startup_actions`. Helper IDs stay the same.
+Suite automatically updates references to the 11 Essentials scripts and 10 automations renamed in 0.1.15. For example, `script.system_run_phase` becomes `script.smartqasa_run_phase` and `automation.system_startup_actions` becomes `automation.smartqasa_startup_actions`. Helper IDs stay the same.
 
-1. Back up Home Assistant and the Suite app. Check your scripts, automations, dashboards and external routines for references to Essentials.
-2. Update those references when you upgrade. Change only the IDs that belong to Essentials. Suite reports literal references it finds in active site YAML and the Dash layout in the app log. Check templates that build names dynamically and external clients separately.
-3. After the restart, check your schedule and any customized script settings or voice assistant exposure. The scheduler regenerates its trigger automatically.
+1. Back up Home Assistant and the Suite app before updating.
+2. Update Beta and start it if it was stopped. Suite checks active site YAML, including UI automations, scripts, scenes, packages and their includes. It also checks `/config/smartqasa/frontend/dash.json`, including scene buttons and their order.
+3. Open **Log**. When Suite updates references, `reference_files` shows how many files it changed. Suite backs up the originals before writing. You can continue editing these files after the update. If you see a duplicate key or a conflicting scene button, resolve the duplicate and start Beta again.
+4. Check your schedule, customized scripts and voice assistant routines. Update references separately in external clients, dashboards stored by Home Assistant, inactive files and templates that construct entity IDs from separate strings.
+
+Suite checks the Home Assistant configuration and restarts Core when it changes YAML. If only the Dash layout changes, Suite requests a browser refresh.
 
 ## Phases & Modes
 
