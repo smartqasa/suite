@@ -1,6 +1,8 @@
-# SmartQasa Suite (BETA)
+# SmartQasa Suite Pro Beta
 
-Beta previews the complete Pro edition. Version 0.1.18 uses the same full image as Pro. Later previews may include changes still under test.
+This is the full Pro preview, previously named **SmartQasa Suite (BETA)**. Its Home Assistant identity remains `smartqasa_suite_beta`. Existing beta installations continue on the same Pro channel. No reinstall is needed for this name change.
+
+Use this app to test managed features before they reach **SmartQasa Suite Pro**. The separate **SmartQasa Suite Beta** previews Community. Choose one app per system.
 
 ## Before starting
 

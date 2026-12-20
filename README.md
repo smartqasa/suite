@@ -1,14 +1,25 @@
 # SmartQasa Suite
 
-Choose one app for your Home Assistant OS system. Each includes Dash and its layout editor, HA Utilities, Essentials, Blueprints, Scene Plus and Lucide Icons. All three support AMD64 and ARM64.
+Choose **one app per Home Assistant OS system**. Each app includes Dash and its layout editor, HA Utilities, Essentials, Blueprints, Scene Plus and Lucide Icons. All four support AMD64 and ARM64.
 
-| App | What you get |
-| --- | --- |
-| [SmartQasa Suite](smartqasa_suite/DOCS.md) | Community edition. Run your own phases, modes, schedules and local alerts. Home Assistant handles history, backups and system maintenance. |
-| [SmartQasa Suite Pro](smartqasa_suite_pro/DOCS.md) | The full managed edition with scheduled backups, monitoring, recorder policy, tablet provisioning and site controls. Review the required configuration before starting. |
-| [SmartQasa Suite (BETA)](smartqasa_suite_beta/DOCS.md) | Preview the full Pro build. A tested Beta can become Pro with the same image. |
+| Edition | Stable | Beta |
+| --- | --- | --- |
+| Community | [SmartQasa Suite](smartqasa_suite/DOCS.md) | [SmartQasa Suite Beta](smartqasa_suite_community_beta/DOCS.md) |
+| Pro | [SmartQasa Suite Pro](smartqasa_suite_pro/DOCS.md) | [SmartQasa Suite Pro Beta](smartqasa_suite_beta/DOCS.md) |
 
-**Already using Suite?** Starting with 0.1.18 the original SmartQasa Suite listing delivers Community. If your installation uses managed features, coordinate the move to Pro with your installer before updating. The apps share configuration paths and have separate installation records. Changing editions is a manual process.
+**Community** provides local controls, phase and mode schedules, and alerts you direct yourself. Home Assistant manages backups, system maintenance and history. No monitoring credentials are required.
+
+**Pro** adds scheduled backups, managed monitoring, recorder policy, tablet provisioning and site controls. Review the required configuration before starting either Pro app.
+
+Choose stable for everyday use or the matching beta to preview changes. Both betas come from the same development revision. Each stable app advances independently when its own beta is ready.
+
+## Already using Suite?
+
+- **SmartQasa Suite (BETA)** is now **SmartQasa Suite Pro Beta**. Its app identity, installation records and Pro image stay the same. Keep that listing to continue testing Pro.
+- **SmartQasa Suite Beta** is a separate Community preview. Installing it creates a separate app record.
+- From 0.1.18 the original **SmartQasa Suite** listing delivers Community. If you use managed features, coordinate the move to Pro with your installer before updating.
+
+All four apps share configuration paths and keep separate installation records. Changing editions or channels is a manual process.
 
 ## Install
 
