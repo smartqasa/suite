@@ -1,6 +1,6 @@
 name: SmartQasa Suite (BETA)
 slug: smartqasa_suite_beta
-version: 0.1.13
+version: 0.1.14
 description: Test new SmartQasa Suite features and fixes before the stable release.
 url: https://github.com/smartqasa/suite
 image: ghcr.io/smartqasa/suite
@@ -18,8 +18,6 @@ hassio_role: homeassistant
 homeassistant_api: true
 options:
   full_install: false
-  lucide_icons: auto
 schema:
   full_install: bool
-  lucide_icons: list(auto|adopt|preserve)
   recovery_id: str?

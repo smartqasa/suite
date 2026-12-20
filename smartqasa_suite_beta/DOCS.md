@@ -13,7 +13,7 @@ From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Hom
 3. Select **Start**. Suite checks and applies changes immediately. It can register packages in `configuration.yaml` and restart Home Assistant Core.
 4. Open **Log**. Look for `installed` or `current` to confirm that setup finished.
 
-**Full install** is reserved for future use. Both settings include the same nine YAML packages under `/config/smartqasa/packages/`. The separate **Lucide Icons** setting controls the icon picker.
+**Full install** is reserved for future use. Both settings include the same nine YAML packages under `/config/smartqasa/packages/`.
 
 ## Admin PIN in Beta 0.1.12
 
@@ -25,19 +25,13 @@ Only a Home Assistant administrator can set or change the PIN, even while Admin 
 
 Admin Mode stays off until a PIN is set. If the site explicitly sets `dash_pin: false` in HA Utilities, PIN access remains disabled.
 
-## Lucide Icons in Beta 0.1.10
+## Lucide Icons
 
-Suite includes 2,458 searchable icons for Home Assistant. Dash also has its own built-in icons.
+Starting in 0.1.14, Suite installs and updates Lucide Icons the same way it handles HA Utilities and Scene Plus. No Lucide setting is required. If you previously selected **Preserve**, move any customizations outside the bundled paths before updating.
 
-| Lucide Icons setting | What Suite does |
-| --- | --- |
-| **Auto** (default) | Installs the picker if missing and updates copies managed by Suite. Leaves an existing external installation alone. |
-| **Adopt** | Takes over a complete, matching SmartQasa copy. Use this only after ending management by another installer. Return to **Auto** after adoption. |
-| **Preserve** | Leaves all picker files in place and stops managing them. Also skips installing the picker on a new system. |
+Suite restores missing files and backs up and replaces differing copies under `/config/custom_components/lucide_icons/`. Matching files, unrelated files and existing icon assignments stay in place. Use Suite as the only updater for these files.
 
-Check `lucide_icons` in the app log. `managed` means Suite handles updates. `adoption_available` means an existing copy matches. `external` and `preserved` mean Suite left it alone.
-
-If the log indicates setup is needed, add **Lucide Icons** once under **Settings → Devices & services → Add integration**. Keep an existing entry. Reload the browser and search for `lucide:sofa` in Home Assistant’s icon picker.
+If `lucide_setup` in the app log indicates setup is needed, open **Settings → Devices & services**. Enable the existing Lucide Icons entry or choose **Add integration → Lucide Icons** once. Reload the browser and search for `lucide:sofa` in the icon picker.
 
 ## Updates and repairs
 
@@ -47,7 +41,7 @@ The installer backs up and removes the old Suite installation marker and discont
 
 Choose **Settings → Updates** to install a new Beta release. Updating a running app starts the new version automatically. For a stopped app, select **Start** after updating.
 
-**Beta backs up and replaces edited files at the paths it ships.** This includes files left by previous installations. Lucide Icons follows the separate rules above. Keep customizations outside these paths. Your existing Dash layout, site automations, scripts and scenes stay in place.
+**Beta backs up and replaces edited files at the paths it ships.** This includes files left by previous installations. Keep customizations outside these paths. Your existing Dash layout, site automations, scripts and scenes stay in place.
 
 A restart restores missing Suite files. Changes to Dash request a browser refresh. Backend changes trigger a configuration check and can restart Core. Let the installer finish before editing the same files.
 

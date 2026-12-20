@@ -1,3 +1,10 @@
+## 0.1.14
+
+- Suite now installs, updates and repairs Lucide Icons automatically alongside HA Utilities and Scene Plus.
+- Removed the Auto, Adopt and Preserve options. **Previous choices no longer apply.** Suite backs up and replaces local edits at bundled paths. Files outside those paths and existing icon assignments stay in place.
+
+Back up configuration and app data before updating. Updating a running app applies changes immediately. Changes to integration files can restart Home Assistant Core.
+
 ## 0.1.13
 
 - On phones, Dash now shows slightly smaller Area titles on Home and in rooms.
