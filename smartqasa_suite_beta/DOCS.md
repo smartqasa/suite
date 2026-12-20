@@ -17,6 +17,10 @@ From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Hom
 
 ## Updates and repairs
 
+**Beta 0.1.9** moves all Suite updates to Home Assistant Apps. Dash no longer offers **Check for updates** or **Update and restart**. Nightly backups, manual backups, Core restart, host reboot and tablet maintenance remain available. Remove any site automation calls to the retired component update actions.
+
+The installer backs up and removes the old Suite installation marker and discontinued `smartqasa.jpg` at current and legacy SmartQasa media paths, including custom copies at those paths. Fully keeps using `wallpaper.jpg` and the same screensaver URL.
+
 Choose **Settings → Updates** to install a new Beta release. Updating a running app starts the new version automatically. For a stopped app, select **Start** after updating.
 
 **Starting with 0.1.8, Beta backs up and replaces edited files at the paths it ships.** This also works with files from a previous installation, even if the app data is gone. Keep customizations outside these paths. Your existing Dash layout, site automations, scripts and scenes stay in place.
