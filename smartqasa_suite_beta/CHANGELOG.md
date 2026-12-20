@@ -1,3 +1,11 @@
+## 0.1.12
+
+- Dash now uses one private Admin PIN per site. Home Assistant verifies the PIN and stores only a salted hash.
+- Only a Home Assistant administrator can set or replace the PIN, even during Admin Mode.
+- Existing private PINs keep working. If you used the old helpers, choose a new PIN in **More → Administration → Set Admin PIN** after updating.
+
+This update restarts Home Assistant Core and refreshes Dash. Includes Dash 7.0.3-beta.6.
+
 ## 0.1.11
 
 - In the Dash layout editor, hover over an information icon to see help without losing your place in a field. Move the pointer away or press Escape to dismiss it.

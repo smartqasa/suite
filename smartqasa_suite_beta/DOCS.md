@@ -9,11 +9,23 @@ From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Hom
 ## First start
 
 1. Back up the Home Assistant configuration and app data.
-2. Set `monitor_auth_token` in Home Assistant secrets. Review the device automations and the system health and Watchman reports sent to SmartQasa monitoring. No system PIN is required for installation.
+2. Set `monitor_auth_token` in Home Assistant secrets. Review the device automations and the system health and Watchman reports sent to SmartQasa monitoring.
 3. Select **Start**. Suite checks and applies changes immediately. It can register packages in `configuration.yaml` and restart Home Assistant Core.
 4. Open **Log**. Look for `installed` or `current` to confirm that setup finished.
 
 **Full install** is reserved for future use. Both settings include the same nine YAML packages under `/config/smartqasa/packages/`. The separate **Lucide Icons** setting controls the icon picker.
+
+## Admin PIN in Beta 0.1.12
+
+Dash uses one private Admin PIN per site. Home Assistant stores a salted hash and verifies the PIN locally.
+
+**Before updating**, check whether any older dashboards or custom automations depend on the PIN helpers or the Admin Mode switch. Suite retires those helpers and their automations. The update keeps an existing private PIN. It leaves site-owned settings, history and backups in place.
+
+**To set up Admin Mode**, sign in to Dash over HTTPS as a Home Assistant administrator. Open **More → Administration → Set Admin PIN** and enter a new 6–32 digit PIN twice. Choose a fresh code because older values may remain in history or backups. If you forget the PIN, use **Change Admin PIN** to replace it. Only a Home Assistant administrator can do this.
+
+**More → Activate Admin Mode** unlocks Administration for one hour on all signed-in Dash displays at the site. Select **Terminate Admin Mode** to end it early. Changing the PIN or restarting Core also ends the session for everyone.
+
+Admin Mode stays off until a PIN is set. If the site explicitly sets `dash_pin: false` in HA Utilities, PIN access remains disabled.
 
 ## Lucide Icons in Beta 0.1.10
 
