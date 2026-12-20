@@ -1,55 +1,34 @@
 # SmartQasa Suite
 
-SmartQasa Suite runs on Home Assistant OS on AMD64 and ARM64. Choose one Suite channel per system. Stable and Beta use the same files.
+**This is the Community edition from 0.1.18 onward.** If you already use managed backups, monitoring or tablet provisioning, coordinate a manual move to Pro with your installer before updating the original Suite app.
 
-## Updating to 0.1.13
+## What Community does
 
-**Plan for a Home Assistant Core restart and a Dash refresh when updating from 0.1.9.** Use **Settings → Updates**. Updating a running app applies changes immediately. To choose when the restart happens, stop Suite before updating and select **Start** when ready.
-
-If you are upgrading from 0.1.5, Suite applies changes even if you previously enabled **Dry run**. That option has been removed.
-
-## Before starting or updating
-
-1. Make a full Home Assistant backup including configuration and app data. Keep customizations outside the files Suite ships. Suite backs up and replaces those files, including locally edited copies. It preserves your Dash layout and site automations, scripts and scenes. Lucide Icons follows the separate settings below.
-2. Set `monitor_auth_token` in Home Assistant secrets. Review the device automations and the system health and Watchman reports sent to SmartQasa monitoring.
-3. Remove any calls to the old component update actions from your own automations. Backups, Core restarts, host reboots and tablet maintenance remain available.
+- No site enrollment, monitoring credentials or secrets file is required. Six Home Assistant packages provide the local dashboard, schedules, modes and controls.
+- In **Settings → Automations & scenes**, create an automation from the SmartQasa battery, unavailable entity or UPS blueprint. Leave **Notification action** at its default to receive a Home Assistant notification, or enter an existing action such as `notify.mobile_app_phone`. UPS alerts only notify you.
+- Home Assistant keeps your recorder settings, history, exclusions and cleanup rules. Use Home Assistant for backups, Core restarts and host reboots. Installer recovery copies and installation restarts are separate.
+- Opening Dash leaves Fully Kiosk settings alone. Use **This Device** for the current display. Reload your browser if an updated Dash version has not appeared.
 
 ## Install and verify
 
-1. Select **Install**. Home Assistant downloads the matching image and leaves the app stopped.
-2. Select **Start**. Suite checks and applies changes immediately. It can register packages in `configuration.yaml` and restart Home Assistant Core.
-3. Open **Log** and look for `installed` or `current` to confirm setup finished.
+1. Use Home Assistant OS on AMD64 or ARM64 with Core 2026.10.1 or later. Back up the configuration and app data. Keep customizations outside the paths shipped by Suite. Run only one Suite app on a system.
+2. Choose **Install**. Home Assistant downloads the image for this system and leaves the app stopped.
+3. Choose **Start** when a Core restart is convenient. Suite registers packages under `/config/smartqasa/packages/`, checks configuration and can restart Core. The installer saves recovery copies before replacing files.
+4. Open **Log** and look for `installed` or `current`. Open **Dash** from the sidebar. Sign in as a Home Assistant administrator to edit the layout under **More → Administration**.
 
-**Full install** is reserved for future use. Both settings include the same nine YAML packages under `/config/smartqasa/packages/`. The separate **Lucide Icons** setting controls the icon picker.
+**Full install** is reserved and has no effect. The app you installed determines the edition.
 
-## Admin PIN
+## Everyday use
 
-Dash uses one private Admin PIN per site. Home Assistant stores a salted hash and verifies the PIN locally.
+- In **More → Home Settings**, administrators can change the weekly **Phase Schedule** and edit **Phases & Modes**. Select another phase or mode before removing the active one. Renames keep weekly times. New phases start with all days skipped. Review your own automations after renaming entries.
+- The scheduler restores your lists on startup and applies automatic transitions such as Morning → Day → Evening → Night. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
+- Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Dash controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
+- Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
 
-Only a Home Assistant administrator can set or change the PIN, even while Admin Mode is active. Sign in to Dash over HTTPS and open **More → Administration**. Select **Set Admin PIN** or **Change Admin PIN** and enter the new PIN twice. Use 6–32 digits.
+## Updates and recovery
 
-**More → Activate Admin Mode** unlocks Administration for one hour on all signed-in Dash displays at the site. Select **Terminate Admin Mode** to end it early. Changing the PIN or restarting Core also ends the session for everyone.
+Use **Settings → Updates**. Updating a running app can apply changes immediately. To choose when this happens, stop the app first and start it when ready. Existing Suite apps use separate installation records even when they share paths. Arrange any change of edition manually.
 
-Admin Mode stays off until a PIN is set. If the site explicitly sets `dash_pin: false` in HA Utilities, PIN access remains disabled.
+Starting the app restores missing or edited files at its installation paths. Suite keeps your layout and UI automations, scripts and scenes. It can update older Essentials references in active YAML and the Dash layout. If `reference_files` appears in the log, review external dashboards, templates and voice routines for older references. Allow configuration checks and Core restarts to finish.
 
-## Lucide Icons
-
-Suite includes 2,458 searchable icons for Home Assistant. Dash also has its own built-in icons.
-
-| Lucide Icons setting | What Suite does |
-| --- | --- |
-| **Auto** (default) | Installs the picker if missing and updates copies managed by Suite. Leaves an existing external installation alone. |
-| **Adopt** | Takes over a complete, matching SmartQasa copy. Use this only after ending management by another installer. Return to **Auto** after adoption. |
-| **Preserve** | Leaves all picker files in place and stops managing them. Also skips installing the picker on a new system. |
-
-Check `lucide_icons` in the app log. `managed` means Suite handles updates. `adoption_available` means an existing copy matches. `external` and `preserved` mean Suite left it alone.
-
-If the log indicates setup is needed, add **Lucide Icons** once under **Settings → Devices & services → Add integration**. Keep an existing entry. Reload the browser and search for `lucide:sofa` in Home Assistant’s icon picker.
-
-## Updates and repairs
-
-Suite backs up and removes recognized `managed.json` records, unmodified copies of the old HA Utilities updater and the discontinued `smartqasa.jpg` at current and former SmartQasa media paths. This includes custom copies of that image. Fully still uses `wallpaper.jpg` and the same screensaver URL.
-
-Restart Suite to restore missing Suite files. Dash changes request a browser refresh. Backend changes trigger a configuration check and can restart Core.
-
-If the installer rolls back, fix the issue shown in **Log**. To retry the same release, enter the logged **Recovery ID**, restart Suite and clear the option after a successful install.
+If the installer rolls back, fix the problem reported in **Log**. To retry the same release, enter the logged **Recovery ID**, restart the app and clear the option after success.

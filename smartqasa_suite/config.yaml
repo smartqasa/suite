@@ -1,8 +1,8 @@
 name: SmartQasa Suite
 slug: smartqasa_suite
-version: 0.1.13
-description: SmartQasa Dash, HA Utilities, Blueprints, Essentials, Scene Plus and
-  Lucide Icons for Home Assistant.
+version: 0.1.18
+description: Local Dash controls and editor, phases, modes, owner alerts, Scene Plus
+  and Lucide Icons. Home Assistant manages backups and history.
 url: https://github.com/smartqasa/suite
 image: ghcr.io/smartqasa/suite
 arch:
@@ -19,8 +19,6 @@ hassio_role: homeassistant
 homeassistant_api: true
 options:
   full_install: false
-  lucide_icons: auto
 schema:
   full_install: bool
-  lucide_icons: list(auto|adopt|preserve)
   recovery_id: str?

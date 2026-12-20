@@ -2,11 +2,6 @@ configuration:
   full_install:
     name: Full install
     description: Reserved for future use. This setting does not affect component selection.
-  lucide_icons:
-    name: Lucide Icons
-    description: Auto installs missing icons and maintains Suite copies. Adopt also
-      accepts an exact SmartQasa copy after you release its previous owner. Preserve
-      leaves files untouched.
   recovery_id:
     name: Recovery ID
     description: Use the recovery ID from the Suite log only when retrying or recovering

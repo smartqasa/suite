@@ -1,73 +1,36 @@
 # SmartQasa Suite (BETA)
 
-Use Beta to try changes before they reach the stable release. Choose one Suite channel per system. Beta uses the same files as Stable. Stop Stable before starting Beta and keep only one installer running.
+Beta previews the complete Pro edition. Version 0.1.18 uses the same full image as Pro. Later previews may include changes still under test.
 
-## Supported systems
+## Before starting
 
-From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Home Assistant selects the correct image when you install or update the app.
+The image is publicly downloadable. Managed monitoring requires configuration for your installation.
 
-## First start
+- Supply `monitor_auth_token` in Home Assistant secrets as the complete monitoring authorization header. Configure `input_text.site_id`, Watchman and `notify.smartqasa_support`. Keep credentials out of public web files. Review notification destinations and all equipment targets.
+- With a configured site ID, the system sends the site identifier, version, backup status, performance and UPS information to SmartQasa monitoring on startup, every five minutes and on selected UPS changes. Watchman reports include missing entities and actions at startup, 07:30 and 19:30 local time. Review battery, unavailable entity and UPS support alerts. The critical UPS blueprint can shut down the host.
+- The nine installed packages include a recorder policy with 30 days of history, automatic purge and repack, and exclusions. Review existing recorder settings first. Scheduled maintenance runs a backup at 03:00 local time. Manual backup, Core restart and host reboot require administrator access.
+- Review installer policies, system dashboard defaults, screensaver and wallpaper settings before opening Dash on a Fully Kiosk tablet. Pro can provision devices and refresh or reboot tablets together. The shade timeout stops `cover.all_window_shades` after 90 seconds of continuous movement. Dash updates can refresh browsers.
 
-1. Back up the Home Assistant configuration and app data.
-2. Set `monitor_auth_token` in Home Assistant secrets. Review the device automations and the system health and Watchman reports sent to SmartQasa monitoring.
-3. Select **Start**. Suite checks and applies changes immediately. It can register packages in `configuration.yaml` and restart Home Assistant Core.
-4. Open **Log**. Look for `installed` or `current` to confirm that setup finished.
+## Install and verify
 
-**Full install** is reserved for future use. Both settings include the same nine YAML packages under `/config/smartqasa/packages/`.
+1. Use Home Assistant OS on AMD64 or ARM64 with Core 2026.10.1 or later. Back up the configuration and app data. Keep customizations outside the paths shipped by Suite. Run only one Suite app on a system.
+2. Choose **Install**. Home Assistant downloads the image for this system and leaves the app stopped.
+3. Choose **Start** when a Core restart is convenient. Suite registers packages under `/config/smartqasa/packages/`, checks configuration and can restart Core. The installer saves recovery copies before replacing files.
+4. Open **Log** and look for `installed` or `current`. Open **Dash** from the sidebar. Sign in as a Home Assistant administrator to edit the layout under **More → Administration**.
 
-## Essentials entity ID updates since 0.1.16
+**Full install** is reserved and has no effect. The app you installed determines the edition.
 
-Suite automatically updates references to the 11 Essentials scripts and 10 automations renamed in 0.1.15. For example, `script.system_run_phase` becomes `script.smartqasa_run_phase` and `automation.system_startup_actions` becomes `automation.smartqasa_startup_actions`. Helper IDs stay the same.
+## Everyday use
 
-1. Back up Home Assistant and the Suite app before updating.
-2. Update Beta and start it if it was stopped. Suite checks active site YAML, including UI automations, scripts, scenes, packages and their includes. It also checks `/config/smartqasa/frontend/dash.json`, including scene buttons and their order.
-3. Open **Log**. When Suite updates references, `reference_files` shows how many files it changed. Suite backs up the originals before writing. You can continue editing these files after the update. If you see a duplicate key or a conflicting scene button, resolve the duplicate and start Beta again.
-4. Check your schedule, customized scripts and voice assistant routines. Update references separately in external clients, dashboards stored by Home Assistant, inactive files and templates that construct entity IDs from separate strings.
+- In **More → Home Settings**, administrators can change the weekly **Phase Schedule** and edit **Phases & Modes**. Select another phase or mode before removing the active one. Renames keep weekly times. New phases start with all days skipped. Review your own automations after renaming entries.
+- The scheduler restores your lists on startup and applies automatic transitions such as Morning → Day → Evening → Night. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
+- Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Dash controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
+- Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
 
-Suite checks the Home Assistant configuration and restarts Core when it changes YAML. If only the Dash layout changes, Suite requests a browser refresh.
+## Updates and recovery
 
-## Home Settings
+Use **Settings → Updates**. Updating a running app can apply changes immediately. To choose when this happens, stop the app first and start it when ready. Existing Suite apps use separate installation records even when they share paths. Arrange any change of edition manually.
 
-In Dash, open **More → Home Settings**. Each tool keeps its existing permissions. Dash hides Home Settings if no tools are available to you.
+Starting the app restores missing or edited files at its installation paths. Suite keeps your layout and UI automations, scripts and scenes. It can update older Essentials references in active YAML and the Dash layout. If `reference_files` appears in the log, review external dashboards, templates and voice routines for older references. Allow configuration checks and Core restarts to finish.
 
-- **Phase Schedule** lets you edit weekly phase times.
-- **Phases & Modes** lets you add, rename, reorder or remove entries. Sign in as a Home Assistant administrator or activate Admin Mode. Choose **Save** and confirm any renames or removals.
-- **Lock Codes** lets you choose a supported door and manage its access codes.
-
-Select **Back** in an editor or the door picker to return to Home Settings. Select **Back** again to return to More.
-
-### Editing phases and modes
-
-To remove the current phase or mode, select another one on Home first. A renamed phase keeps its weekly times. A new phase starts with all days skipped. Removing a phase removes its weekly schedule. Review any site routines that refer to a previous name.
-
-## Admin PIN in Beta 0.1.12
-
-Dash uses one private Admin PIN per site. Home Assistant stores a salted hash and verifies the PIN locally.
-
-Only a Home Assistant administrator can set or change the PIN, even while Admin Mode is active. Sign in to Dash over HTTPS and open **More → Administration**. Select **Set Admin PIN** or **Change Admin PIN** and enter the new PIN twice. Use 6–32 digits.
-
-**More → Activate Admin Mode** unlocks Administration for one hour on all signed-in Dash displays at the site. Select **Terminate Admin Mode** to end it early. Changing the PIN or restarting Core also ends the session for everyone.
-
-Admin Mode stays off until a PIN is set. If the site explicitly sets `dash_pin: false` in HA Utilities, PIN access remains disabled.
-
-## Lucide Icons
-
-Starting in 0.1.14, Suite installs and updates Lucide Icons the same way it handles HA Utilities and Scene Plus. No Lucide setting is required. If you previously selected **Preserve**, move any customizations outside the bundled paths before updating.
-
-Suite restores missing files and backs up and replaces differing copies under `/config/custom_components/lucide_icons/`. Matching files, unrelated files and existing icon assignments stay in place. Use Suite as the only updater for these files.
-
-If `lucide_setup` in the app log indicates setup is needed, open **Settings → Devices & services**. Enable the existing Lucide Icons entry or choose **Add integration → Lucide Icons** once. Reload the browser and search for `lucide:sofa` in the icon picker.
-
-## Updates and repairs
-
-**Beta 0.1.9** moves all Suite updates to Home Assistant Apps. Dash no longer offers **Check for updates** or **Update and restart**. Nightly backups, manual backups, Core restart, host reboot and tablet maintenance remain available. Remove any site automation calls to the retired component update actions.
-
-The installer backs up and removes the old Suite installation marker and discontinued `smartqasa.jpg` at current and legacy SmartQasa media paths, including custom copies at those paths. Fully keeps using `wallpaper.jpg` and the same screensaver URL.
-
-Choose **Settings → Updates** to install a new Beta release. Updating a running app starts the new version automatically. For a stopped app, select **Start** after updating.
-
-**Beta backs up and replaces edited files at the paths it ships.** This includes files left by previous installations. Keep customizations outside these paths. Your existing Dash layout, site automations, scripts and scenes stay in place.
-
-A restart restores missing Suite files. Changes to Dash request a browser refresh. Backend changes trigger a configuration check and can restart Core. Let the installer finish before editing the same files.
-
-If installation rolls back, review the cause in **Log**. To retry the same build after fixing the issue, enter the logged **Recovery ID**, restart Beta, then clear that option after success.
+If the installer rolls back, fix the problem reported in **Log**. To retry the same release, enter the logged **Recovery ID**, restart the app and clear the option after success.
