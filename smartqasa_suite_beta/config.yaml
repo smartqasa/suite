@@ -1,6 +1,6 @@
 name: SmartQasa Suite (BETA)
 slug: smartqasa_suite_beta
-version: 0.1.10
+version: 0.1.11
 description: Test new SmartQasa Suite features and fixes before the stable release.
 url: https://github.com/smartqasa/suite
 image: ghcr.io/smartqasa/suite
