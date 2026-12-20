@@ -15,7 +15,7 @@ From version 0.1.7, Beta supports Home Assistant OS on both AMD64 and ARM64. Hom
 
 **Full install** is reserved for future use. Both settings include the same nine YAML packages under `/config/smartqasa/packages/`.
 
-## Upgrading to 0.1.16
+## Essentials entity ID updates since 0.1.16
 
 Suite automatically updates references to the 11 Essentials scripts and 10 automations renamed in 0.1.15. For example, `script.system_run_phase` becomes `script.smartqasa_run_phase` and `automation.system_startup_actions` becomes `automation.smartqasa_startup_actions`. Helper IDs stay the same.
 
@@ -26,11 +26,19 @@ Suite automatically updates references to the 11 Essentials scripts and 10 autom
 
 Suite checks the Home Assistant configuration and restarts Core when it changes YAML. If only the Dash layout changes, Suite requests a browser refresh.
 
-## Phases & Modes
+## Home Settings
 
-Open **More → Phases & Modes** as a Home Assistant administrator or with Admin Mode active. Edit the lists, choose **Save** and confirm any renames or removals. To remove the current phase or mode, select another one on Home first.
+In Dash, open **More → Home Settings**. Each tool keeps its existing permissions. Dash hides Home Settings if no tools are available to you.
 
-A renamed phase keeps its weekly times. A new phase starts with all days skipped. Removing a phase removes its weekly schedule. Review any site routines that refer to a previous name.
+- **Phase Schedule** lets you edit weekly phase times.
+- **Phases & Modes** lets you add, rename, reorder or remove entries. Sign in as a Home Assistant administrator or activate Admin Mode. Choose **Save** and confirm any renames or removals.
+- **Lock Codes** lets you choose a supported door and manage its access codes.
+
+Select **Back** in an editor or the door picker to return to Home Settings. Select **Back** again to return to More.
+
+### Editing phases and modes
+
+To remove the current phase or mode, select another one on Home first. A renamed phase keeps its weekly times. A new phase starts with all days skipped. Removing a phase removes its weekly schedule. Review any site routines that refer to a previous name.
 
 ## Admin PIN in Beta 0.1.12
 

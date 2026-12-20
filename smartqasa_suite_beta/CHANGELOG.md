@@ -1,3 +1,11 @@
+## 0.1.17
+
+- Open **More → Home Settings** to find **Phase Schedule**, **Phases & Modes** and **Lock Codes**.
+- Dash shows only the tools you can use. If none are available, Dash hides Home Settings.
+- **Back** returns from an editor or the door picker to Home Settings. Select **Back** again to return to More.
+
+Includes Dash 7.0.3-beta.9. A routine upgrade from 0.1.16 requests a browser refresh and leaves Home Assistant Core running.
+
 ## 0.1.16
 
 - Suite now updates references to the 11 Essentials scripts and 10 automations renamed in 0.1.15. It checks active site YAML, included files and the Dash layout.
