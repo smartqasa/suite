@@ -1,3 +1,12 @@
+## 0.1.25
+
+- **SmartQasa View 0.3.2** uses the permissions you choose in **View settings** on each device. Supported actions appear automatically on the Home Assistant device page. The registration gear and its extra checkboxes are gone.
+- **Existing registrations** keep their device and entity IDs, names and areas. Saved unchecked options stay disabled, including boxes left unchecked when the old form was submitted. To restore an action, include disabled entities under **Settings → Devices & services → Entities** and enable the specific entity.
+- **Check automations before updating.** For **Restart View**, **Clear View cache and reload**, **Reboot Android device**, **Find my phone** and **Stop ringing**, give `button.press` the exact button entity ID or an explicit list of IDs. Broad targets alone cannot trigger these actions. **Capture dashboard** and **Kiosk Mode** require an administrator to act directly on a single device.
+- **Android compatibility.** The [View Managed 0.1.0-beta.10 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.10) is unchanged. This client checks finder access locally. Reboot requires device management and Remote maintenance. Separate finder and reboot reports and new first-registration defaults require a later Android client.
+
+Includes Dash 7.0.3-beta.17 and HA Utilities 2.4.9. Updating from 0.1.24 restarts Home Assistant Core and refreshes Dash. Suite leaves client apps and device permissions unchanged.
+
 ## 0.1.24
 
 - **Dash on tablets** keeps the area name and summary together and raises them slightly beside the photo. Home uses **Garage** or **Garages**. Music identifies a confirmed speaker as **Group member**.
