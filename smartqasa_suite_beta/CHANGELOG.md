@@ -1,3 +1,13 @@
+## 0.1.22
+
+- **SmartQasa View 0.2.2** requires a fresh Kiosk status report for remote administration. Phone mode keeps personal notifications, Find my phone, status reporting and optional location sharing. Mobile App keeps the existing device trackers.
+- On the **SmartQasa View** integration page, tap a phone or tablet name beside the arrow to open its existing Mobile App device page. If direct links are unavailable, select **Open View devices** and choose the device there.
+- **Capture dashboard** lets a Home Assistant administrator request one image from a compatible kiosk. Capture starts off. Enable it on the kiosk and in its SmartQasa View settings. Opening the image never requests another capture.
+- Dash dropdowns follow the active light or dark theme even when the device uses the opposite theme. Older system pickers can still use the device palette.
+- **More → Administration → Provision Tablet** now shows the enrollment QR for View Android 0.1.0-beta.7. Updating Suite leaves existing Android installations unchanged. On supported devices, local HTTP requires explicit approval for the selected home network. HTTP traffic, including dashboard images, is unencrypted.
+
+Includes Dash 7.0.3-beta.14 and HA Utilities 2.4.9. Back up Home Assistant and Suite before updating. Upgrading from 0.1.21 restarts Home Assistant Core and refreshes Dash.
+
 ## 0.1.21
 
 - Suite Pro Beta now installs and maintains the **SmartQasa View** Home Assistant integration, version 0.1.0.
