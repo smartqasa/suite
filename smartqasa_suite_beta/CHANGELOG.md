@@ -1,3 +1,13 @@
+## 0.1.23
+
+- **SmartQasa View 0.3.0** registers each phone or tablet directly in Home Assistant. Tap its name under **SmartQasa View → Phones and tablets** to open its device page. Delete its View registration there to disconnect it.
+- **Before updating**, have compatible clients ready and record your existing device and automation references. The upgrade removes the old View shortcuts and controls. Mobile App registrations stay in place. Register each device in the updated View app, then review your permissions and point people, notifications and automations at the new entities. Previous Mobile App clients cannot register directly.
+- Each registration gets its own tracker and notification entity. Location sharing is optional. Use **Notifications → Send message** with the new entity. Remote administration and on-demand dashboard capture still require Kiosk mode and explicit permissions.
+- **More → Administration → Provision Tablet** now uses the signed [View Android 0.1.0-beta.9 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.9) for new, unconfigured tablets. Existing tablets should update in place through their original channel. Updating Suite leaves client apps unchanged.
+- Pro battery monitoring excludes View and Companion battery reports.
+
+Includes Dash 7.0.3-beta.15 and HA Utilities 2.4.9. Back up Home Assistant and Suite before updating. Upgrading from 0.1.22 restarts Home Assistant Core and refreshes Dash.
+
 ## 0.1.22
 
 - **SmartQasa View 0.2.2** requires a fresh Kiosk status report for remote administration. Phone mode keeps personal notifications, Find my phone, status reporting and optional location sharing. Mobile App keeps the existing device trackers.
