@@ -1,3 +1,11 @@
+## 0.1.20
+
+- Home Assistant administrators can open **More → Administration → System → Set Dash as system default**. After confirmation, everyone using the system default opens Dash. Dash verifies the system setting before switching your own account to **Auto (Use system default)**. Other users keep their personal choices.
+- **More → Administration → Tablets → Provision Tablet** shows administrators a QR code for setting up SmartQasa View on a new, unmanaged Android 12+ tablet. The code contains no site address or credentials.
+- Suite now includes shared JavaScript files used by pages that load on demand.
+
+Includes Dash 7.0.3-beta.12 and HA Utilities 2.4.9. Back up Home Assistant and Suite before updating. Upgrading from 0.1.19 restarts Home Assistant Core and refreshes Dash. The upgrade leaves dashboard settings unchanged.
+
 ## 0.1.18
 
 - The original Beta listing is now **SmartQasa Suite Pro Beta**. It keeps the same app identity and full Pro image, including monitoring, maintenance, recorder policy and tablet management.
