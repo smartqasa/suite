@@ -1,3 +1,13 @@
+## 0.1.24
+
+- **Dash on tablets** keeps the area name and summary together and raises them slightly beside the photo. Home uses **Garage** or **Garages**. Music identifies a confirmed speaker as **Group member**.
+- **Overview** returns after five idle minutes. Phones keep their current area. Tablets return to their chosen home area. A hidden Overview falls back to the starting tab. Clock keeps its own timer rules.
+- **SmartQasa View 0.3.1** preserves direct registrations from 0.3.0. On eligible View Managed tablets, the administrator-only **Kiosk Mode** switch controls protection after local approval. The PIN and app configuration stay in place. Compatible clients can open **More → View settings** when Dash hides the sidebar.
+- **Provision Tablet** uses the signed [View Managed 0.1.0-beta.10 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.10) for new Android Device Owner setups. Install View or View Kiosk from Google Play without a QR code. Update existing devices in place through their original channel.
+- **Screensaver** now runs inside signed-in Pro Dash when requested by a compatible View client. It uses live weather and an optional dedication. The two public JSON writers are retired. Existing site JSON files remain unchanged. Upgrades with the original Suite-managed Fully screensaver keep a local clock and date at the old address. Review custom screensavers before upgrading.
+
+Includes Dash 7.0.3-beta.16 and HA Utilities 2.4.9. Back up Home Assistant and Suite first. Updating from 0.1.23 restarts Home Assistant Core and refreshes Dash. This update does not install client apps, enroll devices or grant new permissions.
+
 ## 0.1.23
 
 - **SmartQasa View 0.3.0** registers each phone or tablet directly in Home Assistant. Tap its name under **SmartQasa View → Phones and tablets** to open its device page. Delete its View registration there to disconnect it.

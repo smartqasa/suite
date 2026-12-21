@@ -29,18 +29,26 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 - Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Dash controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
 - Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
 
+## Dash screensaver
+
+A compatible View client controls idle, wake and offline behavior. The signed-in Dash screensaver shows a clock, the date, available weather and the optional **Design Dedication**. It uses live Home Assistant state. The old weather and dedication writers stop after the upgrade. Existing files under `www/smartqasa/custom/` stay on disk and may remain publicly readable. Review any other consumers separately.
+
+For older Fully tablets, the upgrade recognizes the two original recorded Suite files at `www/smartqasa/screensaver/`. It backs up both, leaves a self-contained clock and date at the saved page address, and removes the old script. The clock uses the device time without fetching data. Custom or incomplete pairs stay untouched. New installations do not include that page. Dash leaves the saved Fully timer and screensaver URL alone.
+
 ## SmartQasa View
 
-Suite manages the **SmartQasa View 0.3.0** integration files. View owns its devices and works independently of Mobile App. Tested with Home Assistant Core 2026.12.3.
+Suite manages **SmartQasa View 0.3.1**. Existing direct registrations from 0.3.0 keep their device and entity IDs. View works independently of Mobile App.
 
-1. In **Settings → Devices & services**, keep the **SmartQasa View** tile if present. Otherwise, an administrator can choose **Add integration → SmartQasa View** once per home.
-2. Use a View client that supports direct registration. For a new, unconfigured Android 12+ tablet, **More → Administration → Provision Tablet** in Dash shows the [View Android 0.1.0-beta.9 enrollment QR](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.9). This makes View the device owner. Update existing devices through their original channel without scanning the code.
-3. Sign in to Home Assistant in View, name the device and choose whether to share status. On an existing signed-in display, open the View drawer and choose **Register device**. Under **SmartQasa View → Phones and tablets**, tap its name to open its device page. Check **Last check-in** and review the gear beside the registration. Removing one View device revokes that registration.
-4. Location sharing is optional. Each tracker is unavailable without a valid fix. For text notifications, enable notifications on the device, then use **Notifications → Send message** with its new notification entity. The client must be connected.
+1. Under **Settings → Devices & services**, keep the existing **SmartQasa View** tile. If absent, an administrator can add **SmartQasa View** once per home.
+2. For a personal device, install **View** from Google Play. For a dedicated dashboard without Android management, install **View Kiosk** from Google Play. Neither uses a QR code.
+3. Only **View Managed** uses QR enrollment. For an unconfigured Android 12+ tablet, a Home Assistant administrator can open **More → Administration → Provision Tablet** in Dash. On the Android welcome screen, tap the same spot six times, then scan the [View Managed 0.1.0-beta.10 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.10). This grants Android Device Owner status. Removing management can require a factory reset. Update existing tablets through their original channel without scanning a code.
+4. Sign in to the home in the app, name the device and register it explicitly. Open **View settings** in the Home Assistant sidebar or, when hidden in Pro, **More → View settings** if available. The kiosk apps check their local PIN.
+5. Tap the device in **SmartQasa View** to open its page. Check **Last check-in** and review the gear for optional controls. Location sharing is optional. The tracker is unavailable without a valid fix. Enable notifications on the device to receive **Notifications → Send message** while connected.
 
 **Upgrading from 0.2.2** requires compatible clients. Record old IDs and references before updating. Older Mobile App clients cannot register directly. The first start removes View shortcuts and controls while preserving Mobile App registrations. Register each device in View, then check areas, permissions, people, dashboards, scripts and automations. Update old tracker and notification targets manually. Leave official Companion registrations in place.
 
-- **Kiosk administration** requires status sharing, a fresh Kiosk report and permission for the requested control. Phone mode cancels pending administration, discards the image and clears optional administration choices. Grant permissions again when returning to Kiosk mode.
+- **Kiosk administration** requires status sharing, a fresh Kiosk report and local permission for the requested control. Phone devices keep personal features.
+- **Kiosk Mode** is for eligible View Managed tablets. Set a PIN, verify local recovery, enable status sharing and grant the tablet's separate permission for remote Kiosk protection. A Home Assistant administrator can then operate the switch directly on that one device. Turning it off releases the Android restriction without changing the PIN or app.
 - For **Capture dashboard**, use a compatible kiosk with the dashboard visible. Enable **Dashboard capture** in View and, as an administrator, **Capture dashboard and show the last image** in the gear beside the device on the SmartQasa View tile. Press **Capture dashboard** on its device page and check the timestamp on **Last dashboard image**. Allow up to 30 seconds. If a request fails, the previous image may remain visible. Keep the image link private.
 
 ## Updates and recovery
