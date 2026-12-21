@@ -28,6 +28,7 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 - The scheduler restores your lists on startup and applies automatic transitions such as Morning → Day → Evening → Night. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
 - Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Dash controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
 - Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
+- Suite manages the **SmartQasa View** integration files. With **Mobile App** enabled, check for the **SmartQasa View** tile in **Settings → Devices & services**. If absent, an administrator can choose **Add integration → SmartQasa View** once per home. Select **Open View devices** on the tile. Controls appear on existing Mobile App device pages according to each device’s reports and permissions. This step is optional and does not enroll devices. Tested with Core 2026.12.3.
 
 ## Updates and recovery
 

@@ -1,3 +1,11 @@
+## 0.1.21
+
+- Suite Pro Beta now installs and maintains the **SmartQasa View** Home Assistant integration, version 0.1.0.
+- With **Mobile App** enabled, an administrator can choose **Settings → Devices & services → Add integration → SmartQasa View** once per home. Select **Open View devices** on the new tile to reach existing device pages. Mobile App keeps ownership of the devices, sensors and notification services.
+- Setup is optional. Installing Suite leaves device registrations, permissions and client apps unchanged.
+
+Includes Dash 7.0.3-beta.13 and HA Utilities 2.4.9. Back up Home Assistant and Suite before updating. Upgrading from 0.1.20 restarts Home Assistant Core and refreshes Dash.
+
 ## 0.1.20
 
 - Home Assistant administrators can open **More → Administration → System → Set Dash as system default**. After confirmation, everyone using the system default opens Dash. Dash verifies the system setting before switching your own account to **Auto (Use system default)**. Other users keep their personal choices.
