@@ -1,3 +1,14 @@
+## 0.1.27
+
+Includes **Dash 7.0.3-beta.19**, **SmartQasa View for Home Assistant 0.4.1** and **HA Utilities 2.4.9**. Plan for a Home Assistant Core restart and a Dash refresh when upgrading from 0.1.26. Update Suite first if you use the screensaver. Then update the Android app through its original channel. Keep existing View registrations.
+
+- **Screensaver.** Open **More → Administration → Edit layout → Site settings → Screensaver**. Choose the delay, wake sensitivity and which details to display. Preview the result and save. The clock, date, dedication and movement follow Essentials, with Dash’s weather icons.
+- **Tablet wake.** On View Managed beta.12 and View Kiosk internal.2, Dash starts the screensaver after five minutes by default. The first tap wakes the screen. For motion wake, enable **Device settings → Wake on motion** on the tablet and allow camera access. Older clients keep their own timer. View Managed beta.12 has no separate offline clock.
+- **Android compatibility.** View Managed beta.12, View Kiosk internal.2 and View internal.5 support local app shortcuts and reporting the installed version with status sharing off. The two tablet apps also supply the Dash battery reading.
+- **Sliders.** The active value stays on the right and centered vertically as you drag.
+- **View apps.** Home Assistant administrators can now manage apps on a compatible View Managed tablet over a trusted local HTTP connection when explicitly enabled on that tablet. Prefer verified HTTPS. HTTP leaves browser traffic unencrypted. APK downloads still require HTTPS.
+- **Provision Tablet** uses the [View Managed 0.1.0-beta.12 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.12) for new tablets only. Update existing tablets in place through their original channel.
+
 ## 0.1.26
 
 Includes **Dash 7.0.3-beta.18**, **SmartQasa View for Home Assistant 0.4.0** and **HA Utilities 2.4.9**. Starting the update from 0.1.25 restarts Home Assistant Core and refreshes Dash. Keep existing registrations, layouts and app permissions. Suite leaves Android apps on their current versions.
