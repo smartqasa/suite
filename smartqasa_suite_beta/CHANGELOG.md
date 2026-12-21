@@ -1,3 +1,15 @@
+## 0.1.26
+
+Includes **Dash 7.0.3-beta.18**, **SmartQasa View for Home Assistant 0.4.0** and **HA Utilities 2.4.9**. Starting the update from 0.1.25 restarts Home Assistant Core and refreshes Dash. Keep existing registrations, layouts and app permissions. Suite leaves Android apps on their current versions.
+
+- **Top bar.** On an unplugged tablet with a local power reading, Battery shows the percentage and a battery icon. Below 20% the icon pulses in rose. The percentage stays steady. New layouts put Battery immediately before Weather. For a saved layout, select **Battery** in the Dash editor’s **Top bar** list.
+- **Layout and administration.** Water Heaters is gone from new tab choices. Existing configured tabs and individual heater controls still work. **Site ID** moved to **More → Administration**, under **System**. **Design Dedication** stays in **Home Settings**.
+- **Device info.** Firmware follows the installed View version reported by the device. The Home Assistant device page keeps the last shared battery and charging readings through inactivity and restarts. Check **Reported at**. A delivered withdrawal clears the readings, including when an older client withdraws status in the background.
+- **Apps.** Set up local Android app shortcuts in the Dash editor. With a compatible client, tapping a shortcut opens the app on that device. Home Assistant administrators can open **More → Administration → View apps** to install or update a signed APK by HTTPS link or uninstall an eligible app on one locally authorized View Managed tablet. This panel cannot launch apps.
+- **Provision Tablet** now uses the signed [View Managed 0.1.0-beta.11 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.11) for new tablets only. Update an enrolled tablet through its existing channel.
+
+**Android compatibility.** View Managed beta.11, View internal.4 and View Kiosk internal.1 can report their installed version through ordinary shared status. Newer clients are required for version reporting with sharing off, local app launching, the View tablet battery feed and native warnings. App installation and removal require a newer View Managed client with **Remote app management** enabled and this home’s verified HTTPS connection. Dash can already show the battery on supported Fully tablets.
+
 ## 0.1.25
 
 - **SmartQasa View 0.3.2** uses the permissions you choose in **View settings** on each device. Supported actions appear automatically on the Home Assistant device page. The registration gear and its extra checkboxes are gone.
