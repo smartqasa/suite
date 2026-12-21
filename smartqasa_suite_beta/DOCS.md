@@ -11,7 +11,7 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 - Supply `monitor_auth_token` in Home Assistant secrets as the complete monitoring authorization header. Configure `input_text.site_id`, Watchman and `notify.smartqasa_support`. Keep credentials out of public web files. Review notification destinations and all equipment targets.
 - With a configured site ID, the system sends the site identifier, version, backup status, performance and UPS information to SmartQasa monitoring on startup, every five minutes and on selected UPS changes. Watchman reports include missing entities and actions at startup, 07:30 and 19:30 local time. Review battery, unavailable entity and UPS support alerts. The critical UPS blueprint can shut down the host.
 - The nine installed packages include a recorder policy with 30 days of history, automatic purge and repack, and exclusions. Review existing recorder settings first. Scheduled maintenance runs a backup at 03:00 local time. Manual backup, Core restart and host reboot require administrator access.
-- Review installer policies, system dashboard defaults, screensaver and wallpaper settings before opening Dash on a Fully Kiosk tablet. Pro can provision devices and refresh or reboot tablets together. The shade timeout stops `cover.all_window_shades` after 90 seconds of continuous movement. Dash updates can refresh browsers.
+- Review installer policies, system dashboard defaults and screensaver settings before opening Dash on a tablet. The shade timeout stops `cover.all_window_shades` after 90 seconds of continuous movement. Dash updates can refresh browsers.
 
 ## Install and verify
 
@@ -33,9 +33,20 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 
 - For the monitoring ID, use **More → Administration → Site ID** under **System**. Only a Home Assistant administrator can edit it. Use the ID assigned by monitoring. **Design Dedication** stays in **More → Home Settings**.
 - In the Dash editor, open **Home → Top bar**. The default order is Open windows, Open doors, Open garages, Unlocked doors, Battery, Weather and Clock. Saved lists keep their selections and order. Check **Battery** to add it, then drag it to the desired position and save.
-- Battery appears on an unplugged tablet with a supported local power source. It does not require status sharing. Below 20%, the icon pulses in rose or stays rose with reduced motion enabled. The percentage remains steady. Supported Fully tablets can supply the reading. View Managed beta.12 and View Kiosk internal.2 can supply the local reading. The native low-battery warning is independent of the Dash icon.
+- View Managed beta.12 and View Kiosk internal.2 can display the local battery reading when the tablet is unplugged. Status sharing is optional. Below 20%, the icon pulses in rose or stays rose with reduced motion enabled. The percentage remains steady. The native low-battery warning works independently.
 - Add an individual water heater to Overview or a custom tab. Existing configured Water Heaters tabs still work.
 - For an installed Android app, select an Area and tab in **Edit layout → Layout → Actions**. Choose **Android app → Add action**, name it and paste a View app link or enter the package and optional launcher activity. Save the layout. A tap opens the app on that device in a compatible View, View Kiosk or View Managed client.
+
+### Door and window sensors
+
+Choose the door and window sensor sources under **Home → Top bar**. Tap an open indicator on a tablet to see individual sensors. Open doors and windows have highlighted icons, closed contacts have muted outlines, and unavailable contacts have warning icons. The list updates automatically.
+
+### Home Connect oven
+
+1. Open **More → Administration → Edit layout**, select Home or an Area, then choose **Layout → Devices**. Add the appliance entry labeled **Oven controls** and save. An existing sensor tile remains read-only.
+2. On the dashboard, open the oven tile. Turn on the oven if needed. Choose a mode, then tap a preset or adjust the target and press **Set temperature**.
+3. Check the temperature and cook time reported by the oven. **Preheat** starts the selected program and continues cooking after the oven reaches temperature. The oven must report Ready, a closed door and remote start enabled. Choosing a mode alone does not start heating.
+4. During cooking, adjust the temperature and use **Pause**, **Resume** or **Stop** when supported. Program readings may disappear when the oven is off. The actual cavity temperature remains visible when available.
 
 ## Dash screensaver
 
@@ -45,11 +56,11 @@ Open **More → Administration → Edit layout → Site settings → Screensaver
 - **Wake on motion** defaults to Normal. Low requires more movement. High responds to smaller changes. Choose **Off · Touch only** to disable motion wake. The first tap wakes the screen without pressing a control. Motion requires **Device settings → Wake on motion** in View and camera permission. Dash receives a local motion signal without images.
 - Choose 12-hour, 24-hour or hidden **Clock** and select the date, weather icon, temperature, humidity and **Design Dedication** separately. **Site settings → Weather** supplies current conditions. The dedication uses **More → Home Settings**. Hiding it here leaves the text intact.
 
-Dash manages the timer and wake behavior on View Managed beta.12 and View Kiosk internal.2. Install this Suite update first. Older clients control their own timing. New View Managed builds have no separate offline clock. Personal View and regular browsers do not start the screensaver automatically. If a legacy Home Assistant control still lists Screensaver, use the Dash editor for these new clients.
+Dash manages the timer and wake behavior on View Managed beta.12 and View Kiosk internal.2. A compatible View client can request a return to the dashboard even with motion wake off. Install this Suite update first. Older clients control their own timing. New View Managed builds have no separate offline clock. Personal View and regular browsers do not start the screensaver automatically. If a legacy Home Assistant control still lists Screensaver, use the Dash editor for these new clients.
 
 The screensaver uses live Home Assistant state. The old weather and dedication writers have been retired. Existing files under `www/smartqasa/custom/` stay on disk and may remain publicly readable. Review any other consumers separately.
 
-For older Fully tablets, the upgrade recognizes the two original recorded Suite files at `www/smartqasa/screensaver/`. It backs up both, leaves a self-contained clock and date at the saved page address, and removes the old script. The clock uses the device time without fetching data. Custom or incomplete pairs stay untouched. New installations do not include that page. Dash leaves the saved Fully timer and screensaver URL alone.
+The upgrade removes unmodified Suite wallpaper and legacy screensaver files when the previous installation identifies them as original. Custom files and previously installed brightness blueprints remain in place. Review any automations that used the retired tablet refresh or reboot scripts. Use the View device page for supported maintenance actions.
 
 ## SmartQasa View
 

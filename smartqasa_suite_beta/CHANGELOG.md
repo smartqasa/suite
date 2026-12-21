@@ -1,3 +1,12 @@
+## 0.1.28
+
+Includes **Dash 7.0.3-beta.20**, **SmartQasa View for Home Assistant 0.4.1** and **HA Utilities 2.4.9**. Upgrading from 0.1.27 restarts Home Assistant Core and refreshes Dash. Keep your existing View registrations.
+
+- **Oven controls** — In **More → Administration → Edit layout**, select Home or an Area and add a Home Connect oven under **Layout → Devices**. Choose a mode, tap a preset or enter a temperature. **Preheat** starts the selected cooking program with its current cook time. You can adjust the target while cooking. Dash hides old program readings when cooking ends and distinguishes power off from a lost connection.
+- **Door Sensors and Window Sensors** — Highlighted icons show open contacts, muted outlines show closed contacts, and a warning icon marks unavailable readings. The text stays visible as the list updates.
+- **Tablet wake** — A dashboard request from a compatible View tablet can dismiss the Dash screensaver even when motion wake is off.
+- **Tablet management** — Suite now uses View for tablet controls. The older browser setup, brightness automation blueprint for new installs, and group refresh and reboot scripts have been retired. Check any site automations that call the old scripts. Existing site automations and installed blueprint copies are preserved.
+
 ## 0.1.27
 
 Includes **Dash 7.0.3-beta.19**, **SmartQasa View for Home Assistant 0.4.1** and **HA Utilities 2.4.9**. Plan for a Home Assistant Core restart and a Dash refresh when upgrading from 0.1.26. Update Suite first if you use the screensaver. Then update the Android app through its original channel. Keep existing View registrations.
