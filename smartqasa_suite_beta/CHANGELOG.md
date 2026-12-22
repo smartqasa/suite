@@ -1,3 +1,10 @@
+## 0.1.35
+
+Includes **Dash 7.0.3-beta.27**, **SmartQasa View for Home Assistant 0.5.0** and **HA Utilities 2.4.9**. Updating from 0.1.34 refreshes Dash without restarting Home Assistant.
+
+- **New tablets** can enroll with the View Managed 0.1.0-beta.17 QR in **More → Administration → Provision Tablet**.
+- **Existing tablets** can update View Managed in place through the Beta channel. Keep the existing registration. With beta.17 installed, signing back in to the same home keeps the tablet’s current settings. Check any switches that were reset before this update.
+
 ## 0.1.34
 
 Includes **Dash 7.0.3-beta.26**, **SmartQasa View for Home Assistant 0.5.0** and **HA Utilities 2.4.9**. Updating from 0.1.33 refreshes Dash without restarting Home Assistant.
