@@ -1,3 +1,9 @@
+## 0.1.40
+
+**Dash 7.0.3-beta.32** fixes a thin line that could appear along the left edge of a kiosk dashboard when Home Assistant switched sidebar layouts during startup. The sidebar remains available outside kiosk mode.
+
+Updating from 0.1.39 refreshes Dash without restarting Home Assistant. No View app update is required.
+
 ## 0.1.39
 
 **Dash 7.0.3-beta.31** gives the Screen and Screensaver brightness sliders more room in **More → This Device**. Tap a slider and the minus and plus signs line up with its ends as the track shortens between them.
