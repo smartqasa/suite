@@ -1,3 +1,14 @@
+## 0.1.36
+
+Includes **Dash 7.0.3-beta.28**, **SmartQasa View for Home Assistant 0.5.1**, **HA Utilities 2.4.10** and **Scene Plus 0.1.17**. Updating from 0.1.35 restarts Home Assistant Core and refreshes Dash. Back up the system before updating.
+
+- **More → This Device** adds separate Screen and Screensaver brightness for each site phase. Phase brightness starts on. Screen and Screensaver both start at 75% for Morning, 100% for Day, 50% for Evening and 15% for Night. Slide to System to follow Android.
+- **Device volume** adjusts Media, Notifications, Alarms and System Sounds across all phases. Dash timers and alarms use Android’s Alarms level in supported View builds while Dash stays open, including during the screensaver.
+- **View Managed 0.1.0-beta.18** adds the tablet support for these controls. Update Suite first, then update existing tablets in place. The enrollment code under **More → Administration → Provision Tablet** is only for new tablets.
+- **Dash** places Search below Clean Screen, improves scene navigation and keyboard focus, and waits for the oven to confirm settings before starting preheat.
+- **Access and maintenance** use account IDs for permissions, show how long Admin Mode lasts and check available storage before installation. Backup retention remains under your control.
+- **Scene Plus** detects conflicting saves and preserves file access settings. **View** improves sensor withdrawal and reduces duplicate history entries. Use Last check-in to track report freshness.
+
 ## 0.1.35
 
 Includes **Dash 7.0.3-beta.27**, **SmartQasa View for Home Assistant 0.5.0** and **HA Utilities 2.4.9**. Updating from 0.1.34 refreshes Dash without restarting Home Assistant.
