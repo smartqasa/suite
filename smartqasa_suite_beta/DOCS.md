@@ -64,7 +64,7 @@ The upgrade removes unmodified Suite wallpaper and legacy screensaver files when
 
 ## SmartQasa View
 
-Suite manages **SmartQasa View 0.4.3**. Direct registrations from 0.3.x through 0.4.2 keep their device and entity IDs, names, areas and settings. View works independently of Mobile App.
+Suite manages **SmartQasa View 0.5.0**. Direct registrations from 0.3.x through 0.4.3 keep their device and entity IDs, names, areas and settings. View works independently of Mobile App.
 
 1. Under **Settings → Devices & services**, keep the existing **SmartQasa View** tile. If absent, an administrator can add **SmartQasa View** once per home.
 2. For a personal device, install **View** from Google Play. For a dedicated dashboard without Android management, install **View Kiosk** from Google Play. Neither uses a QR code.
@@ -90,11 +90,33 @@ Suite manages **SmartQasa View 0.4.3**. Direct registrations from 0.3.x through 
 
 ### Phone sensors
 
-In personal View on Android, open **View settings → Settings → Status and location → Phone sensors**. Choose the readings you want and turn on **Share with this home** for this registration. All 21 optional readings start off. These cover Wi-Fi, screen settings, sound and power. This feature requires a compatible personal View build. Older clients can continue to report their existing readings.
+Open **Settings → Devices & services → SmartQasa View** and select your
+phone. Expand the disabled entities in **Sensors** and **Diagnostic**.
+View lists 32 optional sensors and 113 optional diagnostics on an
+identified personal Android phone, even when sharing is off. The page
+also includes the existing View diagnostics and device tracker.
+Keep your existing registration. Older clients must have reported Phone
+mode at least once. Tablets keep their own controls.
 
-Open View to refresh the readings. Check **Reported at** on a sensor to see when it was sampled. The last shared reading can remain visible while View is in the background. Turning off a sensor or status sharing clears the corresponding readings when the home receives that change. History follows your Home Assistant retention policy.
+In personal View, open **View settings → Settings → Status and location →
+Phone sensors**. Select the readings for this home and turn on **Share
+with this home**. New readings start off. View keeps existing choices.
+Enabling a row in Home Assistant alone cannot start collection. If you
+manually disabled an entity in Home Assistant, enable it there as well.
 
-After the first compatible shared report, Home Assistant lists unselected readings under disabled entities. Enabling an entity in Home Assistant alone cannot start sharing. The dashboard capture and remote maintenance diagnostics move to the disabled list after a Phone report if you have left them at their defaults.
+**Geocoded location** shows an address when available. The GPS device
+tracker has a separate location setting. Other readings can depend on
+Android permissions, hardware, a connected car or Health Connect data.
+Older apps can send only the readings they support.
+
+Open View to refresh readings. Check **Reported at** for the last sample.
+A value can remain visible while View is in the background. Turning off
+sharing clears the shared readings when the home receives the change.
+Home Assistant history follows its retention policy.
+
+On upgrade, the original tablet-only capture and maintenance indicators
+on a phone move to the disabled list if they still have default settings.
+You can re-enable them on the entity page.
 
 ### Device info and battery history
 

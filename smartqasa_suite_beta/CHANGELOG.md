@@ -1,3 +1,11 @@
+## 0.1.32
+
+Includes **Dash 7.0.3-beta.24**, **SmartQasa View for Home Assistant 0.5.0** and **HA Utilities 2.4.9**. Updating from 0.1.31 restarts Home Assistant Core and refreshes Dash.
+
+- On the device page for a personal Android phone, expand the disabled entities under **Sensors** and **Diagnostic**. View now lists 32 optional sensors and 113 optional diagnostics, even with sharing off once the phone is identified.
+- **Geocoded location** is a separate address reading. The existing GPS tracker keeps its own location setting.
+- Keep your registration and choose what to share in **View settings → Settings → Status and location → Phone sensors**. New readings start off. Available values depend on the Android client, permissions, hardware and data sources.
+
 ## 0.1.31
 
 Includes **Dash 7.0.3-beta.23**, **SmartQasa View for Home Assistant 0.4.3** and **HA Utilities 2.4.9**. Updating from 0.1.30 restarts Home Assistant Core and refreshes Dash.
