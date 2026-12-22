@@ -64,7 +64,7 @@ The upgrade removes unmodified Suite wallpaper and legacy screensaver files when
 
 ## SmartQasa View
 
-Suite manages **SmartQasa View 0.4.2**. Direct registrations from 0.3.x, 0.4.0 and 0.4.1 keep their device and entity IDs, names, areas and settings. View works independently of Mobile App.
+Suite manages **SmartQasa View 0.4.3**. Direct registrations from 0.3.x through 0.4.2 keep their device and entity IDs, names, areas and settings. View works independently of Mobile App.
 
 1. Under **Settings → Devices & services**, keep the existing **SmartQasa View** tile. If absent, an administrator can add **SmartQasa View** once per home.
 2. For a personal device, install **View** from Google Play. For a dedicated dashboard without Android management, install **View Kiosk** from Google Play. Neither uses a QR code.
@@ -87,6 +87,14 @@ Suite manages **SmartQasa View 0.4.2**. Direct registrations from 0.3.x, 0.4.0 a
 - **Automatic updates** controls overnight updates on compatible managed tablets. Allow **Remote updates** and wait for the reported setting to change. Google Play handles updates to View and View Kiosk.
 - Unused Finder and GPS entities may move to **Disabled entities** when the device explicitly reports those features off. On supported tablets the old View timer and Assistant volume slider retire when their replacements are reported. Previous opt-outs and names are preserved.
 - For **Capture screen shot**, use a compatible kiosk with the dashboard visible. Allow **Capture screen shot** (previously **Dashboard capture**) in **View settings**. As a Home Assistant administrator, press **Capture screen shot** directly on one device page and check the timestamp on **Last dashboard image**. Allow up to 30 seconds. If a request fails, the previous image may remain visible. Keep the image link private.
+
+### Phone sensors
+
+In personal View on Android, open **View settings → Settings → Status and location → Phone sensors**. Choose the readings you want and turn on **Share with this home** for this registration. All 21 optional readings start off. These cover Wi-Fi, screen settings, sound and power. This feature requires a compatible personal View build. Older clients can continue to report their existing readings.
+
+Open View to refresh the readings. Check **Reported at** on a sensor to see when it was sampled. The last shared reading can remain visible while View is in the background. Turning off a sensor or status sharing clears the corresponding readings when the home receives that change. History follows your Home Assistant retention policy.
+
+After the first compatible shared report, Home Assistant lists unselected readings under disabled entities. Enabling an entity in Home Assistant alone cannot start sharing. The dashboard capture and remote maintenance diagnostics move to the disabled list after a Phone report if you have left them at their defaults.
 
 ### Device info and battery history
 

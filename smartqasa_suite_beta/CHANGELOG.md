@@ -1,3 +1,11 @@
+## 0.1.31
+
+Includes **Dash 7.0.3-beta.23**, **SmartQasa View for Home Assistant 0.4.3** and **HA Utilities 2.4.9**. Updating from 0.1.30 restarts Home Assistant Core and refreshes Dash.
+
+- **Phone sensors** — A compatible personal View app can share 21 optional Wi-Fi, screen, sound and power readings. Open **View settings → Settings → Status and location → Phone sensors**. Choose the readings you want and enable **Share with this home**. All 21 start off.
+- **Phone device page** — Check **Reported at** to see when View last sampled a reading. The last shared readings can remain visible while the app is in the background. The two unused tablet diagnostics move to the disabled list on phones unless customized.
+- **Site selectors** — The Mode and Phase helpers now appear as **Site Mode** and **Site Phase**. Their entity IDs, options and trigger buttons stay the same.
+
 ## 0.1.30
 
 Includes **Dash 7.0.3-beta.22**, **SmartQasa View for Home Assistant 0.4.2** and **HA Utilities 2.4.9**. When updating a standard 0.1.29 installation, Suite refreshes Dash without restarting Home Assistant Core.
