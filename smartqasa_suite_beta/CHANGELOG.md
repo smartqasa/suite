@@ -1,3 +1,9 @@
+## 0.1.37
+
+**Dash 7.0.3-beta.29** keeps the Screen and Screensaver sliders the same width when the minus and plus buttons appear. Under **More → This Device**, each phase name now sits above its pair of sliders. Your saved brightness levels stay the same.
+
+Updating from 0.1.36 refreshes Dash without restarting Home Assistant.
+
 ## 0.1.36
 
 Includes **Dash 7.0.3-beta.28**, **SmartQasa View for Home Assistant 0.5.1**, **HA Utilities 2.4.10** and **Scene Plus 0.1.17**. Updating from 0.1.35 restarts Home Assistant Core and refreshes Dash. Back up the system before updating.
