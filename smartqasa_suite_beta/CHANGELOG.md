@@ -1,3 +1,10 @@
+## 0.1.30
+
+Includes **Dash 7.0.3-beta.22**, **SmartQasa View for Home Assistant 0.4.2** and **HA Utilities 2.4.9**. When updating a standard 0.1.29 installation, Suite refreshes Dash without restarting Home Assistant Core.
+
+- **Phone rotation** — Dash handles changes in orientation once, including a turn between landscape sides. It keeps the dock aligned and retains compatibility with older browsers.
+- **New managed tablets** — **More → Administration → Provision Tablet** now shows the [View Managed 0.1.0-beta.14 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.14). Existing tablets can update in place without scanning another code. View and View Kiosk continue to use Google Play.
+
 ## 0.1.29
 
 Includes **Dash 7.0.3-beta.21**, **SmartQasa View for Home Assistant 0.4.2** and **HA Utilities 2.4.9**. Update Suite first and let Home Assistant restart and Dash refresh. Keep your existing registrations.
