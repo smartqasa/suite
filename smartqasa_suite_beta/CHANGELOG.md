@@ -1,3 +1,9 @@
+## 0.1.38
+
+**Dash 7.0.3-beta.30** shows Screen and Screensaver once above the phase brightness controls under **More → This Device**. Each slider uses the same control as a Light tile. Tap to reveal the percentage and − / + buttons, drag to adjust, and release to save. On narrow screens, the sun and moon distinguish the stacked sliders.
+
+Updating from 0.1.37 refreshes Dash without restarting Home Assistant.
+
 ## 0.1.37
 
 **Dash 7.0.3-beta.29** keeps the Screen and Screensaver sliders the same width when the minus and plus buttons appear. Under **More → This Device**, each phase name now sits above its pair of sliders. Your saved brightness levels stay the same.
