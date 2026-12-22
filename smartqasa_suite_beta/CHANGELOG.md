@@ -1,3 +1,11 @@
+## 0.1.29
+
+Includes **Dash 7.0.3-beta.21**, **SmartQasa View for Home Assistant 0.4.2** and **HA Utilities 2.4.9**. Update Suite first and let Home Assistant restart and Dash refresh. Keep your existing registrations.
+
+- **Oven action** — Open **More → Administration → Edit layout**, select an Area and choose **Layout → Actions → Oven** for the appliance. The shortcut opens the same controls as the oven tile. Opening it sends no command. You can still see the oven state when idle program readings are unavailable.
+- **View device pages** — **Kiosk Mode** shows reported protection even when remote changes are disabled. On a compatible tablet the display reports **Screensaver** while Dash is idle. Select **Dashboard** to wake it. **Automatic updates** controls the overnight View Managed schedule, subject to the tablet's Remote updates permission.
+- **Tablet setup** — The Pro enrollment QR now points to [View Managed 0.1.0-beta.13](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.13). Use it only on a new, unconfigured managed tablet. Update installed apps through their existing channel. Personal **View** and **View Kiosk** use Google Play.
+
 ## 0.1.28
 
 Includes **Dash 7.0.3-beta.20**, **SmartQasa View for Home Assistant 0.4.1** and **HA Utilities 2.4.9**. Upgrading from 0.1.27 restarts Home Assistant Core and refreshes Dash. Keep your existing View registrations.
