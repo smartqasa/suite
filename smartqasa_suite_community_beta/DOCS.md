@@ -9,7 +9,7 @@ The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta*
 - No site enrollment, monitoring credentials or secrets file is required. Six Home Assistant packages provide the local dashboard, schedules, modes and controls.
 - In **Settings → Automations & scenes**, create an automation from the SmartQasa battery, unavailable entity or UPS blueprint. Leave **Notification action** at its default to receive a Home Assistant notification, or enter an existing action such as `notify.mobile_app_phone`. UPS alerts only notify you.
 - Home Assistant keeps your recorder settings, history, exclusions and cleanup rules. Use Home Assistant for backups, Core restarts and host reboots. Installer recovery copies and installation restarts are separate.
-- Opening Dash leaves Fully Kiosk settings alone. Use **This Device** for the current display. Reload your browser if an updated Dash version has not appeared.
+- Use **More → This Device** for the current display. Reload your browser if an updated Dash version has not appeared.
 
 ## Install and verify
 
@@ -26,6 +26,12 @@ The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta*
 - The scheduler restores your lists on startup and applies automatic transitions such as Morning → Day → Evening → Night. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
 - Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Dash controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
 - Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
+
+## View and compact tablets
+
+Suite includes **SmartQasa View 0.5.1** for optional device registration. In Home Assistant, open **Settings → Devices & services** and add SmartQasa View if it is missing. Sign in on the device and choose **Register device** in View settings. Your existing Home Assistant dashboard and Mobile App registrations can stay in place.
+
+The View Kiosk and View Managed apps use the tablet layout even on small screens. Your Android settings control rotation. To display the battery percentage on an unplugged tablet, open **More → Administration → Edit layout → Home → Top bar**, select **Battery** and save. The reading comes from the tablet and does not require sharing diagnostics.
 
 ## Updates and recovery
 
