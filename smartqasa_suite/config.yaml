@@ -1,6 +1,6 @@
 name: SmartQasa Suite
 slug: smartqasa_suite
-version: 0.1.19
+version: 0.1.43
 description: Local Dash controls and editor, phases, modes, owner alerts, Scene Plus
   and Lucide Icons. Home Assistant manages backups and history.
 url: https://github.com/smartqasa/suite
