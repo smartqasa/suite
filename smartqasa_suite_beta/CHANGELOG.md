@@ -1,3 +1,12 @@
+## 0.1.48
+
+**SmartQasa Portal 7.0.3-beta.40** adds follow-up questions and named timers to Assist.
+
+- With an updated View app or a supported browser over HTTPS, Portal listens again after a reply. When **Listening for more…** appears, you have eight seconds to start a follow-up. Tap **Dismiss voice** to finish.
+- On a tablet, try “Set a timer called Pasta for ten minutes.” Portal adds Pasta to that tablet’s Clock. Keep Portal open for the alert.
+
+Portal refreshes automatically after a Pro upgrade from 0.1.47.
+
 ## 0.1.47
 
 **SmartQasa Portal 7.0.3-beta.39** brings saved layout changes to connected displays and gives each device its own voice reply volume.

@@ -29,7 +29,13 @@ The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta*
 
 ## Assist and motion
 
-Tap **Assist** in the dock to try voice control with a compatible View client or supported browser over HTTPS. Allow microphone access and choose a Home Assistant voice pipeline with speech recognition. Wait for **Listening** and say “Add milk to my shopping list.” On a tablet, try “Set a timer for five minutes” and keep Portal open for the alert.
+Tap **Assist** in the dock to try voice control with a compatible View client or supported browser over HTTPS. Allow microphone access and choose a Home Assistant voice pipeline with speech recognition. Wait for **Listening** and say “Add milk to my shopping list.”
+
+With microphone access granted, Portal can listen for another request after a successful reply. This requires an updated View app or a supported browser over HTTPS. The microphone reopens when the spoken reply ends, or as soon as the answer appears if speech is muted. When **Listening for more…** appears, start speaking within eight seconds. After “Turn on the Office lights,” try “Dim them to 30 percent.” Silence or an unrecognized phrase closes the conversation. You can make up to five follow-up requests in three minutes.
+
+Your Assist speech provider processes audio while Portal is listening. Nearby speech can sound like a command. Tap **Dismiss voice** to end the conversation.
+
+On a tablet, say “Set a timer called Pasta for ten minutes.” When Portal listens again, try “And set a tea timer for two minutes.” Both named timers appear in that tablet’s Clock. Keep Portal open on the tablet for the alerts.
 
 Tap the speaker in the voice window to adjust reply volume or mute speech. You can change the level during a reply. Each device remembers its level and mute setting. Written answers remain visible. The slider leaves the device’s media volume, Clock and room speakers unchanged. Use an updated View app or a supported browser over HTTPS.
 
