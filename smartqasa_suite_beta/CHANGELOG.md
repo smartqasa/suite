@@ -1,3 +1,13 @@
+## 0.1.42
+
+**Dash 7.0.3-beta.34** updates the enrollment code under **More → Administration → Provision Tablet** to [View Managed 0.1.0-beta.20](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.20). Use this code only for new tablets.
+
+The same code now supports Android 10 and 11 tablets that offer managed QR enrollment. These tablets use Android’s built-in setup flow. Enrollment on Android 12 and later is unchanged.
+
+Enrolled tablets running Android 10 or 11 support remote and automatic View updates and reboot. If one already runs beta.19 or earlier, install the signed beta.20 APK over the existing app once. Keep the registration. Protected app launch requires Android 11 or later. Third-party app management requires Android 12 or later.
+
+Updating Suite from 0.1.41 refreshes Dash without restarting Home Assistant. Existing tablets keep their settings. Update them in place without scanning the code.
+
 ## 0.1.41
 
 **Dash 7.0.3-beta.33** updates the enrollment code under **More → Administration → Provision Tablet** to [View Managed 0.1.0-beta.19](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.19). Use this code only for new tablets.
