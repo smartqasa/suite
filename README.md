@@ -1,6 +1,6 @@
 # SmartQasa Suite
 
-Choose **one app per Home Assistant OS system**. Each app includes Dash and its layout editor, HA Utilities, Essentials, Blueprints, Scene Plus and Lucide Icons. All four support AMD64 and ARM64.
+Choose **one app per Home Assistant OS system**. Each app includes Portal (formerly Dash) and its layout editor, HA Utilities, Essentials, Blueprints, Scene Plus and Lucide Icons. All four support AMD64 and ARM64.
 
 | Edition | Stable | Beta |
 | --- | --- | --- |

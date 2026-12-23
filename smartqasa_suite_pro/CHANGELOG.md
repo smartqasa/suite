@@ -1,3 +1,19 @@
+## 0.1.54
+
+Update View on enrolled tablets before restarting Home Assistant. The corrected Android app retries its connection while the integration starts. On protected Managed tablets, the PIN-unlocked permission review can open Android’s microphone prompt while kiosk protection stays on.
+
+**SmartQasa Portal 7.0.4** opens Edit layout on the panel and tab you were viewing. Tap a preview tab to edit its devices. The searchable device picker finds an existing tile by its label, Home Assistant name or entity ID so you can reuse it on another compatible tab. Setup sections start collapsed and new tile names omit redundant type words.
+
+On first use, phones follow device appearance. View Kiosk and View Managed follow sunrise and sunset. Portal remembers your selection at the same home address. Tablet photos have more space below them and motion icons sit slightly lower.
+
+**SmartQasa View 0.10.0** adds seven Android notification commands. Use the existing device action with Companion message and data fields. The matching Android app can request sensor and location updates, control high accuracy and change its connection mode. Kiosk and Managed can also adjust volume, brightness and the View display with the corresponding permissions. Review missing Android permissions in the unlocked View settings drawer.
+
+Since 0.1.43, Dash has become **Portal**. Each panel has one action row above its device tabs. Set the default tile height in Site settings and override it per tab. The View integration also adds zone tracking, timed Live Tracking, background sensor controls, notification actions and replies, Assist, NFC and an Android Auto editor for Personal View.
+
+**More → Administration → Provision Tablet** uses the [View Managed 0.1.1 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.1) for new tablets. Update enrolled tablets in place.
+
+Plan for a Home Assistant Core restart and a dashboard refresh. Keep existing View registrations. Update the Android app to use the new commands.
+
 ## 0.1.43
 
 Dash now uses the tablet layout on compact View Kiosk and View Managed displays and follows the orientation set by the app or browser. Saved layouts stay in place.
