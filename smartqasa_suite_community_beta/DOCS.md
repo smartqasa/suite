@@ -31,7 +31,7 @@ The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta*
 
 Tap **Assist** in the dock to try voice control with a compatible View client or supported browser over HTTPS. Allow microphone access and choose a Home Assistant voice pipeline with speech recognition. Wait for **Listening** and say “Add milk to my shopping list.”
 
-With microphone access granted, Portal can listen for another request after a successful reply. This requires an updated View app or a supported browser over HTTPS. The microphone reopens when the spoken reply ends, or as soon as the answer appears if spoken replies are turned off. When **Listening for more…** appears, start speaking within eight seconds. After “Turn on the Office lights,” try “Dim them to 30 percent.” Silence or an unrecognized phrase closes the conversation. You can make up to five follow-up requests in three minutes.
+With microphone access granted, Portal can listen for another request after a successful reply. This requires an updated View app or a supported browser over HTTPS. The microphone reopens when the spoken reply ends, or as soon as the answer appears if spoken replies are turned off. In the updated View app, **Listening for more…** appears once the microphone is recording. Start speaking within eight seconds. You can say “Okay, turn them off” to follow up on a light command. Saying “Okay” alone ends the conversation. After “Turn on the Office lights,” try “Dim them to 30 percent.” Silence or an unrecognized phrase closes the conversation. You can make up to five follow-up requests in three minutes.
 
 Your Assist speech provider processes audio while Portal is listening. Nearby speech can sound like a command. Tap **Dismiss voice** to end the conversation.
 
@@ -45,7 +45,11 @@ To control motion automation in an Area, open **Edit layout**, select the Area a
 
 ## View and compact tablets
 
-Suite includes **SmartQasa View 0.8.0** for optional device registration. In Home Assistant, open **Settings → Devices & services** and add SmartQasa View if it is missing. Sign in on the device and choose **Register device** in View settings. Your existing Home Assistant dashboard and Mobile App registrations can stay in place.
+Suite includes **SmartQasa View 0.9.0** for optional device registration. In Home Assistant, open **Settings → Devices & services** and add SmartQasa View if it is missing. Sign in on the device and choose **Register device** in View settings. Your existing Home Assistant dashboard and Mobile App registrations can stay in place.
+
+**Home notifications.** Update the Android app and reconnect it to this home. Enable **Home notifications** in View and allow Android notifications. Use `notify.send_message` for plain text. For rich alerts, choose the device’s `notify.view_…` action. You can add a countdown, progress bar, formatting or an icon. To stop current and queued spoken notifications on that device, send `command_stop_tts` as the message through the same action.
+
+When someone swipes away a rich alert, a connected device can send `mobile_app_notification_cleared` to Home Assistant. Filter by `device_id` and use a unique `tag` to identify the alert. Dismissal does not confirm that anyone read it. See [notification examples](https://github.com/smartqasa/view-android/blob/efa409c9621e61439c2fb4009336a52176ea04e3/docs/notifications.md).
 
 The View Kiosk and View Managed apps use the tablet layout even on small screens. Your Android settings control rotation. To display the battery percentage on an unplugged tablet, open **More → Administration → Edit layout → Home → Top bar**, select **Battery** and save. The reading comes from the tablet and does not require sharing diagnostics.
 

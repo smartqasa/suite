@@ -1,3 +1,12 @@
+## 0.1.51
+
+**SmartQasa Portal 7.0.3-beta.43** improves voice follow-ups. In the updated View app, the **Listening for more…** cue waits for the microphone. You still have eight seconds to begin speaking.
+
+- After a light command, try “Okay, turn them off.” Saying “Okay” alone ends the conversation. Portal also gives Android time to finish transcribing your reply.
+- **SmartQasa View 0.9.0** adds countdowns, elapsed time, progress bars, formatted messages and icons to the existing per-device notification action. Automations can respond to dismissed alerts and stop spoken notifications.
+
+Upgrading from 0.1.50 restarts Home Assistant Core. Reload Portal after installation. Keep your existing View registrations and update the Android apps through their usual channels.
+
 ## 0.1.50
 
 **SmartQasa Portal 7.0.3-beta.42** lets you cancel a timer by voice on the tablet where you set it.
