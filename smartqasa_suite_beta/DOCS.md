@@ -41,13 +41,13 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 
 Tap **Assist** in the dock to try voice control. Allow microphone access on the device and use a Home Assistant voice pipeline with speech recognition. The prototype works in a compatible View app or a supported browser over HTTPS. Wait for **Listening** and say “Add milk to my shopping list.” Tap the microphone again to stop listening. Home Assistant and your speech provider apply their own retention settings.
 
-With microphone access granted, Portal can listen for another request after a successful reply. This requires an updated View app or a supported browser over HTTPS. The microphone reopens when the spoken reply ends, or as soon as the answer appears if speech is muted. When **Listening for more…** appears, start speaking within eight seconds. After “Turn on the Office lights,” try “Dim them to 30 percent.” Silence or an unrecognized phrase closes the conversation. You can make up to five follow-up requests in three minutes.
+With microphone access granted, Portal can listen for another request after a successful reply. This requires an updated View app or a supported browser over HTTPS. The microphone reopens when the spoken reply ends, or as soon as the answer appears if spoken replies are turned off. When **Listening for more…** appears, start speaking within eight seconds. After “Turn on the Office lights,” try “Dim them to 30 percent.” Silence or an unrecognized phrase closes the conversation. You can make up to five follow-up requests in three minutes.
 
 Your Assist speech provider processes audio while Portal is listening. Nearby speech can sound like a command. Tap **Dismiss voice** to end the conversation.
 
 On a tablet, say “Set a timer called Pasta for ten minutes.” When Portal listens again, try “And set a tea timer for two minutes.” Both named timers appear in that tablet’s Clock. Keep Portal open on the tablet for the alerts.
 
-Tap the speaker in the voice window to adjust reply volume or mute speech. You can change the level during a reply. Each device remembers its level and mute setting. Written answers remain visible. The slider leaves the device’s media volume, Clock and room speakers unchanged. Use an updated View app or a supported browser over HTTPS.
+Tap the speaker in the voice window to adjust or mute sound. In View Kiosk and View Managed, **Media volume** follows the tablet’s volume buttons and controls all media on the current output, including a speaker dock. Opening the slider leaves the level unchanged. Personal View and browsers remember a separate level for spoken replies. Written answers remain visible when muted. Room speakers and Clock settings stay separate.
 
 When an administrator selects **Save** in the layout editor, connected displays using that layout load the changes automatically. An open dialog, voice session, full-screen panel or pending edit can finish first. Displays check for missed changes when they reconnect.
 

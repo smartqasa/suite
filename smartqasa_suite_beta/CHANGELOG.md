@@ -1,3 +1,12 @@
+## 0.1.49
+
+**SmartQasa Portal 7.0.3-beta.41** makes the voice slider follow the tablet’s volume buttons.
+
+- In View Kiosk and View Managed, tap the speaker in the voice window to see **Media volume**. It shows the current Android level, including when the tablet is docked.
+- Adjusting or muting Media affects other media on the same tablet. Personal View and browsers keep their separate voice level.
+
+Portal refreshes automatically after a Pro upgrade from 0.1.48.
+
 ## 0.1.48
 
 **SmartQasa Portal 7.0.3-beta.40** adds follow-up questions and named timers to Assist.
