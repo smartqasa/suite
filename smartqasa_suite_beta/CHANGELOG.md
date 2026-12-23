@@ -1,3 +1,14 @@
+## 0.1.46
+
+**SmartQasa Portal 7.0.3-beta.38** replaces the Dash name in the sidebar. Your saved layout, custom sidebar name and existing `/smartqasa-dash` links stay in place.
+
+- Try **Assist** in the dock for tap-to-talk voice control on a compatible View client or secure browser. The prototype requires microphone access and a Home Assistant voice pipeline with speech recognition. Try a room command, add one item to the shopping list or set a Portal timer on a tablet.
+- The taller layout preview keeps the bottom dock visible. In **Edit layout**, select an Area and open **Layout → Motion automation** to pair a sensor with an automation. Tap the motion icon to pause or resume the automation. The sensor keeps reporting.
+- **SmartQasa View 0.8.0** adds an Android Auto editor for personal phones, connection diagnostics, optional background sensor updates and NFC tag support. Update the View app to use the new device features.
+- **More → Administration → Provision Tablet** shows the enrollment code for [View Managed 0.1.0-beta.23](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.23). Use the code only for new tablets. Update existing tablets in place.
+
+Upgrading from 0.1.45 restarts Home Assistant Core and refreshes Portal. Keep existing View registrations and settings.
+
 ## 0.1.43
 
 **Dash 7.0.3-beta.35** keeps the tablet layout in View Kiosk and View Managed on compact screens such as the Lenovo Tab M8, even when Android identifies the browser as mobile. Dash follows the orientation set by the app or browser. It no longer rotates the dashboard a second time.
