@@ -1,6 +1,6 @@
 name: SmartQasa Suite Beta
 slug: smartqasa_suite_community_beta
-version: 0.1.49
+version: 0.1.50
 description: Test the Community edition of Suite with local controls, schedules and
   owner alerts. Home Assistant manages backups and history.
 url: https://github.com/smartqasa/suite

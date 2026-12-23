@@ -35,9 +35,9 @@ With microphone access granted, Portal can listen for another request after a su
 
 Your Assist speech provider processes audio while Portal is listening. Nearby speech can sound like a command. Tap **Dismiss voice** to end the conversation.
 
-On a tablet, say “Set a timer called Pasta for ten minutes.” When Portal listens again, try “And set a tea timer for two minutes.” Both named timers appear in that tablet’s Clock. Keep Portal open on the tablet for the alerts.
+On a tablet, say “Set a timer called Pasta for ten minutes.” When Portal listens again, try “And set a tea timer for two minutes.” Both named timers appear in that tablet’s Clock. Say “Cancel the pasta timer” to remove just that timer. If more than one matches, Portal lists them. Say the number, or say “Cancel” to keep all of them. Keep Portal open on the tablet for the alerts.
 
-Tap the speaker in the voice window to adjust or mute sound. In View Kiosk and View Managed, **Media volume** follows the tablet’s volume buttons and controls all media on the current output, including a speaker dock. Opening the slider leaves the level unchanged. Personal View and browsers remember a separate level for spoken replies. Written answers remain visible when muted. Room speakers and Clock settings stay separate.
+Tap the speaker in the voice window to adjust or mute sound. In View Kiosk and View Managed, **Media volume** follows the tablet’s volume buttons and controls all media on the current output, including a speaker dock. Opening the slider leaves the level unchanged. With an updated View app or a supported browser, the follow-up countdown pauses while you adjust the volume. When listening resumes, you have eight seconds to speak. Personal View and browsers remember a separate level for spoken replies. Written answers remain visible when muted. Room speakers and Clock settings stay separate.
 
 When an administrator selects **Save** in the layout editor, connected displays using that layout load the changes automatically. An open dialog, voice session, full-screen panel or pending edit can finish first. Displays check for missed changes when they reconnect.
 

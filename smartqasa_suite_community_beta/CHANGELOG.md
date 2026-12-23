@@ -1,3 +1,13 @@
+## 0.1.50
+
+**SmartQasa Portal 7.0.3-beta.42** lets you cancel a timer by voice on the tablet where you set it.
+
+- Say “Cancel the pasta timer.” If more than one timer matches, Portal lists them. Say the number to choose one. Saying “Cancel” alone ends the follow-up without removing a timer.
+- In an updated View app or a supported browser, adjusting volume pauses the follow-up countdown. You get eight seconds to speak once listening resumes.
+- Written replies now appear as speech begins. If playback takes longer to start, Portal shows the text after 0.6 seconds.
+
+Reload Portal after upgrading from 0.1.49.
+
 ## 0.1.49
 
 **SmartQasa Portal 7.0.3-beta.41** makes the voice slider follow the tablet’s volume buttons.
