@@ -1,3 +1,9 @@
+## 0.1.43
+
+**Dash 7.0.3-beta.35** keeps the tablet layout in View Kiosk and View Managed on compact screens such as the Lenovo Tab M8, even when Android identifies the browser as mobile. Dash follows the orientation set by the app or browser. It no longer rotates the dashboard a second time.
+
+Updating from 0.1.42 refreshes Dash without restarting Home Assistant. This fix requires no View app update, new enrollment or change to your saved layout.
+
 ## 0.1.42
 
 **Dash 7.0.3-beta.34** updates the enrollment code under **More → Administration → Provision Tablet** to [View Managed 0.1.0-beta.20](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.20). Use this code only for new tablets.
