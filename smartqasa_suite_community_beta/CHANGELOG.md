@@ -1,3 +1,13 @@
+## 0.1.47
+
+**SmartQasa Portal 7.0.3-beta.39** brings saved layout changes to connected displays and gives each device its own voice reply volume.
+
+- Select **Save** in the layout editor. HA Utilities 2.4.11 tells each connected display using that layout to load the changes. Portal keeps the current Area and tab when they still exist.
+- Tap the speaker in the voice window to adjust the current reply or mute speech. Portal remembers the setting on this device. The written answer stays visible. Use an updated View app or a supported browser over HTTPS.
+- The motion icon now lines up with the Area name.
+
+Upgrading from 0.1.46 restarts Home Assistant Core. Reload Portal after installation. SmartQasa View stays at 0.8.0. Keep your existing registrations.
+
 ## 0.1.46
 
 **SmartQasa Portal 7.0.3-beta.38** replaces Dash in the sidebar. Existing layouts, custom sidebar names and `/smartqasa-dash` links keep working.

@@ -31,6 +31,10 @@ The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta*
 
 Tap **Assist** in the dock to try voice control with a compatible View client or supported browser over HTTPS. Allow microphone access and choose a Home Assistant voice pipeline with speech recognition. Wait for **Listening** and say “Add milk to my shopping list.” On a tablet, try “Set a timer for five minutes” and keep Portal open for the alert.
 
+Tap the speaker in the voice window to adjust reply volume or mute speech. You can change the level during a reply. Each device remembers its level and mute setting. Written answers remain visible. The slider leaves the device’s media volume, Clock and room speakers unchanged. Use an updated View app or a supported browser over HTTPS.
+
+When an administrator selects **Save** in the layout editor, connected displays using that layout load the changes automatically. An open dialog, voice session, full-screen panel or pending edit can finish first. Displays check for missed changes when they reconnect.
+
 To control motion automation in an Area, open **Edit layout**, select the Area and choose **Layout → Motion automation**. Pair a sensor and automation, then save. Tap the motion icon to pause or resume the automation. The sensor keeps reporting.
 
 ## View and compact tablets
