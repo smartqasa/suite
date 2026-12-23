@@ -1,3 +1,13 @@
+## 0.1.53
+
+**SmartQasa Portal 7.0.3** opens Edit layout on the panel and tab you were viewing. Tap a preview tab to edit its devices. The searchable device picker finds an existing tile by its label, Home Assistant name or entity ID so you can reuse it on another compatible tab. Setup sections start collapsed and new tile names omit redundant type words.
+
+On first use, phones follow device appearance. View Kiosk and View Managed follow sunrise and sunset. Portal remembers your selection at the same home address. Tablet photos have more space below them and motion icons sit slightly lower.
+
+**SmartQasa View 0.10.0** adds seven Android notification commands. Use the existing device action with Companion message and data fields. The matching Android app can request sensor and location updates, control high accuracy and change its connection mode. Kiosk and Managed can also adjust volume, brightness and the View display with the corresponding permissions. Review missing Android permissions in the unlocked View settings drawer.
+
+Plan for a Home Assistant Core restart and a dashboard refresh. Keep existing View registrations. Update the Android app to use the new commands.
+
 ## 0.1.52
 
 **SmartQasa Portal 7.0.3-beta.44** adds a site default for device tile height. Each device tab and the whole-house Home grid can override it. **Variable** keeps the existing compact layout. **Fixed** aligns each row to its tallest tile. The info button explains both options.

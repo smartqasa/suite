@@ -22,6 +22,10 @@ The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta*
 
 ## Everyday use
 
+- Open **More → Administration → Edit layout** on the panel you want to change. Tap a tab in the live preview to work on its devices. This leaves the saved starting tab in place.
+- In **Device to add**, type a few letters of the tile name, Home Assistant name or entity ID. You can reuse an existing device on another compatible tab. A new light named Front Door Light starts as Front Door. Edit the name to change it.
+- Under **More → This Device → Display mode**, phones start with **Follow device**. View Kiosk and View Managed start with **Sunrise and sunset**. Updates retain the saved mode when using the same Home Assistant address.
+
 - Each Area panel has one set of actions above the tabs. Under **Edit layout → Layout**, choose **Actions** to edit them for the whole panel. Choose **Devices** to edit the tiles on a specific tab. Switching tabs only changes the devices.
 - In **Edit layout → Site settings → Panel defaults**, choose **Default tile height**. **Variable** lets smaller device tiles stack beside taller controls and keeps the existing layout. **Fixed** aligns each row to its tallest tile.
 - In **Layout → Devices**, choose a device tab and set **Tile height**. The choice only affects that tab. The whole-house Home grid has its own choice. Select **Site default** to follow the site again. Tap the info button for an explanation and check the preview before saving.
@@ -49,7 +53,11 @@ To control motion automation in an Area, open **Edit layout**, select the Area a
 
 ## View and compact tablets
 
-Suite includes **SmartQasa View 0.9.0** for optional device registration. In Home Assistant, open **Settings → Devices & services** and add SmartQasa View if it is missing. Sign in on the device and choose **Register device** in View settings. Your existing Home Assistant dashboard and Mobile App registrations can stay in place.
+Suite includes **SmartQasa View 0.10.0** for optional device registration. In Home Assistant, open **Settings → Devices & services** and add SmartQasa View if it is missing. Sign in on the device and choose **Register device** in View settings. Your existing Home Assistant dashboard and Mobile App registrations can stay in place.
+
+**Android notification commands.** With the updated View app and integration, use the device’s `notify.view_…` action. Put `command_update_sensors` or `request_location_update` in `message`. The other supported messages are `command_high_accuracy_mode`, `command_persistent_connection` and, for tablets, `command_volume_level`, `command_screen_brightness_level` and `command_screen_on`. See [View examples and permissions](https://github.com/smartqasa/view-android/blob/main/docs/notifications.md#use-android-notification-commands). Plain `notify.send_message` always sends text.
+
+**Android permissions.** In View Kiosk or View Managed, unlock View settings and open **Permissions → Request all permissions**. Approve or decline Android prompts. For a blocked prompt, open the app’s settings from the review. Return to View to resume kiosk protection. Location sharing and remote controls are separate choices.
 
 **Home notifications.** Update the Android app and reconnect it to this home. Enable **Home notifications** in View and allow Android notifications. Use `notify.send_message` for plain text. For rich alerts, choose the device’s `notify.view_…` action. You can add a countdown, progress bar, formatting or an icon. To stop current and queued spoken notifications on that device, send `command_stop_tts` as the message through the same action.
 
