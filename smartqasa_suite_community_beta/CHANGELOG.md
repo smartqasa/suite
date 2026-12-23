@@ -1,3 +1,11 @@
+## 0.1.52
+
+**SmartQasa Portal 7.0.3-beta.44** adds a site default for device tile height. Each device tab and the whole-house Home grid can override it. **Variable** keeps the existing compact layout. **Fixed** aligns each row to its tallest tile. The info button explains both options.
+
+Each Area panel shows one shared set of actions above the tabs. Switching tabs changes only the devices. Choose **Actions** in the panel layout editor to edit the shared set. Previous custom tab placements no longer appear.
+
+Action tiles are four pixels taller on tablets and phones. Their widths stay the same.
+
 ## 0.1.51
 
 **SmartQasa Portal 7.0.3-beta.43** improves voice follow-ups. In the updated View app, the **Listening for more…** cue waits for the microphone. You still have eight seconds to begin speaking.

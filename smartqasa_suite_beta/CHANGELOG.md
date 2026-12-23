@@ -1,3 +1,13 @@
+## 0.1.52
+
+**SmartQasa Portal 7.0.3-beta.44** adds a site default for device tile height. Each device tab and the whole-house Home grid can override it. **Variable** keeps the existing compact layout. **Fixed** aligns each row to its tallest tile. The info button explains both options.
+
+Each Area panel shows one shared set of actions above the tabs. Switching tabs changes only the devices. Choose **Actions** in the panel layout editor to edit the shared set. Previous custom tab placements no longer appear.
+
+Action tiles are four pixels taller on tablets and phones. Their widths stay the same.
+
+**Provision Tablet** now uses the [View Managed 0.1.0-beta.28 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.28). Update existing tablets in place. The new app reuses the unlocked settings session when you confirm a protection change. Enabling protection locally can set View as Home. Upgrading keeps the current Home app.
+
 ## 0.1.51
 
 **SmartQasa Portal 7.0.3-beta.43** improves voice follow-ups. In the updated View app, the **Listening for more…** cue waits for the microphone. You still have eight seconds to begin speaking.

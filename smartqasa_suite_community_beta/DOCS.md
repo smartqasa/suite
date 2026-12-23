@@ -22,6 +22,10 @@ The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta*
 
 ## Everyday use
 
+- Each Area panel has one set of actions above the tabs. Under **Edit layout → Layout**, choose **Actions** to edit them for the whole panel. Choose **Devices** to edit the tiles on a specific tab. Switching tabs only changes the devices.
+- In **Edit layout → Site settings → Panel defaults**, choose **Default tile height**. **Variable** lets smaller device tiles stack beside taller controls and keeps the existing layout. **Fixed** aligns each row to its tallest tile.
+- In **Layout → Devices**, choose a device tab and set **Tile height**. The choice only affects that tab. The whole-house Home grid has its own choice. Select **Site default** to follow the site again. Tap the info button for an explanation and check the preview before saving.
+
 - In **More → Home Settings**, administrators can change the weekly **Phase Schedule** and edit **Phases & Modes**. Select another phase or mode before removing the active one. Renames keep weekly times. New phases start with all days skipped. Review your own automations after renaming entries.
 - The scheduler restores your lists on startup and applies automatic transitions such as Morning → Day → Evening → Night. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
 - Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Portal controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
@@ -55,6 +59,7 @@ The View Kiosk and View Managed apps use the tablet layout even on small screens
 
 ### Set up your device
 
+- View Kiosk lets you choose View as the Android Home app during setup or keep your current launcher. You can change it later in View settings.
 - For optional background reports, open **View settings → Settings → Status and location** in View. Enable **Share with this home** and **Background sensor updates**. Once the device checks in, open its Home Assistant device page to set **Sensor update frequency**, request a reading with **Update sensors now** or check **Last sensor update**. Android can delay scheduled reports.
 - For room commands, assign the registered device to its Home Assistant area. Open **View settings → Settings → Assist** and enable **Use this device’s area**.
 - To check the route, sign-in and registration, open **View settings → Connection and diagnostics → Test connection**. For a device with an NFC reader, use **View settings → NFC tags** to scan or write Home Assistant tags. Scanning a tag can run an automation immediately.
