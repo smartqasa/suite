@@ -1,3 +1,13 @@
+## 0.1.41
+
+**Dash 7.0.3-beta.33** updates the enrollment code under **More → Administration → Provision Tablet** to [View Managed 0.1.0-beta.19](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.19). Use this code only for new tablets.
+
+On new tablets, setup preselects Start on boot, supported remote controls, Remote updates and Automatic updates. The initial update channel is Stable. Local HTTP access is preselected only for a local HTTP address on the chosen trusted home network. View checks the network again when you save.
+
+Remote controls require sharing. Kiosk protection requires a PIN and stays off until enabled.
+
+Updating from 0.1.40 refreshes Dash without restarting Home Assistant. Existing tablets keep their settings and update through View.
+
 ## 0.1.40
 
 **Dash 7.0.3-beta.32** fixes a thin line that could appear along the left edge of a kiosk dashboard when Home Assistant switched sidebar layouts during startup. The sidebar remains available outside kiosk mode.
