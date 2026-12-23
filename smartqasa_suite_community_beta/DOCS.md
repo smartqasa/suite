@@ -9,14 +9,14 @@ The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta*
 - No site enrollment, monitoring credentials or secrets file is required. Six Home Assistant packages provide the local dashboard, schedules, modes and controls.
 - In **Settings → Automations & scenes**, create an automation from the SmartQasa battery, unavailable entity or UPS blueprint. Leave **Notification action** at its default to receive a Home Assistant notification, or enter an existing action such as `notify.mobile_app_phone`. UPS alerts only notify you.
 - Home Assistant keeps your recorder settings, history, exclusions and cleanup rules. Use Home Assistant for backups, Core restarts and host reboots. Installer recovery copies and installation restarts are separate.
-- Use **More → This Device** for the current display. Reload your browser if an updated Dash version has not appeared.
+- Use **More → This Device** for the current display. Reload your browser if an updated Portal version has not appeared.
 
 ## Install and verify
 
 1. Use Home Assistant OS on AMD64 or ARM64 with Core 2026.10.1 or later. Back up the configuration and app data. Keep customizations outside the paths shipped by Suite. Run only one Suite app on a system.
 2. Choose **Install**. Home Assistant downloads the image for this system and leaves the app stopped.
 3. Choose **Start** when a Core restart is convenient. Suite registers packages under `/config/smartqasa/packages/`, checks configuration and can restart Core. The installer saves recovery copies before replacing files.
-4. Open **Log** and look for `installed` or `current`. Open **Dash** from the sidebar. Sign in as a Home Assistant administrator to edit the layout under **More → Administration**.
+4. Open **Log** and look for `installed` or `current`. Open **Portal** (formerly Dash) from the sidebar. The URL and any custom sidebar name stay the same. Sign in as a Home Assistant administrator to edit the layout under **More → Administration**.
 
 **Full install** is reserved and has no effect. The app you installed determines the edition.
 
@@ -24,19 +24,32 @@ The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta*
 
 - In **More → Home Settings**, administrators can change the weekly **Phase Schedule** and edit **Phases & Modes**. Select another phase or mode before removing the active one. Renames keep weekly times. New phases start with all days skipped. Review your own automations after renaming entries.
 - The scheduler restores your lists on startup and applies automatic transitions such as Morning → Day → Evening → Night. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
-- Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Dash controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
+- Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Portal controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
 - Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
+
+## Assist and motion
+
+Tap **Assist** in the dock to try voice control with a compatible View client or supported browser over HTTPS. Allow microphone access and choose a Home Assistant voice pipeline with speech recognition. Wait for **Listening** and say “Add milk to my shopping list.” On a tablet, try “Set a timer for five minutes” and keep Portal open for the alert.
+
+To control motion automation in an Area, open **Edit layout**, select the Area and choose **Layout → Motion automation**. Pair a sensor and automation, then save. Tap the motion icon to pause or resume the automation. The sensor keeps reporting.
 
 ## View and compact tablets
 
-Suite includes **SmartQasa View 0.5.1** for optional device registration. In Home Assistant, open **Settings → Devices & services** and add SmartQasa View if it is missing. Sign in on the device and choose **Register device** in View settings. Your existing Home Assistant dashboard and Mobile App registrations can stay in place.
+Suite includes **SmartQasa View 0.8.0** for optional device registration. In Home Assistant, open **Settings → Devices & services** and add SmartQasa View if it is missing. Sign in on the device and choose **Register device** in View settings. Your existing Home Assistant dashboard and Mobile App registrations can stay in place.
 
 The View Kiosk and View Managed apps use the tablet layout even on small screens. Your Android settings control rotation. To display the battery percentage on an unplugged tablet, open **More → Administration → Edit layout → Home → Top bar**, select **Battery** and save. The reading comes from the tablet and does not require sharing diagnostics.
+
+### Set up your device
+
+- For optional background reports, open **View settings → Settings → Status and location** in View. Enable **Share with this home** and **Background sensor updates**. Once the device checks in, open its Home Assistant device page to set **Sensor update frequency**, request a reading with **Update sensors now** or check **Last sensor update**. Android can delay scheduled reports.
+- For room commands, assign the registered device to its Home Assistant area. Open **View settings → Settings → Assist** and enable **Use this device’s area**.
+- To check the route, sign-in and registration, open **View settings → Connection and diagnostics → Test connection**. For a device with an NFC reader, use **View settings → NFC tags** to scan or write Home Assistant tags. Scanning a tag can run an automation immediately.
+- To configure Android Auto, sign in to Home Assistant as an administrator and open **SmartQasa View** from the sidebar. Select a personal phone, choose **Driving tabs**, add controls and review **Car preview** before selecting **Save layout**. When app lock is enabled, Android Auto stays blocked unless you allow access for this home. Anyone with access to the connected car screen can then use the saved controls.
 
 ## Updates and recovery
 
 Use **Settings → Updates**. Updating a running app can apply changes immediately. To choose when this happens, stop the app first and start it when ready. Existing Suite apps use separate installation records even when they share paths. Arrange any change of edition manually.
 
-Starting the app restores missing or edited files at its installation paths. Suite keeps your layout and UI automations, scripts and scenes. It can update older Essentials references in active YAML and the Dash layout. If `reference_files` appears in the log, review external dashboards, templates and voice routines for older references. Allow configuration checks and Core restarts to finish.
+Starting the app restores missing or edited files at its installation paths. Suite keeps your layout and UI automations, scripts and scenes. It can update older Essentials references in active YAML and the Portal layout. If `reference_files` appears in the log, review external dashboards, templates and voice routines for older references. Allow configuration checks and Core restarts to finish.
 
 If the installer rolls back, fix the problem reported in **Log**. To retry the same release, enter the logged **Recovery ID**, restart the app and clear the option after success.
