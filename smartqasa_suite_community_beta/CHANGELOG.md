@@ -1,3 +1,9 @@
+## 0.1.54
+
+**SmartQasa Portal 7.0.4** is paired with SmartQasa View 0.10.0 and the Android notification commands introduced in the last beta. Update View on enrolled tablets before restarting Home Assistant. The corrected Android app retries its connection while the integration starts. On protected Managed tablets, the PIN-unlocked permission review can open Android’s microphone prompt while kiosk protection stays on.
+
+Upgrading from 0.1.53 refreshes the dashboard. Earlier versions may require a Home Assistant Core restart.
+
 ## 0.1.53
 
 **SmartQasa Portal 7.0.3** opens Edit layout on the panel and tab you were viewing. Tap a preview tab to edit its devices. The searchable device picker finds an existing tile by its label, Home Assistant name or entity ID so you can reuse it on another compatible tab. Setup sections start collapsed and new tile names omit redundant type words.

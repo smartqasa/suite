@@ -57,6 +57,8 @@ Suite includes **SmartQasa View 0.10.0** for optional device registration. In Ho
 
 **Android notification commands.** With the updated View app and integration, use the device’s `notify.view_…` action. Put `command_update_sensors` or `request_location_update` in `message`. The other supported messages are `command_high_accuracy_mode`, `command_persistent_connection` and, for tablets, `command_volume_level`, `command_screen_brightness_level` and `command_screen_on`. See [View examples and permissions](https://github.com/smartqasa/view-android/blob/main/docs/notifications.md#use-android-notification-commands). Plain `notify.send_message` always sends text.
 
+**Android devices.** Update View on enrolled tablets before restarting Home Assistant. The corrected Android app retries its connection while the integration starts. On protected Managed tablets, the PIN-unlocked permission review can open Android’s microphone prompt while kiosk protection stays on.
+
 **Android permissions.** In View Kiosk or View Managed, unlock View settings and open **Permissions → Request all permissions**. Approve or decline Android prompts. For a blocked prompt, open the app’s settings from the review. Return to View to resume kiosk protection. Location sharing and remote controls are separate choices.
 
 **Home notifications.** Update the Android app and reconnect it to this home. Enable **Home notifications** in View and allow Android notifications. Use `notify.send_message` for plain text. For rich alerts, choose the device’s `notify.view_…` action. You can add a countdown, progress bar, formatting or an icon. To stop current and queued spoken notifications on that device, send `command_stop_tts` as the message through the same action.
