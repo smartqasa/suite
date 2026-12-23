@@ -9,7 +9,7 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 - Supply `monitor_auth_token` in Home Assistant secrets as the complete monitoring authorization header. Configure `input_text.site_id`, Watchman and `notify.smartqasa_support`. Keep credentials out of public web files. Review notification destinations and all equipment targets.
 - With a configured site ID, the system sends the site identifier, version, backup status, performance and UPS information to SmartQasa monitoring on startup, every five minutes and on selected UPS changes. Watchman reports include missing entities and actions at startup, 07:30 and 19:30 local time. Review battery, unavailable entity and UPS support alerts. The critical UPS blueprint can shut down the host.
 - The nine installed packages include a recorder policy with 30 days of history, automatic purge and repack, and exclusions. Review existing recorder settings first. Scheduled maintenance runs a backup at 03:00 local time. Manual backup, Core restart and host reboot require administrator access.
-- Review installer policies, system dashboard defaults, screensaver and wallpaper settings before opening Dash on a Fully Kiosk tablet. Pro can provision devices and refresh or reboot tablets together. The shade timeout stops `cover.all_window_shades` after 90 seconds of continuous movement. Dash updates can refresh browsers.
+- Review installer policies, system dashboard defaults and screensaver settings before opening Dash on a tablet. The shade timeout stops `cover.all_window_shades` after 90 seconds of continuous movement. Dash updates can refresh browsers.
 
 ## Install and verify
 
@@ -26,6 +26,124 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 - The scheduler restores your lists on startup and applies automatic transitions such as Morning → Day → Evening → Night. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
 - Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Dash controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
 - Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
+
+### Dash layout and tablet power
+
+- For the monitoring ID, use **More → Administration → Site ID** under **System**. Only a Home Assistant administrator can edit it. Use the ID assigned by monitoring. **Design Dedication** stays in **More → Home Settings**.
+- In the Dash editor, open **Home → Top bar**. The default order is Open windows, Open doors, Open garages, Unlocked doors, Battery, Weather and Clock. Saved lists keep their selections and order. Check **Battery** to add it, then drag it to the desired position and save.
+- View Managed beta.12 and View Kiosk internal.2 can display the local battery reading when the tablet is unplugged. Status sharing is optional. Below 20%, the icon pulses in rose or stays rose with reduced motion enabled. The percentage remains steady. The native low-battery warning works independently.
+- Add an individual water heater to Overview or a custom tab. Existing configured Water Heaters tabs still work.
+- For an installed Android app, select an Area and tab in **Edit layout → Layout → Actions**. Choose **Android app → Add action**, name it and paste a View app link or enter the package and optional launcher activity. Save the layout. A tap opens the app on that device in a compatible View, View Kiosk or View Managed client.
+
+### Door and window sensors
+
+Choose the door and window sensor sources under **Home → Top bar**. Tap an open indicator on a tablet to see individual sensors. Open doors and windows have highlighted icons, closed contacts have muted outlines, and unavailable contacts have warning icons. The list updates automatically.
+
+### Home Connect oven
+
+1. Open **More → Administration → Edit layout**. For an Area shortcut, select the Area, open **Layout → Actions** and choose **Oven** with the appliance name. Add the action and save. For a device tile on Home or an Area, use **Layout → Devices** and add **Oven controls**. Existing sensor tiles stay read-only.
+2. Open the Oven action or tile. Opening the controls sends no command. Turn on the oven if needed. Tap a cooking program. A dashed border means the oven hasn’t confirmed it yet. Once the oven reports the program and its temperature, tap a preset or adjust the target and press **Set temperature**.
+3. Check the temperature and cook time reported by the oven. **Preheat** starts the selected program and continues cooking after the oven reaches temperature. The oven must report Ready, a closed door and remote start enabled. Choosing a program alone does not start heating.
+4. During cooking, adjust the temperature and use **Pause**, **Resume** or **Stop** when supported. Program readings may disappear when the oven is off. The actual cavity temperature remains visible when available.
+
+## Dash screensaver
+
+Open **More → Administration → Edit layout → Site settings → Screensaver**. Preview the layout, then **Save**. These settings apply to displays using this Dash layout.
+
+- **Start after** sets the inactivity delay. Choose 1, 2, 5, 10, 15, 30 or 60 minutes, or **Never**. The default is five minutes.
+- **Wake on motion** defaults to Normal. Low requires more movement. High responds to smaller changes. Choose **Off · Touch only** to disable motion wake. The first tap wakes the screen without pressing a control. Motion requires **Device settings → Wake on motion** in View and camera permission. Dash receives a local motion signal without images.
+- Choose 12-hour, 24-hour or hidden **Clock** and select the date, weather icon, temperature, humidity and **Design Dedication** separately. **Site settings → Weather** supplies current conditions. The dedication uses **More → Home Settings**. Hiding it here leaves the text intact.
+
+Dash manages the timer and wake behavior on View Managed beta.12 and View Kiosk internal.2. A compatible View client can request a return to the dashboard even with motion wake off. Install this Suite update first. Older clients control their own timing. New View Managed builds have no separate offline clock. Personal View and regular browsers do not start the screensaver automatically. With View Managed beta.13 or View Kiosk internal.3 and remote display enabled, **View display** shows **Screensaver** while Dash displays it. Choose **Dashboard** to dismiss it. Dash controls when the screensaver starts.
+
+The screensaver uses live Home Assistant state. The old weather and dedication writers have been retired. Existing files under `www/smartqasa/custom/` stay on disk and may remain publicly readable. Review any other consumers separately.
+
+Before upgrading from 0.1.19, check any tablet that still points to `/local/smartqasa/screensaver/index.html`. A tablet with that address saved can show a missing page while idle. The upgrade removes unmodified Suite wallpaper and legacy screensaver files when the previous installation identifies them as original. Custom files and previously installed brightness blueprints remain in place. Review any automations that used the retired tablet refresh or reboot scripts. Use the View device page for supported maintenance actions.
+
+## SmartQasa View
+
+Suite manages **SmartQasa View 0.5.1**. Direct registrations from 0.3.x through 0.5.0 keep their device and entity IDs, names, areas and settings. View works independently of Mobile App.
+
+1. Under **Settings → Devices & services**, keep the existing **SmartQasa View** tile. If absent, an administrator can add **SmartQasa View** once per home.
+2. For a personal device, install **View** from Google Play. For a dedicated dashboard without Android management, install **View Kiosk** from Google Play. Neither uses a QR code.
+3. Only **View Managed** uses QR enrollment. For an unconfigured Android 10+ tablet, a Home Assistant administrator can open **More → Administration → Provision Tablet** in Dash. On the Android welcome screen, tap the same spot six times, then scan the [View Managed 0.1.0-beta.20 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.0-beta.20). This grants Android Device Owner status. Removing management can require a factory reset. Update existing tablets through their original channel without scanning a code.
+4. Sign in to the home in the app, name the device and register it explicitly. Open **View settings** in the Home Assistant sidebar or, when hidden in Pro, **More → View settings** if available. The kiosk apps check their local PIN. Starting with View Managed beta.13, View internal.6 and View Kiosk internal.3, the drawer offers **Settings**, **Reload Dashboard** and **Exit View**. Connected Home Assistant administrators or users in active Dash Admin Mode can find **Android Settings** under **Settings → System** when permitted by device policy.
+5. Tap the device in **SmartQasa View** to open its page. Check **Last check-in**. Choose permissions in **View settings** on that device. Supported actions appear automatically under **Controls** and **Configuration** on its Home Assistant device page. Location sharing is optional. The tracker is unavailable without a valid fix. Enable notifications on the device to receive **Notifications → Send message** while connected.
+
+**Updating a tablet.** Install Suite first. Then update the existing app through its update channel. In View Managed, open **View settings → Settings → Software updates** to check for updates. Choose **Update now** when the new version appears. View Managed beta.17 keeps your current settings when you sign back in to the same home. Check any switches that an earlier version reset. The app cannot recover their previous values. If upgrading from beta.14 or earlier, sign in to Home Assistant again on the tablet and review permissions. Keep the existing registration. Open **View settings → Settings → Kiosk protection** to review **Start on boot**. To request a managed update from Home Assistant, first check **Remote updates** on that tablet.
+
+**Brightness and sound.** On a trusted connection, View Managed 0.1.0-beta.18 and compatible View Kiosk builds offer **More → This Device** controls. Use HTTPS or select your home network in View for local HTTP. Personal View and ordinary browsers omit these controls.
+
+- **Phase brightness** is on by default. Screen and Screensaver both start at 75% for Morning, 100% for Day, 50% for Evening, 15% for Night and 100% for other phases. A saved off setting or preset is respected. Adjust Screen and Screensaver separately for each phase. Select System at the left edge to follow Android. Dash stores the choices on that device for the current Home Assistant address. A manual brightness override takes precedence until the phase or its setting changes.
+- **Device volume** uses Android’s Media, Notifications, Alarms and System Sounds levels for all apps and phases. Tap a track to reveal the step buttons. Drag and release to adjust, or tap the speaker to mute where supported. Android may link streams or restrict them during Do Not Disturb.
+- Keep Dash open to hear timers and alarms. They use the Alarms channel, including during the Dash screensaver. The Clock volume slider adjusts both chimes within that level. Older clients use browser audio.
+
+**Reading freshness.** Use Last check-in to track the latest report. By default, each retained reading keeps the report time of its last value change. To restore the previous behavior, open **Settings → Devices & services → SmartQasa View → Configure** and enable **Update unchanged readings on every report**.
+
+**Upgrading direct registrations.** Keep the existing integration and devices. View no longer asks for a second set of permissions in Home Assistant. If you never submitted the previous form, supported controls appear automatically. When you submitted the form, it saved every visible unchecked box, including untouched ones. Those actions stay disabled.
+
+- To restore an action, open **Settings → Devices & services → Entities**, include disabled entities in the filter, select the entity, turn on **Enabled** and save. Allow time for reconnection. Check both **Capture screen shot** and **Last dashboard image** for capture, or both **Find my phone** and **Stop ringing** for the finder. Hiding an entity changes visibility only.
+- Review existing automations for **Restart View**, **Clear View cache and reload**, **Reboot Android device**, **Find my phone** and **Stop ringing**. Use `button.press` with the exact `entity_id` or an explicit list of button entity IDs. A device, area, label, group or all-buttons target alone cannot trigger these actions.
+- **Find my phone** requires a connected client with local permission. Ringing raises alarm volume to maximum. Older clients including beta.10 check that permission on the device, so a button can appear available even when the device will decline. On beta.10, reboot requires Android Device Owner and **Remote maintenance**. On View Managed beta.11, finder and reboot use separate permissions. Some options start selected when registering the first home on a managed tablet. Review these on the tablet before saving. Existing opt-outs stay off. Updating Suite grants no new device permissions.
+
+**Upgrading from 0.2.2** requires compatible clients. Record old IDs and references before updating. Older Mobile App clients cannot register directly. The first start removes View shortcuts and controls while preserving Mobile App registrations. Register each device in View, then check areas, permissions, people, dashboards, scripts and automations. Update old tracker and notification targets manually. Leave official Companion registrations in place.
+
+- **Kiosk administration** requires status sharing, a fresh Kiosk report and local permission for the requested control. Phone devices keep personal features.
+- **Kiosk Mode** is for eligible View Managed tablets. Set a PIN, verify local recovery, enable status sharing and grant the tablet's separate permission for remote Kiosk protection. A Home Assistant administrator can then operate the switch directly on that one device. Turning it off releases the Android restriction without changing the PIN or app. A fresh reading shows the actual state even if remote changes are blocked.
+- **Automatic updates** controls overnight updates on compatible managed tablets. Allow **Remote updates** and wait for the reported setting to change. Google Play handles updates to View and View Kiosk.
+- Unused Finder and GPS entities may move to **Disabled entities** when the device explicitly reports those features off. On supported tablets the old View timer and Assistant volume slider retire when their replacements are reported. Previous opt-outs and names are preserved.
+- For **Capture screen shot**, use a compatible kiosk with the dashboard visible. Allow **Capture screen shot** (previously **Dashboard capture**) in **View settings**. As a Home Assistant administrator, press **Capture screen shot** directly on one device page and check the timestamp on **Last dashboard image**. Allow up to 30 seconds. If a request fails, the previous image may remain visible. Keep the image link private.
+
+### Phone sensors
+
+Open **Settings → Devices & services → SmartQasa View** and select your
+phone. Expand the disabled entities in **Sensors** and **Diagnostic**.
+View lists 32 optional sensors and 113 optional diagnostics on an
+identified personal Android phone, even when sharing is off. The page
+also includes the existing View diagnostics and device tracker.
+Keep your existing registration. Older clients must have reported Phone
+mode at least once. Tablets keep their own controls.
+
+In personal View, open **View settings → Settings → Status and location →
+Phone sensors**. Select the readings for this home and turn on **Share
+with this home**. New readings start off. View keeps existing choices.
+Enabling a row in Home Assistant alone cannot start collection. If you
+manually disabled an entity in Home Assistant, enable it there as well.
+
+**Geocoded location** shows an address when available. The GPS device
+tracker has a separate location setting. Other readings can depend on
+Android permissions, hardware, a connected car or Health Connect data.
+Older apps can send only the readings they support.
+
+Open View to refresh readings. Check **Reported at** for the last sample.
+A value can remain visible while View is in the background. Turning off
+sharing clears the shared readings when the home receives the change.
+Home Assistant history follows its retention policy.
+
+On upgrade, the original tablet-only capture and maintenance indicators
+on a phone move to the disabled list if they still have default settings.
+You can re-enable them on the entity page.
+
+### Device info and battery history
+
+**Device info → Firmware** shows the last installed View version confirmed by the device. An available download alone never changes it. After upgrading Suite, allow the app to send a fresh report. View Managed beta.11, View internal.4 and View Kiosk internal.1 use normal shared status. View Managed beta.12, View internal.5 and View Kiosk internal.2 can also report the installed version alone on reconnect with **Share with this home** off. That report grants no permissions.
+
+Home Assistant can keep the last shared battery percentage and charging state across inactivity and restarts. Check **Reported at** before treating these as current. Turning off sharing clears them when Home Assistant receives the withdrawal, which can take until the next connection. Older clients can also send a withdrawal when backgrounded. A new report that omits a reading clears it. Live status and related control permissions still expire after seven minutes.
+
+### View apps
+
+Local launch shortcuts work with View internal.5, View Kiosk internal.2 and View Managed beta.12. Starting with View internal.6, View Kiosk internal.3 and View Managed beta.13, tap a configured shortcut to open the installed app directly. Earlier clients can require **Apps → Add app** on the device. Remote installation and removal require View Managed beta.12 or a compatible later build on an Android Device Owner tablet. The Play apps cannot manage APKs. Keep the dashboard open. Review **Remote app management** under **Apps** in View settings for this home. It can start selected on a new eligible tablet. Status sharing is optional.
+
+Sign in as a Home Assistant administrator and open **More → Administration → View apps** or the **View apps** sidebar entry. A Dash PIN alone cannot open it. Prefer verified HTTPS.
+
+For **trusted local HTTP**, select the trusted home network and enable **Local HTTP access** under **Remote administration** before turning on **Remote app management**. If app management is already enabled for HTTPS, turn it off and back on to include local access. Connect directly by private address or a `.local` name. Only tablets with a signed local connection appear over HTTP. Use verified HTTPS for proxies and external connections.
+
+The tablet remembers the home’s signing key on first local use. If it changes, check the server before restoring the original key or registering again. HTTP leaves logins, browser requests and app details unencrypted. Someone intercepting that traffic could read sessions or alter an administrator’s request.
+
+- **Install or update.** Select one tablet. Paste a public HTTPS link to a signed APK from a trusted publisher and press **Install**. Use a direct link ending in `.apk` without credentials, query or fragment. The limit is 200 MiB. Check the version confirmed by Android.
+- **Uninstall.** On the selected tablet, request **Show eligible apps**. Check the name, package and version in the temporary list. **Uninstall from tablet** immediately requests removal of the selected app and deletion of its local data.
+
+The panel keeps no catalog. It cannot launch apps or update View itself.
 
 ## Updates and recovery
 
