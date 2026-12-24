@@ -64,6 +64,14 @@ When an administrator selects **Save** in the layout editor, connected displays 
 
 To add a motion control in **Edit layout**, select an Area, open **Layout → Motion automation**, choose a sensor and the automation to pair with it, then save. Tapping the motion icon pauses or resumes the automation. The sensor continues to report motion.
 
+### Music Assistant playlists
+
+Open **Music → Sources** and tap the circular arrow next to a supported account to sync its playlists. If you are viewing that account’s playlists, Portal refreshes the list when the sync finishes. You can leave playlists unstarred and still see which Spotify account they belong to in **Discover** and **Sources**.
+
+To enable household playlist sync with the official local Music Assistant app, sign in as an administrator of both Home Assistant and Music Assistant. In **Developer tools → Actions**, run **HA Utilities → Connect playlist sync** with a Music Assistant player on that server. Home Assistant stores a revocable Music Assistant administrator token privately. Tablets keep their existing roles and never receive this token. To revoke the connection, run the same action for that server with **Disconnect** on.
+
+Signed-in residents can sync playlists only for sources they can see using a player they can control. Music Assistant administrators can also open the account and select **Sync Now** for all supported library categories.
+
 ### Thermostat Manager
 
 Adjusting a thermostat’s mode or target at the wall or in Portal pauses automatic control for that thermostat for six hours from the last adjustment. Changing either end of a Heat/Cool range also counts. Entering **Night** clears earlier holds. You can start a new hold during Night. Home Assistant restarts preserve active holds.

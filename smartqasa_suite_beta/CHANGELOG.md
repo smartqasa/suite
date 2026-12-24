@@ -1,3 +1,13 @@
+## 0.1.65
+
+**SmartQasa Portal 7.0.14** restores missing playlists in **Music → Sources**. Playlists without a heart now keep their Spotify badge and account in **Discover** and appear under the right source.
+
+Tap the circular arrow beside a supported account in **Sources** to sync only its playlists. Portal refreshes the playlist view when the sync finishes. Music Assistant administrators can still use **Sync Now** inside the account for all supported categories.
+
+**HA Utilities 2.4.15** adds **Connect playlist sync** for the official local Music Assistant app. An administrator of both systems can enable household playlist sync once. Residents can then sync playlists for sources they can see using a player they can control. Tablet roles stay unchanged.
+
+Upgrading from 0.1.64 restarts Home Assistant Core once, then refreshes Portal.
+
 ## 0.1.64
 
 **Thermostat Manager** now pauses automatic control for six hours after you change a thermostat’s mode, target temperature or either end of its Heat/Cool range. A new adjustment restarts the six hours for that thermostat. The others stay on schedule.
