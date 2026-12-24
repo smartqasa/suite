@@ -1,3 +1,14 @@
+## 0.1.61
+
+**SmartQasa Portal 7.0.10** adds two choices at the top of **More → Home Settings** for Home Assistant administrators.
+
+- **Background** lets you choose **Default** or **Christmas** separately for the panel and screensaver. Each display uses the image that matches its light or dark mode.
+- **Tile Opacity** adjusts how much of the background shows through tiles. Choose 50% to 100% for each mode. The defaults are 75% in dark mode and 80% in light mode.
+
+Portal Voice plays a short chime when the microphone starts listening after your first tap. The chime follows your volume and mute settings.
+
+Upgrading from 0.1.60 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.60
 
 **SmartQasa Portal 7.0.9** lets each compatible View Kiosk or View Managed tablet choose when its screensaver starts and how it wakes.

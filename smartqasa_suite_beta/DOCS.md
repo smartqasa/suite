@@ -24,6 +24,8 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 
 ## Everyday use
 
+- To change the appearance of a shared layout, open **More → Home Settings** as a Home Assistant administrator. In **Background**, choose **Default** or **Christmas** separately for the panel and screensaver. Select **Save** to apply the choices to displays using this layout. The Christmas images are included with Portal and follow each display’s light or dark mode.
+- In **Tile Opacity**, set a percentage for each mode. Lower values reveal more of the background. The range is 50% to 100%, with defaults of 75% for dark mode and 80% for light mode.
 - In **More → Home Settings**, administrators can change the weekly **Phase Schedule** and edit **Phases & Modes**. Select another phase or mode before removing the active one. Renames keep weekly times. New phases start with all days skipped. Review your own automations after renaming entries.
 - On startup, Suite restores your lists and keeps an early phase choice until the next scheduled change. If a later phase was due while offline, Suite selects it without pressing the phase button. Automations that follow the phase directly can still run. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
 - Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Portal controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
@@ -48,7 +50,7 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 
 ### Assist and motion
 
-Tap **Assist** in the dock to try voice control. Allow microphone access on the device and use a Home Assistant voice pipeline with speech recognition. The prototype works in a compatible View app or a supported browser over HTTPS. Wait for **Listening** and say “Add milk to my shopping list.” Tap the microphone again to stop listening. Home Assistant and your speech provider apply their own retention settings.
+Tap **Assist** in the dock to try voice control. Allow microphone access on the device and use a Home Assistant voice pipeline with speech recognition. The prototype works in a compatible View app or a supported browser over HTTPS. On the first tap, a short chime plays when the microphone starts listening. It follows the current volume and mute settings. Wait for **Listening** and say “Add milk to my shopping list.” Tap the microphone again to stop listening. Home Assistant and your speech provider apply their own retention settings.
 
 With microphone access granted, Portal can listen for another request after a successful reply. This requires an updated View app or a supported browser over HTTPS. The microphone reopens when the spoken reply ends, or as soon as the answer appears if spoken replies are turned off. In the updated View app, **Listening for more…** appears once the microphone is recording. Start speaking within eight seconds. You can say “Okay, turn them off” to follow up on a light command. Saying “Okay” alone ends the conversation. After “Turn on the Office lights,” try “Dim them to 30 percent.” Silence or an unrecognized phrase closes the conversation. You can make up to five follow-up requests in three minutes.
 
