@@ -25,7 +25,7 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 ## Everyday use
 
 - In **More → Home Settings**, administrators can change the weekly **Phase Schedule** and edit **Phases & Modes**. Select another phase or mode before removing the active one. Renames keep weekly times. New phases start with all days skipped. Review your own automations after renaming entries.
-- The scheduler restores your lists on startup and applies automatic transitions such as Morning → Day → Evening → Night. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
+- On startup, Suite restores your lists and keeps an early phase choice until the next scheduled change. If a later phase was due while offline, Suite selects it without pressing the phase button. Automations that follow the phase directly can still run. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
 - Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Portal controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
 - Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
 

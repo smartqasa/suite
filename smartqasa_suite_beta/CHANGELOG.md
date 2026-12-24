@@ -1,3 +1,9 @@
+## 0.1.56
+
+Restarting Home Assistant no longer presses the phase button. If you choose Night early, Suite keeps Night through a restart and skips the usual Night routine when its scheduled time arrives. If a later phase came due while Home Assistant was offline, Suite updates the phase without replaying button-triggered lighting or shade routines.
+
+Thermostats and other automations that follow the phase directly can still respond. Manual commands and the next scheduled change work as usual. Upgrading from 0.1.55 restarts Home Assistant Core.
+
 ## 0.1.55
 
 **SmartQasa Portal 7.0.5** and **SmartQasa View 0.11.0** add **Show camera**. A Home Assistant automation can show a live camera on selected View tablets. For example, display a doorbell camera for 30 seconds when a person arrives. The tablet chimes once when the alert opens, subject to Android notification volume and Do Not Disturb. Camera audio starts muted and the video closes automatically. Use **Media** to adjust the tablet’s media volume. **Mute** silences only the camera. Listen and Talk depend on camera support and permissions.
