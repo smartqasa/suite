@@ -1,3 +1,9 @@
+## 0.1.66
+
+**SmartQasa Portal 7.0.15** restores full-screen movement for the screensaver clock, weather and dedication on every background. The readout moves together and stays within the display edges. Your existing settings stay in place.
+
+Upgrading from 0.1.65 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.65
 
 **SmartQasa Portal 7.0.14** restores missing playlists in **Music → Sources**. Playlists without a heart now keep their Spotify badge and account in **Discover** and appear under the right source.

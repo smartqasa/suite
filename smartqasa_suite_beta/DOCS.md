@@ -93,6 +93,8 @@ Choose the door and window sensor sources under **Home → Top bar**. Tap an ope
 
 ## Portal screensaver
 
+The clock, weather and dedication move together across the available screen space on every background. The edges stay clear even as the size of the readout changes.
+
 Open **More → Administration → Edit layout → Site settings → Screensaver**. Preview the layout, then **Save**. These settings provide the defaults for displays using this Portal layout.
 
 - **Start after** sets the inactivity delay. Choose 1, 2, 5, 10, 15, 30 or 60 minutes, or **Never**. The default is five minutes.
