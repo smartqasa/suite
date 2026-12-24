@@ -1,3 +1,13 @@
+## 0.1.64
+
+**Thermostat Manager** now pauses automatic control for six hours after you change a thermostat’s mode, target temperature or either end of its Heat/Cool range. A new adjustment restarts the six hours for that thermostat. The others stay on schedule.
+
+Entering **Night** ends earlier holds. Adjustments made during Night start a fresh hold. **HA Utilities 2.4.14** keeps active holds across restarts. When **Disable During Guest Mode** is on, the automation leaves that thermostat alone throughout Guest mode, even at Night or when a hold expires.
+
+**SmartQasa Portal 7.0.13** restores tile fills and your saved opacity in light mode and on Coast, Pines and Skyline in both modes. Your settings are unchanged.
+
+Upgrading from 0.1.63 restarts Home Assistant Core once, then refreshes Portal.
+
 ## 0.1.63
 
 **SmartQasa Portal 7.0.12** and **HA Utilities 2.4.13** add **Coast**, **Pines** and **Skyline** to **More → Home Settings → Background**.

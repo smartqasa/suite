@@ -64,6 +64,14 @@ When an administrator selects **Save** in the layout editor, connected displays 
 
 To add a motion control in **Edit layout**, select an Area, open **Layout → Motion automation**, choose a sensor and the automation to pair with it, then save. Tapping the motion icon pauses or resumes the automation. The sensor continues to report motion.
 
+### Thermostat Manager
+
+Adjusting a thermostat’s mode or target at the wall or in Portal pauses automatic control for that thermostat for six hours from the last adjustment. Changing either end of a Heat/Cool range also counts. Entering **Night** clears earlier holds. You can start a new hold during Night. Home Assistant restarts preserve active holds.
+
+When a hold ends, Thermostat Manager checks the outdoor temperature, phase and site mode again. **Disable During Guest Mode** takes priority, so the automation skips that thermostat while Guest is active. It also skips adjustments during Entertain.
+
+A thermostat’s built-in schedule can look like a manual adjustment if the device reports a new target without its source. Changes in measured room temperature or heating and cooling activity alone leave the schedule running.
+
 ### Door and window sensors
 
 Choose the door and window sensor sources under **Home → Top bar**. Tap an open indicator on a tablet to see individual sensors. Open doors and windows have highlighted icons, closed contacts have muted outlines, and unavailable contacts have warning icons. The list updates automatically.
