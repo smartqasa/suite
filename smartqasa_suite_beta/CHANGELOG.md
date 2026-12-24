@@ -1,3 +1,9 @@
+## 0.1.58
+
+**SmartQasa Portal 7.0.7** aligns the doorbell volume slider with the outer edges of the buttons below it. Tap the slider to show the current level in the center and the **−** and **+** controls at the ends. Drag to adjust the tablet’s media volume. **Listen** and **Mute** still control only camera sound.
+
+Upgrading from 0.1.57 refreshes Portal without restarting Home Assistant Core. No View app update is needed for this change.
+
 ## 0.1.57
 
 **SmartQasa Portal 7.0.6** keeps the doorbell camera open while you use it. Touching the video or using the controls restarts the countdown on that tablet. The popup closes after the configured period of inactivity. The default is 30 seconds.
