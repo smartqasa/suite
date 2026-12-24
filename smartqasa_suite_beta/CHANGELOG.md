@@ -1,3 +1,13 @@
+## 0.1.59
+
+**SmartQasa Portal 7.0.8** lets you set tile widths separately for each Area tab. Choose the Area and tab in **Edit layout**, then open **Layout**. Below **Area sections**, choose **Devices** in **Section to edit**. Open **Tab settings** and set **Tab columns** and **Tab height** under **Panel layout**. Single panels use **Overview**.
+
+Choose **1**, **2**, **3** or **Site default**. Existing Area widths carry over, and a lone tile keeps its column width. Three columns fit at 1,000 CSS pixels and up. Phones keep one column. Home keeps its own grid setting.
+
+For new tablets, **More → Administration → Provision Tablet** now displays the [View Managed 0.1.2 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.2). Update enrolled tablets in place through View.
+
+Upgrading from 0.1.58 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.58
 
 **SmartQasa Portal 7.0.7** aligns the doorbell volume slider with the outer edges of the buttons below it. Tap the slider to show the current level in the center and the **−** and **+** controls at the ends. Drag to adjust the tablet’s media volume. **Listen** and **Mute** still control only camera sound.
