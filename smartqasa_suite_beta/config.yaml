@@ -1,6 +1,6 @@
 name: SmartQasa Suite Pro Beta
 slug: smartqasa_suite_beta
-version: 0.1.61
+version: 0.1.62
 description: Test the full SmartQasa Suite Pro candidate with managed services and
   site policies.
 url: https://github.com/smartqasa/suite

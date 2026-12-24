@@ -1,3 +1,12 @@
+## 0.1.62
+
+**SmartQasa Portal 7.0.11** and **HA Utilities 2.4.12** let signed-in residents open **More → Home Settings** and change **Background**, **Tile Opacity** and **Design Dedication** without Admin Mode.
+
+- Switch between **Panel** and **Screensaver** to choose their backgrounds independently. The new grid offers **Default**, **Christmas** and **Celebration**. Celebration includes fireworks for light and dark displays. Christmas has 10% more contrast in light mode.
+- Saved appearance settings apply to everyone using the layout. Changing the dedication still requires permission to control its Home Assistant helper. **Edit layout** and **Site ID** still require a Home Assistant administrator.
+
+Upgrading from 0.1.61 restarts Home Assistant Core once, then refreshes Portal.
+
 ## 0.1.61
 
 **SmartQasa Portal 7.0.10** adds two choices at the top of **More → Home Settings** for Home Assistant administrators.
