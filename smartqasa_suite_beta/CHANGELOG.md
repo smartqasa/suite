@@ -1,3 +1,11 @@
+## 0.1.60
+
+**SmartQasa Portal 7.0.9** lets each compatible View Kiosk or View Managed tablet choose when its screensaver starts and how it wakes.
+
+Open **More → This Device → Screensaver**. The first option in **Start after** and **Wake on motion** is **Inherit**, followed by the current site value. For example, set one tablet to start after 10 minutes and leave motion on **Inherit**. Changes take effect immediately. The clock, weather and other content stay the same across the site.
+
+Upgrading from 0.1.59 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.59
 
 **SmartQasa Portal 7.0.8** lets you set tile widths separately for each Area tab. Choose the Area and tab in **Edit layout**, then open **Layout**. Below **Area sections**, choose **Devices** in **Section to edit**. Open **Tab settings** and set **Tab columns** and **Tab height** under **Panel layout**. Single panels use **Overview**.

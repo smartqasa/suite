@@ -75,11 +75,13 @@ Choose the door and window sensor sources under **Home → Top bar**. Tap an ope
 
 ## Portal screensaver
 
-Open **More → Administration → Edit layout → Site settings → Screensaver**. Preview the layout, then **Save**. These settings apply to displays using this Portal layout.
+Open **More → Administration → Edit layout → Site settings → Screensaver**. Preview the layout, then **Save**. These settings provide the defaults for displays using this Portal layout.
 
 - **Start after** sets the inactivity delay. Choose 1, 2, 5, 10, 15, 30 or 60 minutes, or **Never**. The default is five minutes.
 - **Wake on motion** defaults to Normal. Low requires more movement. High responds to smaller changes. Choose **Off · Touch only** to disable motion wake. The first tap wakes the screen without pressing a control. Motion requires **Device settings → Wake on motion** in View and camera permission. Portal receives a local motion signal without images.
 - Choose 12-hour, 24-hour or hidden **Clock** and select the date, weather icon, temperature, humidity and **Design Dedication** separately. **Site settings → Weather** supplies current conditions. The dedication uses **More → Home Settings**. Hiding it here leaves the text intact.
+
+On a compatible View Kiosk or View Managed tablet, open **More → This Device → Screensaver**. **Start after** and **Wake on motion** each list **Inherit** first, with the current site value. Choose a different value to override just that setting on this tablet. Changes apply immediately. Select **Inherit** again to follow future site changes. The screen content stays shared.
 
 Portal manages the timer and wake behavior on compatible View Managed and View Kiosk builds. A compatible View client can request a return to the dashboard even with motion wake off. Install this Suite update first. Older clients control their own timing. New View Managed builds have no separate offline clock. Personal View and regular browsers do not start the screensaver automatically. With View Managed beta.13 or View Kiosk internal.3 and remote display enabled, **View display** shows **Screensaver** while Portal displays it. Choose **Dashboard** to dismiss it. Portal controls when the screensaver starts.
 
