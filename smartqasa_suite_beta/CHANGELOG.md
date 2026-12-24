@@ -1,3 +1,11 @@
+## 0.1.57
+
+**SmartQasa Portal 7.0.6** keeps the doorbell camera open while you use it. Touching the video or using the controls restarts the countdown on that tablet. The popup closes after the configured period of inactivity. The default is 30 seconds.
+
+If Android media volume is unavailable while Portal wakes, the popup checks again automatically. The slider shows the volume once the tablet reports it. Use **Listen** and **Mute** to control camera sound separately.
+
+Update enrolled tablets in place. New tablets can use the [View Managed 0.1.2-beta.2 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.2-beta.2) under **More → Administration → Provision Tablet**. Upgrading Suite from 0.1.56 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.56
 
 Restarting Home Assistant no longer presses the phase button. If you choose Night early, Suite keeps Night through a restart and skips the usual Night routine when its scheduled time arrives. If a later phase came due while Home Assistant was offline, Suite updates the phase without replaying button-triggered lighting or shade routines.
