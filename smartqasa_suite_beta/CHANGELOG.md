@@ -1,3 +1,11 @@
+## 0.1.55
+
+**SmartQasa Portal 7.0.5** and **SmartQasa View 0.11.0** add **Show camera**. A Home Assistant automation can show a live camera on selected View tablets. For example, display a doorbell camera for 30 seconds when a person arrives. The tablet chimes once when the alert opens, subject to Android notification volume and Do Not Disturb. Camera audio starts muted and the video closes automatically. Use **Media** to adjust the tablet’s media volume. **Mute** silences only the camera. Listen and Talk depend on camera support and permissions.
+
+You can include a lock control. Showing the camera never operates the lock or activates the microphone. To unlock during live video, tap **Unlock**, check the door name and tap **Confirm**.
+
+Update enrolled tablets in place. For new tablets, **More → Administration → Provision Tablet** uses the [View Managed 0.1.2-beta.1 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.2-beta.1). Existing registrations stay in place. The Suite upgrade from 0.1.54 restarts Home Assistant Core and refreshes Portal.
+
 ## 0.1.54
 
 **SmartQasa Portal 7.0.4** is paired with SmartQasa View 0.10.0 and the Android notification commands introduced in the last beta. Update View on enrolled tablets before restarting Home Assistant. The corrected Android app retries its connection while the integration starts. On protected Managed tablets, the PIN-unlocked permission review can open Android’s microphone prompt while kiosk protection stays on.

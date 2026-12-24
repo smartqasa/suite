@@ -88,7 +88,7 @@ The upgrade removes unmodified Suite wallpaper and legacy screensaver files when
 
 ## SmartQasa View
 
-Suite manages **SmartQasa View 0.10.0**. Direct registrations from 0.3.x through 0.9.0 keep their device and entity IDs, names, areas and settings. View works independently of Mobile App.
+Suite manages **SmartQasa View 0.11.0**. Direct registrations from 0.3.x through 0.10.0 keep their device and entity IDs, names, areas and settings. View works independently of Mobile App.
 
 **Android notification commands.** With the updated View app and integration, use the device’s `notify.view_…` action. Put `command_update_sensors` or `request_location_update` in `message`. The other supported messages are `command_high_accuracy_mode`, `command_persistent_connection` and, for tablets, `command_volume_level`, `command_screen_brightness_level` and `command_screen_on`. See [View examples and permissions](https://github.com/smartqasa/view-android/blob/main/docs/notifications.md#use-android-notification-commands). Plain `notify.send_message` always sends text.
 
@@ -102,7 +102,7 @@ When someone swipes away a rich alert, a connected device can send `mobile_app_n
 
 1. Under **Settings → Devices & services**, keep the existing **SmartQasa View** tile. If absent, an administrator can add **SmartQasa View** once per home.
 2. For a personal device, install **View** from Google Play. For a dedicated dashboard without Android management, install **View Kiosk** from Google Play. Neither uses a QR code.
-3. Only **View Managed** uses QR enrollment. For an unconfigured Android 10+ tablet, a Home Assistant administrator can open **More → Administration → Provision Tablet** in Portal. On the Android welcome screen, tap the same spot six times, then scan the [View Managed 0.1.1 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.1). This grants Android Device Owner status. Removing management can require a factory reset. Update existing tablets through their original channel without scanning a code.
+3. Only **View Managed** uses QR enrollment. For an unconfigured Android 10+ tablet, a Home Assistant administrator can open **More → Administration → Provision Tablet** in Portal. On the Android welcome screen, tap the same spot six times, then scan the [View Managed 0.1.2-beta.1 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.2-beta.1). This grants Android Device Owner status. Removing management can require a factory reset. Update existing tablets through their original channel without scanning a code.
 4. Sign in to the home in the app, name the device and register it explicitly. Open **View settings** in the Home Assistant sidebar or, when hidden in Pro, **More → View settings** if available. The kiosk apps check their local PIN. Starting with View Managed beta.13, View internal.6 and View Kiosk internal.3, the drawer offers **Settings**, **Reload Dashboard** and **Exit View**. Connected Home Assistant administrators or users in active Portal Admin Mode can find **Android Settings** under **Settings → System** when permitted by device policy.
 5. Tap the device in **SmartQasa View** to open its page. Check **Last check-in**. Choose permissions in **View settings** on that device. Supported actions appear automatically under **Controls** and **Configuration** on its Home Assistant device page. Location sharing is optional. The tracker is unavailable without a valid fix. Enable notifications on the device to receive **Notifications → Send message** while connected.
 
@@ -131,6 +131,15 @@ When someone swipes away a rich alert, a connected device can send `mobile_app_n
 - **Automatic updates** controls overnight updates on compatible managed tablets. Allow **Remote updates** and wait for the reported setting to change. Google Play handles updates to View and View Kiosk.
 - Unused Finder and GPS entities may move to **Disabled entities** when the device explicitly reports those features off. On supported tablets the old View timer and Assistant volume slider retire when their replacements are reported. Previous opt-outs and names are preserved.
 - For **Capture screen shot**, use a compatible kiosk with the dashboard visible. Allow **Capture screen shot** (previously **Dashboard capture**) in **View settings**. As a Home Assistant administrator, press **Capture screen shot** directly on one device page and check the timestamp on **Last dashboard image**. Allow up to 30 seconds. If a request fails, the previous image may remain visible. Keep the image link private.
+
+### Show camera on selected tablets
+
+In a Home Assistant automation, choose **SmartQasa View → Show camera**. Select the registered tablets and one camera. For a doorbell, you might trigger the automation when its person sensor turns on.
+
+- Use a compatible View app with Portal open, remote display access enabled and a live connection to this home. A disconnected tablet misses the alert. Wake dismisses the Portal screensaver. It cannot turn on a sleeping or locked Android device.
+- Set the duration from 5 to 300 seconds. The default is 30 seconds. A compatible tablet chimes when the alert opens, subject to Android notification volume and Do Not Disturb. A new detection on the same camera restarts the countdown without another chime. Use full screen if you prefer.
+- The stream starts muted. Tap **Listen** to hear the camera. The **Media** slider adjusts Android media volume on the tablet, including other media. Moving the slider leaves the camera’s mute setting and the notification chime volume unchanged. **Mute** silences only the camera. Tap **Talk** for two-way audio. Talk needs microphone access, a compatible View client and a WebRTC camera that supports two-way audio. If needed, enable **Two-way audio** in Home Assistant Labs. Closing the alert stops the stream and microphone.
+- The optional lock must be available. Both the caller and tablet account need access to the camera and selected lock. The alert never operates a lock on its own. During live video, tap **Unlock**, check the door name and tap **Confirm**. Tap **Cancel** to leave the lock unchanged. Groups and locks requiring a code are excluded.
 
 ### Phone sensors
 
