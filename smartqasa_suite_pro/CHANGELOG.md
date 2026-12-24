@@ -1,3 +1,19 @@
+## 0.1.59
+
+**SmartQasa Portal 7.0.8** and **SmartQasa View 0.11.0** add **Show camera** to Home Assistant automations. For example, when someone rings the doorbell, show the live camera on selected View tablets. Choose a timeout from 5 to 300 seconds. Each interaction restarts the countdown on that tablet.
+
+The camera starts muted. On a compatible tablet the alert chimes once, subject to Android notification volume and Do Not Disturb. Use the slider to adjust tablet media volume and **Listen** or **Mute** for camera sound. **Talk** requires microphone permission and a compatible two-way camera. If you include a door lock, tap **Unlock**, check the door name and tap **Confirm**.
+
+**SmartQasa Portal 7.0.8** lets you set tile widths separately for each Area tab. Choose the Area and tab in **Edit layout**, then open **Layout**. Below **Area sections**, choose **Devices** in **Section to edit**. Open **Tab settings** and set **Tab columns** and **Tab height** under **Panel layout**. Single panels use **Overview**.
+
+Choose **1**, **2**, **3** or **Site default**. Existing Area widths carry over, and a lone tile keeps its column width. Three columns fit at 1,000 CSS pixels and up. Phones keep one column. Home keeps its own grid setting.
+
+Restarting Home Assistant now updates the current phase without replaying phase button presses. If you chose Night early, Suite remembers that choice through a restart. Automations that respond directly to phase changes can still run.
+
+For new tablets, **More → Administration → Provision Tablet** now displays the [View Managed 0.1.2 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.2). Update enrolled tablets in place through View.
+
+Upgrading from 0.1.54 restarts Home Assistant Core and refreshes Portal.
+
 ## 0.1.54
 
 Update View on enrolled tablets before restarting Home Assistant. The corrected Android app retries its connection while the integration starts. On protected Managed tablets, the PIN-unlocked permission review can open Android’s microphone prompt while kiosk protection stays on.

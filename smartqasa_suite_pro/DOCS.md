@@ -23,7 +23,7 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 ## Everyday use
 
 - In **More → Home Settings**, administrators can change the weekly **Phase Schedule** and edit **Phases & Modes**. Select another phase or mode before removing the active one. Renames keep weekly times. New phases start with all days skipped. Review your own automations after renaming entries.
-- The scheduler restores your lists on startup and applies automatic transitions such as Morning → Day → Evening → Night. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
+- On startup, Suite restores your lists and keeps an early phase choice until the next scheduled change. If a later phase was due while offline, Suite selects it without pressing the phase button. Automations that follow the phase directly can still run. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
 - Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Portal controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
 - Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
 
@@ -35,7 +35,8 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 
 - Each Area panel has one set of actions above the tabs. Under **Edit layout → Layout**, choose **Actions** to edit them for the whole panel. Choose **Devices** to edit the tiles on a specific tab. Switching tabs only changes the devices.
 - In **Edit layout → Site settings → Panel defaults**, choose **Default tile height**. **Variable** lets smaller device tiles stack beside taller controls and keeps the existing layout. **Fixed** aligns each row to its tallest tile.
-- In **Layout → Devices**, choose a device tab and set **Tile height**. The choice only affects that tab. The whole-house Home grid has its own choice. Select **Site default** to follow the site again. Tap the info button for an explanation and check the preview before saving.
+- In **Edit layout**, select an Area and choose a tab in the preview. Open **Layout**. Below **Area sections**, set **Section to edit** to **Devices**. Open **Tab settings** and check the active tab name under **Panel layout**. **Starting tab** sets which tab opens first. A single panel uses **Overview** and has no Starting tab setting.
+- Set **Tab columns** to **1**, **2**, **3** or **Site default**, then choose **Tab height**. Existing Area column counts carry over to each tab. Changing one tab leaves the others alone. Even one tile keeps its column width. Three columns require at least 1,000 CSS pixels. Phones always use one column. The whole-house Home grid keeps its own settings.
 
 - For the monitoring ID, use **More → Administration → Site ID** under **System**. Only a Home Assistant administrator can edit it. Use the ID assigned by monitoring. **Design Dedication** stays in **More → Home Settings**.
 - In the Portal editor, open **Home → Top bar**. The default order is Open windows, Open doors, Open garages, Unlocked doors, Battery, Weather and Clock. Saved lists keep their selections and order. Check **Battery** to add it, then drag it to the desired position and save.
@@ -86,7 +87,7 @@ The upgrade removes unmodified Suite wallpaper and legacy screensaver files when
 
 ## SmartQasa View
 
-Suite manages **SmartQasa View 0.10.0**. Direct registrations from 0.3.x through 0.9.0 keep their device and entity IDs, names, areas and settings. View works independently of Mobile App.
+Suite manages **SmartQasa View 0.11.0**. Direct registrations from 0.3.x through 0.10.0 keep their device and entity IDs, names, areas and settings. View works independently of Mobile App.
 
 **Android notification commands.** With the updated View app and integration, use the device’s `notify.view_…` action. Put `command_update_sensors` or `request_location_update` in `message`. The other supported messages are `command_high_accuracy_mode`, `command_persistent_connection` and, for tablets, `command_volume_level`, `command_screen_brightness_level` and `command_screen_on`. See [View examples and permissions](https://github.com/smartqasa/view-android/blob/main/docs/notifications.md#use-android-notification-commands). Plain `notify.send_message` always sends text.
 
@@ -100,7 +101,7 @@ When someone swipes away a rich alert, a connected device can send `mobile_app_n
 
 1. Under **Settings → Devices & services**, keep the existing **SmartQasa View** tile. If absent, an administrator can add **SmartQasa View** once per home.
 2. For a personal device, install **View** from Google Play. For a dedicated dashboard without Android management, install **View Kiosk** from Google Play. Neither uses a QR code.
-3. Only **View Managed** uses QR enrollment. For an unconfigured Android 10+ tablet, a Home Assistant administrator can open **More → Administration → Provision Tablet** in Portal. On the Android welcome screen, tap the same spot six times, then scan the [View Managed 0.1.1 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.1). This grants Android Device Owner status. Removing management can require a factory reset. Update existing tablets through their original channel without scanning a code.
+3. Only **View Managed** uses QR enrollment. For an unconfigured Android 10+ tablet, a Home Assistant administrator can open **More → Administration → Provision Tablet** in Portal. On the Android welcome screen, tap the same spot six times, then scan the [View Managed 0.1.2 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.2). This grants Android Device Owner status. Removing management can require a factory reset. Update existing tablets through their original channel without scanning a code.
 4. Sign in to the home in the app, name the device and register it explicitly. Open **View settings** in the Home Assistant sidebar or, when hidden in Pro, **More → View settings** if available. The kiosk apps check their local PIN. Starting with View Managed beta.13, View internal.6 and View Kiosk internal.3, the drawer offers **Settings**, **Reload Dashboard** and **Exit View**. Connected Home Assistant administrators or users in active Portal Admin Mode can find **Android Settings** under **Settings → System** when permitted by device policy.
 5. Tap the device in **SmartQasa View** to open its page. Check **Last check-in**. Choose permissions in **View settings** on that device. Supported actions appear automatically under **Controls** and **Configuration** on its Home Assistant device page. Location sharing is optional. The tracker is unavailable without a valid fix. Enable notifications on the device to receive **Notifications → Send message** while connected.
 
@@ -129,6 +130,15 @@ When someone swipes away a rich alert, a connected device can send `mobile_app_n
 - **Automatic updates** controls overnight updates on compatible managed tablets. Allow **Remote updates** and wait for the reported setting to change. Google Play handles updates to View and View Kiosk.
 - Unused Finder and GPS entities may move to **Disabled entities** when the device explicitly reports those features off. On supported tablets the old View timer and Assistant volume slider retire when their replacements are reported. Previous opt-outs and names are preserved.
 - For **Capture screen shot**, use a compatible kiosk with the dashboard visible. Allow **Capture screen shot** (previously **Dashboard capture**) in **View settings**. As a Home Assistant administrator, press **Capture screen shot** directly on one device page and check the timestamp on **Last dashboard image**. Allow up to 30 seconds. If a request fails, the previous image may remain visible. Keep the image link private.
+
+### Show camera on selected tablets
+
+In a Home Assistant automation, choose **SmartQasa View → Show camera**. Select the registered tablets and one camera. For a doorbell, you might trigger the automation when its person sensor turns on.
+
+- Use a compatible View app with Portal open, remote display access enabled and a live connection to this home. A disconnected tablet misses the alert. Wake dismisses the Portal screensaver. It cannot turn on a sleeping or locked Android device.
+- Set the inactivity period from 5 to 300 seconds. The default is 30 seconds. Touching the video or using the controls restarts the countdown on that tablet. A compatible tablet chimes when the alert opens, subject to Android notification volume and Do Not Disturb. A new detection on the same camera restarts the countdown without another chime. Use full screen if you prefer.
+- The stream starts muted. Tap **Listen** to hear the camera. Tap the slider below the video to see the current level and the **−** and **+** controls. Drag or use those controls to adjust Android media volume on the tablet, including other media. Moving the slider leaves the camera’s mute setting and the notification chime volume unchanged. **Mute** silences only the camera. If the tablet cannot report its volume while waking, Portal checks again without repeating a volume change. Tap **Talk** for two-way audio. Talk needs microphone access, a compatible View client and a WebRTC camera that supports two-way audio. If needed, enable **Two-way audio** in Home Assistant Labs. Closing the alert stops the stream and microphone.
+- The optional lock must be available. Both the caller and tablet account need access to the camera and selected lock. The alert never operates a lock on its own. During live video, tap **Unlock**, check the door name and tap **Confirm**. Tap **Cancel** to leave the lock unchanged. Groups and locks requiring a code are excluded.
 
 ### Phone sensors
 
