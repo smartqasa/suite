@@ -1,3 +1,11 @@
+## 0.1.63
+
+**SmartQasa Portal 7.0.12** and **HA Utilities 2.4.13** add **Coast**, **Pines** and **Skyline** to **More → Home Settings → Background**.
+
+Choose a scene for **Panel** and another for **Screensaver**, then select **Save**. The choices apply to everyone using that layout. Each display uses its light or dark artwork automatically, even offline. Existing selections stay in place until you change them.
+
+Upgrading from 0.1.62 restarts Home Assistant Core once, then refreshes Portal.
+
 ## 0.1.62
 
 **SmartQasa Portal 7.0.11** and **HA Utilities 2.4.12** let signed-in residents open **More → Home Settings** and change **Background**, **Tile Opacity** and **Design Dedication** without Admin Mode.
