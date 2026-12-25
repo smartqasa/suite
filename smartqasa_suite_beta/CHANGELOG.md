@@ -1,3 +1,11 @@
+## 0.1.71
+
+**SmartQasa Portal 7.0.20** gives a Home Connect oven up to 25 seconds to confirm the selected program and report its settings. Portal blocks repeat taps on that program while it waits, even if you close and reopen the popup.
+
+If confirmation is late, **Check settings** reads the oven without sending the selection again. Portal accepts a fresh report even when the target temperature stays the same and shows an error if the oven rejects the selection. Check the program and target before you press **Preheat**, which remains a separate action.
+
+Upgrading from 0.1.70 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.70
 
 **Oven timers.** In SmartQasa Portal 7.0.19, open **Clock → Timers** or **Set timer** in the Oven popup. Timers sound an alert. **Automatic stop is off by default.** To stop a running program when the timer ends, select **Stop heating when timer ends** and check the oven name.
