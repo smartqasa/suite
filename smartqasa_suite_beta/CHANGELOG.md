@@ -1,3 +1,9 @@
+## 0.1.67
+
+**SmartQasa Portal 7.0.16** adds one continuous background behind the Music tabs and scrolling list. It matches the player card and follows your tile opacity in light and dark mode on phones and tablets.
+
+Upgrading from 0.1.66 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.66
 
 **SmartQasa Portal 7.0.15** restores full-screen movement for the screensaver clock, weather and dedication on every background. The readout moves together and stays within the display edges. Your existing settings stay in place.

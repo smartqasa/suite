@@ -66,6 +66,8 @@ To add a motion control in **Edit layout**, select an Area, open **Layout → Mo
 
 ### Music Assistant playlists
 
+The Music tabs and scrolling list share a background that matches the player. To adjust the opacity of both cards along with other tiles, open **More → Home Settings → Tile Opacity**. Light and dark modes have separate settings.
+
 Open **Music → Sources** and tap the circular arrow next to a supported account to sync its playlists. If you are viewing that account’s playlists, Portal refreshes the list when the sync finishes. You can leave playlists unstarred and still see which Spotify account they belong to in **Discover** and **Sources**.
 
 To enable household playlist sync with the official local Music Assistant app, sign in as an administrator of both Home Assistant and Music Assistant. In **Developer tools → Actions**, run **HA Utilities → Connect playlist sync** with a Music Assistant player on that server. Home Assistant stores a revocable Music Assistant administrator token privately. Tablets keep their existing roles and never receive this token. To revoke the connection, run the same action for that server with **Disconnect** on.
