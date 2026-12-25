@@ -1,3 +1,9 @@
+## 0.1.68
+
+**SmartQasa Portal 7.0.17** fixes speaker grouping when a Sonos line-in device such as a Port leads playback. In **Music → Speakers**, you can add and remove rooms, including the last room in the group. The source stays out of the speaker count and volume controls.
+
+Upgrading from 0.1.67 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.67
 
 **SmartQasa Portal 7.0.16** adds one continuous background behind the Music tabs and scrolling list. It matches the player card and follows your tile opacity in light and dark mode on phones and tablets.

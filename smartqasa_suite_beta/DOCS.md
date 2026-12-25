@@ -64,6 +64,12 @@ When an administrator selects **Save** in the layout editor, connected displays 
 
 To add a motion control in **Edit layout**, select an Area, open **Layout → Motion automation**, choose a sensor and the automation to pair with it, then save. Tapping the motion icon pauses or resumes the automation. The sensor continues to report motion.
 
+### Sonos line-in groups
+
+If a Sonos device is configured only as a line-in source, choose a speaker playing that source and open **Music → Speakers**. Add or remove rooms, then tap **Apply**. You can remove the last room. The input device stays out of the speaker list and group volume.
+
+Portal waits for Sonos to confirm the group before continuing. If a group changes while you are editing it, review the current speakers before trying again.
+
 ### Music Assistant playlists
 
 The Music tabs and scrolling list share a background that matches the player. To adjust the opacity of both cards along with other tiles, open **More → Home Settings → Tile Opacity**. Light and dark modes have separate settings.
