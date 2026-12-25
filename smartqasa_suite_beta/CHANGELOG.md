@@ -1,3 +1,11 @@
+## 0.1.69
+
+**SmartQasa Portal 7.0.18** separates the measured oven temperature from the target. If a Home Connect oven hasn’t reported its target, Portal requests a fresh reading. You can also tap **Refresh temperature** to check again.
+
+Choose a preset, tap **−** or **+**, or type a value. The change stays in the popup until you press **Set temperature**. Portal waits for the oven to confirm the target. **Preheat** remains a separate action that starts the cooking program.
+
+Upgrading from 0.1.68 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.68
 
 **SmartQasa Portal 7.0.17** fixes speaker grouping when a Sonos line-in device such as a Port leads playback. In **Music → Speakers**, you can add and remove rooms, including the last room in the group. The source stays out of the speaker count and volume controls.

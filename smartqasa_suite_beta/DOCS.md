@@ -95,9 +95,11 @@ Choose the door and window sensor sources under **Home → Top bar**. Tap an ope
 ### Home Connect oven
 
 1. Open **More → Administration → Edit layout**. For an Area shortcut, select the Area, open **Layout → Actions** and choose **Oven** with the appliance name. Add the action and save. For a device tile on Home or an Area, use **Layout → Devices** and add **Oven controls**. Existing sensor tiles stay read-only.
-2. Open the Oven action or tile. Opening the controls sends no command. Turn on the oven if needed. Tap a cooking program. A dashed border means the oven hasn’t confirmed it yet. Once the oven reports the program and its temperature, tap a preset or adjust the target and press **Set temperature**.
-3. Check the temperature and cook time reported by the oven. **Preheat** starts the selected program and continues cooking after the oven reaches temperature. The oven must report Ready, a closed door and remote start enabled. Choosing a program alone does not start heating.
-4. During cooking, adjust the temperature and use **Pause**, **Resume** or **Stop** when supported. Program readings may disappear when the oven is off. The actual cavity temperature remains visible when available.
+2. Open the Oven action or tile. Turn on the oven if needed and choose a cooking program. A dashed border means the oven hasn’t confirmed the program yet.
+3. **Inside oven** shows the measured temperature. **Target temperature** shows the oven’s setting. If the target is missing, Portal requests a fresh reading when supported. Tap **Refresh temperature** to check again without changing the oven.
+4. Choose a preset, tap **−** or **+**, or tap the number and type a value. Press **Set temperature** to send it. Wait for the oven to confirm the target before continuing.
+5. Check the confirmed target and cook time. **Preheat** starts the selected program and continues cooking after the oven reaches temperature. The oven must report Ready, a closed door and remote start enabled.
+6. During cooking, **Set temperature** changes the active program’s target without restarting the program. Use **Pause**, **Resume** or **Stop** when supported. Program readings may disappear when the oven is off.
 
 ## Portal screensaver
 
