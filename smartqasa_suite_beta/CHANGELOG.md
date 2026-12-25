@@ -1,3 +1,15 @@
+## 0.1.70
+
+**Oven timers.** In SmartQasa Portal 7.0.19, open **Clock → Timers** or **Set timer** in the Oven popup. Timers sound an alert. **Automatic stop is off by default.** To stop a running program when the timer ends, select **Stop heating when timer ends** and check the oven name.
+
+Home Assistant must stay online and connected to the oven. Pausing or changing the program, losing contact with the oven or restarting Home Assistant clears automatic stop. Cancelling a timer leaves the oven running. If Portal says **Check oven**, check the appliance directly.
+
+**Voice.** On a tablet, “Set an alarm for ten minutes” starts a countdown in Portal. Alarms for a specific time go to Assist. Voice timers never enable oven control. Keep Portal open for the alert.
+
+**This Device.** Use **Appearance** to change backgrounds and tile opacity on one display. Turn **Inherit Home settings** back on to follow the home again. Find **Home Area** and **Display mode** under **Startup & Display**.
+
+Upgrading from 0.1.69 installs HA Utilities 2.4.16, restarts Home Assistant Core and refreshes Portal.
+
 ## 0.1.69
 
 **SmartQasa Portal 7.0.18** separates the measured oven temperature from the target. If a Home Connect oven hasn’t reported its target, Portal requests a fresh reading. You can also tap **Refresh temperature** to check again.

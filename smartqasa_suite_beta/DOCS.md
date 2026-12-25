@@ -24,7 +24,7 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 
 ## Everyday use
 
-- Any signed-in resident can open **More → Home Settings** without Admin Mode. In **Background**, switch between **Panel** and **Screensaver** and choose an image for each. Choose **Default**, **Christmas**, **Celebration**, **Coast**, **Pines** or **Skyline**. Select **Default** to restore the original appearance. The artwork works offline and follows each display’s light or dark mode. **Save** applies the choices to everyone using the layout.
+- Any signed-in resident can open **More → Home Settings** without Admin Mode. In **Background**, switch between **Panel** and **Screensaver** and choose an image for each. Choose **Default**, **Christmas**, **Celebration**, **Coast**, **Pines** or **Skyline**. Select **Default** to restore the original appearance. The artwork works offline and follows each display’s light or dark mode. **Save** applies the choices to displays that inherit Home settings.
 - In **Tile Opacity**, set a percentage for each mode. Lower values reveal more of the background. The range is 50% to 100%, with defaults of 75% for dark mode and 80% for light mode.
 - In **More → Home Settings**, administrators can change the weekly **Phase Schedule** and edit **Phases & Modes**. Select another phase or mode before removing the active one. Renames keep weekly times. New phases start with all days skipped. Review your own automations after renaming entries.
 - On startup, Suite restores your lists and keeps an early phase choice until the next scheduled change. If a later phase was due while offline, Suite selects it without pressing the phase button. Automations that follow the phase directly can still run. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
@@ -35,7 +35,9 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 
 - Open **More → Administration → Edit layout** on the panel you want to change. Tap a tab in the live preview to work on its devices. This leaves the saved starting tab in place.
 - In **Device to add**, type a few letters of the tile name, Home Assistant name or entity ID. You can reuse an existing device on another compatible tab. A new light named Front Door Light starts as Front Door. Edit the name to change it.
-- Under **More → This Device → Display mode**, phones start with **Follow device**. View Kiosk and View Managed start with **Sunrise and sunset**. Updates retain the saved mode when using the same Home Assistant address.
+- Open **More → This Device → Appearance** to see the shared settings. Turn off **Inherit Home settings** to copy the current choices to this display. You can then choose a panel background, a screensaver background and separate dark and light tile opacity levels. Changes take effect immediately on this device. Turning inheritance back on clears the local choices.
+- Choose **More → This Device → Startup & Display → Home Area** to start on Home or in a specific room.
+- Under **More → This Device → Startup & Display → Display mode**, phones start with **Follow device**. View Kiosk and View Managed start with **Sunrise and sunset**. Updates retain the saved mode when using the same Home Assistant address.
 
 - Each Area panel has one set of actions above the tabs. Under **Edit layout → Layout**, choose **Actions** to edit them for the whole panel. Choose **Devices** to edit the tiles on a specific tab. Switching tabs only changes the devices.
 - In **Edit layout → Site settings → Panel defaults**, choose **Default tile height**. **Variable** lets smaller device tiles stack beside taller controls and keeps the existing layout. **Fixed** aligns each row to its tallest tile.
@@ -56,7 +58,9 @@ With microphone access granted, Portal can listen for another request after a su
 
 Your Assist speech provider processes audio while Portal is listening. Nearby speech can sound like a command. Tap **Dismiss voice** to end the conversation.
 
-On a tablet, say “Set a timer called Pasta for ten minutes.” When Portal listens again, try “And set a tea timer for two minutes.” Both named timers appear in that tablet’s Clock. Say “Cancel the pasta timer” to remove just that timer. If more than one matches, Portal lists them. Say the number, or say “Cancel” to keep all of them. Keep Portal open on the tablet for the alerts.
+On a tablet, “Set an alarm for ten minutes” starts an alert-only timer in Portal. If you request an alarm for a specific time, Portal sends it to Assist. Voice timers never enable oven control.
+
+For a named timer, say “Set a timer called Pasta for ten minutes.” When Portal listens again, try “And set a tea timer for two minutes.” Both named timers appear in that tablet’s Clock. Say “Cancel the pasta timer” to remove just that timer. If more than one matches, Portal lists them. Say the number, or say “Cancel” to keep all of them. Keep Portal open on the tablet for the alerts.
 
 Tap the speaker in the voice window to adjust or mute sound. In View Kiosk and View Managed, **Media volume** follows the tablet’s volume buttons and controls all media on the current output, including a speaker dock. Opening the slider leaves the level unchanged. With an updated View app or a supported browser, the follow-up countdown pauses while you adjust the volume. When listening resumes, you have eight seconds to speak. Personal View and browsers remember a separate level for spoken replies. Written answers remain visible when muted. Room speakers and Clock settings stay separate.
 
@@ -101,6 +105,14 @@ Choose the door and window sensor sources under **Home → Top bar**. Tap an ope
 5. Check the confirmed target and cook time. **Preheat** starts the selected program and continues cooking after the oven reaches temperature. The oven must report Ready, a closed door and remote start enabled.
 6. During cooking, **Set temperature** changes the active program’s target without restarting the program. Use **Pause**, **Resume** or **Stop** when supported. Program readings may disappear when the oven is off.
 
+### Timers and oven control
+
+1. As an administrator, open **Edit layout → Site settings → Timers → Associated ovens**. Select the ovens that Clock can use. An empty list uses the current Area’s Oven action. Without either choice, Clock offers regular timers only. An unavailable oven in the list never redirects to a different oven.
+2. Open **Clock → Timers** or choose **Set timer** in the Oven popup. **Automatic stop is off by default.** To stop a running program at the end of a timer, enable **Stop heating when timer ends** and select the intended oven if there is a choice. The timer stays linked to that oven when you change Areas.
+3. **+5 min** extends both the alert and the scheduled stop. **Cancel timer** leaves the oven running.
+
+Keep Portal open for the sound. Home Assistant handles the stop separately and must stay online and connected to the oven. Pausing or changing the program, losing contact with the oven or restarting Home Assistant clears automatic stop. If Portal says **Check oven**, verify the oven directly.
+
 ## Portal screensaver
 
 The clock, weather and dedication move together across the available screen space on every background. The edges stay clear even as the size of the readout changes.
@@ -111,7 +123,7 @@ Open **More → Administration → Edit layout → Site settings → Screensaver
 - **Wake on motion** defaults to Normal. Low requires more movement. High responds to smaller changes. Choose **Off · Touch only** to disable motion wake. The first tap wakes the screen without pressing a control. Motion requires **Device settings → Wake on motion** in View and camera permission. Portal receives a local motion signal without images.
 - Choose 12-hour, 24-hour or hidden **Clock** and select the date, weather icon, temperature, humidity and **Design Dedication** separately. **Site settings → Weather** supplies current conditions. The dedication uses **More → Home Settings**. Hiding it here leaves the text intact.
 
-On a compatible View Kiosk or View Managed tablet, open **More → This Device → Screensaver**. **Start after** and **Wake on motion** each list **Inherit** first, with the current site value. Choose a different value to override just that setting on this tablet. Changes apply immediately. Select **Inherit** again to follow future site changes. The screen content stays shared.
+On a compatible View Kiosk or View Managed tablet, open **More → This Device → Screensaver**. **Start after** and **Wake on motion** each list **Inherit** first, with the current site value. Choose a different value to override just that setting on this tablet. Changes apply immediately. Select **Inherit** again to follow future site changes. The items shown on the screensaver stay shared. Choose a background for this display in **Appearance**.
 
 Portal manages the timer and wake behavior on compatible View Managed and View Kiosk builds. A compatible View client can request a return to the dashboard even with motion wake off. Install this Suite update first. Older clients control their own timing. New View Managed builds have no separate offline clock. Personal View and regular browsers do not start the screensaver automatically. With View Managed beta.13 or View Kiosk internal.3 and remote display enabled, **View display** shows **Screensaver** while Portal displays it. Choose **Dashboard** to dismiss it. Portal controls when the screensaver starts.
 
@@ -143,10 +155,10 @@ When someone swipes away a rich alert, a connected device can send `mobile_app_n
 
 **Updating a tablet.** Install Suite first. Then update the existing app through its update channel. In View Managed, open **View settings → Settings → Software updates** to check for updates. Choose **Update now** when the new version appears. View Managed beta.17 keeps your current settings when you sign back in to the same home. Check any switches that an earlier version reset. The app cannot recover their previous values. If upgrading from beta.14 or earlier, sign in to Home Assistant again on the tablet and review permissions. Keep the existing registration. Open **View settings → Settings → Kiosk protection** to review **Start on boot**. To request a managed update from Home Assistant, first check **Remote updates** on that tablet.
 
-**Brightness and sound.** On a trusted connection, compatible View Managed and View Kiosk builds offer **More → This Device** controls. Use HTTPS or select your home network in View for local HTTP. Personal View and ordinary browsers omit these controls.
+**Brightness and sound.** On a trusted connection, compatible View Managed and View Kiosk builds offer **Brightness** and **Volume** under **More → This Device**. Use HTTPS or select your home network in View for local HTTP. Personal View and ordinary browsers omit these controls.
 
 - **Phase brightness** is on by default. Screen and Screensaver both start at 75% for Morning, 100% for Day, 50% for Evening, 15% for Night and 100% for other phases. A saved off setting or preset is respected. Adjust Screen and Screensaver separately for each phase. Select System at the left edge to follow Android. Portal stores the choices on that device for the current Home Assistant address. A manual brightness override takes precedence until the phase or its setting changes.
-- **Device volume** uses Android’s Media, Notifications, Alarms and System Sounds levels for all apps and phases. Tap a track to reveal the step buttons. Drag and release to adjust, or tap the speaker to mute where supported. Android may link streams or restrict them during Do Not Disturb.
+- **Volume** uses Android’s Media, Notifications, Alarms and System Sounds levels for all apps and phases. Tap a track to reveal the step buttons. Drag and release to adjust, or tap the speaker to mute where supported. Android may link streams or restrict them during Do Not Disturb.
 - Keep Portal open to hear timers and alarms. They use the Alarms channel, including during the Portal screensaver. The Clock volume slider adjusts both chimes within that level. Older clients use browser audio.
 
 **Reading freshness.** Use Last check-in to track the latest report. By default, each retained reading keeps the report time of its last value change. To restore the previous behavior, open **Settings → Devices & services → SmartQasa View → Configure** and enable **Update unchanged readings on every report**.
