@@ -1,3 +1,11 @@
+## 0.1.73
+
+**Oven confirmation.** A ready oven can accept a program before it appears in the Home Connect summary. SmartQasa Portal 7.0.22 now checks the selected program directly with Home Connect through HA Utilities 2.4.17.
+
+Portal updates the displayed settings only when Home Connect confirms the requested program, reports the actual target temperature and provides valid limits. **Check settings** reads the oven without resending the selection or starting heat. Verify the program and target before pressing **Preheat**.
+
+Upgrading from 0.1.72 restarts Home Assistant Core and refreshes Portal.
+
 ## 0.1.72
 
 **Portal Voice** understands polite requests to add one item to the shared shopping list. Try “Can you please add milk to the shopping list?”
