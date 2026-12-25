@@ -1,3 +1,11 @@
+## 0.1.72
+
+**Portal Voice** understands polite requests to add one item to the shared shopping list. Try “Can you please add milk to the shopping list?”
+
+After Portal confirms playback in a Sonos room, you can add another room by name. Say “Play jazz in Kitchen.” When Portal listens again, say “Add the Veranda too.” Portal checks the speaker group before confirming.
+
+These fixes are in SmartQasa Portal 7.0.21. No new setup, permissions or app updates are needed. Upgrading from 0.1.71 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.71
 
 **SmartQasa Portal 7.0.20** gives a Home Connect oven up to 25 seconds to confirm the selected program and report its settings. Portal blocks repeat taps on that program while it waits, even if you close and reopen the popup.

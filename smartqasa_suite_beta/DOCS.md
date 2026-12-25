@@ -56,6 +56,10 @@ Tap **Assist** in the dock to try voice control. Allow microphone access on the 
 
 With microphone access granted, Portal can listen for another request after a successful reply. This requires an updated View app or a supported browser over HTTPS. The microphone reopens when the spoken reply ends, or as soon as the answer appears if spoken replies are turned off. In the updated View app, **Listening for more…** appears once the microphone is recording. Start speaking within eight seconds. You can say “Okay, turn them off” to follow up on a light command. Saying “Okay” alone ends the conversation. After “Turn on the Office lights,” try “Dim them to 30 percent.” Silence or an unrecognized phrase closes the conversation. You can make up to five follow-up requests in three minutes.
 
+To add one item to the shared Portal shopping list, say “Can you please add milk to the shopping list?” Request each item separately.
+
+To play music in two Sonos rooms, say “Play jazz in Kitchen.” After playback is confirmed, wait for **Listening for more…** and say “Add the Veranda too.” Use the room names configured in your home. If Portal cannot confirm the change, check **Music → Speakers** before trying again.
+
 Your Assist speech provider processes audio while Portal is listening. Nearby speech can sound like a command. Tap **Dismiss voice** to end the conversation.
 
 On a tablet, “Set an alarm for ten minutes” starts an alert-only timer in Portal. If you request an alarm for a specific time, Portal sends it to Assist. Voice timers never enable oven control.
