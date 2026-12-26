@@ -1,3 +1,13 @@
+## 0.1.75
+
+**Edit scenes from Home Settings.** In SmartQasa Portal 7.0.24, tap a scene on Home or in a room to run it. To change a saved scene, open **More → Home Settings → Scene Edit**. You can edit without Admin Mode if your Home Assistant account can read and control the scene and its devices.
+
+**Preview & Edit** temporarily changes real devices. **Discard** restores their earlier settings. **Save** stores the changes and restores those settings. Portal reports any devices it could not restore. **Save & Activate** saves and runs the updated scene when every device is available. Administrators can now hold a scene in Scene Edit to capture current device settings.
+
+**Provision Tablet** now shows the View Managed 0.1.3-beta.1 enrollment code for new tablets. Existing tablets use their own update channel.
+
+Upgrading from 0.1.74 installs Scene Plus 0.1.18, restarts Home Assistant Core and refreshes Portal.
+
 ## 0.1.74
 
 **Plan before preheating.** When a Home Connect oven is ready, SmartQasa Portal 7.0.23 reads the program’s temperature limits. Choosing a program and adjusting **Planned temperature** changes only the plan on this display. **Cook time** starts off.

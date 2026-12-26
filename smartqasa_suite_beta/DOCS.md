@@ -28,8 +28,24 @@ The image is publicly downloadable. Managed monitoring requires configuration fo
 - In **Tile Opacity**, set a percentage for each mode. Lower values reveal more of the background. The range is 50% to 100%, with defaults of 75% for dark mode and 80% for light mode.
 - In **More → Home Settings**, administrators can change the weekly **Phase Schedule** and edit **Phases & Modes**. Select another phase or mode before removing the active one. Renames keep weekly times. New phases start with all days skipped. Review your own automations after renaming entries.
 - On startup, Suite restores your lists and keeps an early phase choice until the next scheduled change. If a later phase was due while offline, Suite selects it without pressing the phase button. Automations that follow the phase directly can still run. The SmartQasa theme is available for you to select. Your personal dashboard and appearance choices stay in place.
-- Home Assistant checks your signed-in account. General file operations and layout, schedule and scene edits require administrator access. An optional Admin PIN unlocks Portal controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
+- Home Assistant checks your signed-in account. General file operations, layout changes and schedule edits require administrator access. An optional Admin PIN unlocks Portal controls for one hour across displays. It does not grant Home Assistant permissions. An administrator can set or change the PIN over HTTPS in **More → Administration**. Changing it or restarting Core ends the session.
 - Suite maintains the Lucide integration and its 2,458 icons. If the log requests setup, enable the existing entry or select **Settings → Devices & services → Add integration → Lucide Icons** once. Reload your browser and try `lucide:sofa`.
+
+### Edit a saved scene
+
+Tap a scene in **Home → Scenes** or in a room to activate it. To edit a saved scene, open **More → Home Settings → Scene Edit**. You need read and control access to the scene and its devices. Home Assistant checks permissions again when you save. Site restrictions still apply. Admin Mode is optional.
+
+1. Find a scene and select it. Confirm **Preview & Edit** when you are ready for the available devices to change to their saved settings.
+2. Adjust the devices using their usual controls.
+3. Choose one of the following actions.
+
+- **Discard** restores the earlier settings without saving.
+- **Save** stores your changes and restores the earlier device settings.
+- **Save & Activate** stores your changes and leaves the updated scene running. All its devices must be available.
+
+After **Discard** or **Save**, check the result for any devices Portal could not restore.
+
+Administrators can also hold a scene for one second in Scene Edit or press Shift+Enter and confirm to capture current device settings without activating the scene.
 
 ### Portal layout and tablet power
 
@@ -153,7 +169,7 @@ When someone swipes away a rich alert, a connected device can send `mobile_app_n
 
 1. Under **Settings → Devices & services**, keep the existing **SmartQasa View** tile. If absent, an administrator can add **SmartQasa View** once per home.
 2. For a personal device, install **View** from Google Play. For a dedicated dashboard without Android management, install **View Kiosk** from Google Play. Neither uses a QR code.
-3. Only **View Managed** uses QR enrollment. For an unconfigured Android 10+ tablet, a Home Assistant administrator can open **More → Administration → Provision Tablet** in Portal. On the Android welcome screen, tap the same spot six times, then scan the [View Managed 0.1.2 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.2). This grants Android Device Owner status. Removing management can require a factory reset. Update existing tablets through their original channel without scanning a code.
+3. Only **View Managed** uses QR enrollment. For an unconfigured Android 10+ tablet, a Home Assistant administrator can open **More → Administration → Provision Tablet** in Portal. On the Android welcome screen, tap the same spot six times, then scan the [View Managed 0.1.3-beta.1 enrollment code](https://github.com/smartqasa/view-android/releases/tag/v0.1.3-beta.1). This grants Android Device Owner status. Removing management can require a factory reset. Update existing tablets through their original channel without scanning a code.
 4. Sign in to the home in the app, name the device and register it explicitly. Open **View settings** in the Home Assistant sidebar or, when hidden in Pro, **More → View settings** if available. The kiosk apps check their local PIN. Starting with View Managed beta.13, View internal.6 and View Kiosk internal.3, the drawer offers **Settings**, **Reload Dashboard** and **Exit View**. Connected Home Assistant administrators or users in active Portal Admin Mode can find **Android Settings** under **Settings → System** when permitted by device policy.
 5. Tap the device in **SmartQasa View** to open its page. Check **Last check-in**. Choose permissions in **View settings** on that device. Supported actions appear automatically under **Controls** and **Configuration** on its Home Assistant device page. Location sharing is optional. The tracker is unavailable without a valid fix. Enable notifications on the device to receive **Notifications → Send message** while connected.
 
