@@ -470,7 +470,7 @@ Includes Dash 7.0.3-beta.12 and HA Utilities 2.4.9. Back up Home Assistant and S
 
 ## 0.1.18
 
-- **SmartQasa Suite Pro Beta** includes monitoring, maintenance, recorder policy and tablet management.
+- **Suite Pro Beta** includes monitoring, maintenance, recorder policy and tablet management.
 - The 0.1.18 Pro and Pro Beta listings use the same tested image and retain separate installation records.
 - Home Assistant enforces account permissions for delegated actions, configuration and administrative operations. The optional Admin PIN leaves account permissions unchanged.
 - Both editions keep scheduled phase transitions and personal dashboard and theme choices.

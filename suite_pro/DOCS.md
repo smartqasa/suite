@@ -1,4 +1,4 @@
-# SmartQasa Suite Pro
+# Suite Pro
 
 The full managed edition adds monitoring, site policies and tablet administration to the shared Portal experience.
 

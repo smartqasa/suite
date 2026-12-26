@@ -1,6 +1,6 @@
-# SmartQasa Suite Pro Beta
+# Suite Pro Beta
 
-Use this release to test managed features before they reach **SmartQasa Suite Pro**. Install only one Suite app per system.
+Use this release to test managed features before they reach **Suite Pro**. Install only one Suite app per system.
 
 ## Before starting
 

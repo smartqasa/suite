@@ -4,8 +4,8 @@ Choose one app for your Home Assistant OS system. Both editions include SmartQas
 
 | Edition | Stable | Beta |
 | --- | --- | --- |
-| Home | [SmartQasa Suite Home](smartqasa_suite_home/DOCS.md) | [SmartQasa Suite Home Beta](smartqasa_suite_home_beta/DOCS.md) |
-| Pro | [SmartQasa Suite Pro](smartqasa_suite_pro/DOCS.md) | [SmartQasa Suite Pro Beta](smartqasa_suite_pro_beta/DOCS.md) |
+| Home | [Suite Home](suite_home/DOCS.md) | [Suite Home Beta](suite_home_beta/DOCS.md) |
+| Pro | [Suite Pro](suite_pro/DOCS.md) | [Suite Pro Beta](suite_pro_beta/DOCS.md) |
 
 **Suite Home** gives you local controls, phase and mode schedules, and alerts you direct yourself. Home Assistant manages backups, system maintenance and history.
 

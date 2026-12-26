@@ -1,10 +1,10 @@
-name: SmartQasa Suite Home Beta
-slug: smartqasa_suite_home_beta
-version: 0.1.54
-description: Preview SmartQasa Suite Home with local controls, schedules and owner
-  alerts. Home Assistant manages backups and history.
+name: Suite Pro
+slug: suite_pro
+version: 0.1.59
+description: Portal and all Suite tools with managed maintenance, monitoring, recorder
+  policy and tablet provisioning.
 url: https://github.com/smartqasa/suite
-image: ghcr.io/smartqasa/suite
+image: ghcr.io/smartqasa/suite-pro
 arch:
 - amd64
 - aarch64

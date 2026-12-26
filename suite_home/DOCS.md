@@ -1,6 +1,6 @@
-# SmartQasa Suite Home Beta
+# Suite Home
 
-Try upcoming **SmartQasa Suite Home** features before the stable release. Install only one Suite app per system.
+Manage your home locally with SmartQasa Portal, schedules and alerts.
 
 ## What Suite Home includes
 
