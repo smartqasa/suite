@@ -103,11 +103,13 @@ Choose the door and window sensor sources under **Home → Top bar**. Tap an ope
 ### Home Connect oven
 
 1. Open **More → Administration → Edit layout**. For an Area shortcut, select the Area, open **Layout → Actions** and choose **Oven** with the appliance name. Add the action and save. For a device tile on Home or an Area, use **Layout → Devices** and add **Oven controls**. Existing sensor tiles stay read-only.
-2. Open the Oven action or tile. Turn on the oven if needed and choose a cooking program once. A dashed border means the oven hasn’t confirmed the program yet. Allow up to 25 seconds for the program and settings to arrive. If the oven is ready but its summary is incomplete, Portal checks the selected program and target directly with Home Connect. Tap **Check settings** when available to read them again. The check never resends the selection, changes the temperature or starts heating. Verify the settings on the oven if Portal still cannot confirm them.
-3. **Inside oven** shows the measured temperature. **Target temperature** shows the oven’s setting. If the target is missing, Portal requests a fresh reading when supported. Tap **Refresh temperature** to check again without changing the oven.
-4. Choose a preset, tap **−** or **+**, or tap the number and type a value. Press **Set temperature** to send it. Wait for the oven to confirm the target before continuing.
-5. Check the confirmed target and cook time. **Preheat** starts the selected program and continues cooking after the oven reaches temperature. The oven must report Ready, a closed door and remote start enabled.
-6. During cooking, **Set temperature** changes the active program’s target without restarting the program. Use **Pause**, **Resume** or **Stop** when supported. Program readings may disappear when the oven is off.
+2. Open the Oven action or tile. Turn on the oven if needed. When it is ready, choose a cooking program. Portal reads its temperature limits from Home Connect. Choosing a program and adjusting the plan on this display leave the oven unchanged.
+3. **Inside oven** shows the measured temperature. To change **Planned temperature**, choose a preset, tap **−** or **+**, or tap the number and type a value. Stay within the range shown.
+4. **Cook time** starts off. If supported, enter a duration and tap **Set** to include it. Set the duration to zero to turn it off again.
+5. Review the program, temperature and any cook time on the **Preheat** button. Tap it only when you want to start heating. Home Assistant checks access, the oven’s readiness, door, locks, remote start and program limits again. It sends the program and temperature together and includes a duration only if you set one. If Portal cannot confirm the start, check the oven before trying again. Portal never retries automatically.
+6. During cooking, **Set temperature** changes the active program’s target without restarting the program. Use **Pause**, **Resume** or **Stop** when supported.
+
+The popup closes five minutes after the last touch, scroll or keyboard interaction. Oven readings do not extend the time. The Portal screensaver waits while the popup is open. Closing it does not stop a running oven.
 
 ### Timers and oven control
 

@@ -1,3 +1,13 @@
+## 0.1.74
+
+**Plan before preheating.** When a Home Connect oven is ready, SmartQasa Portal 7.0.23 reads the program’s temperature limits. Choosing a program and adjusting **Planned temperature** changes only the plan on this display. **Cook time** starts off.
+
+Review the program and temperature on the **Preheat** button. Tapping it starts heating and sends the program, temperature and any cook time you set together. Portal never adds a one-minute cook time or retries a start automatically. If confirmation is missing, check the oven before trying again.
+
+The oven popup stays open for five minutes after your last interaction. The Portal screensaver waits for it to close. Closing the popup leaves a running oven alone.
+
+Upgrading from 0.1.73 installs HA Utilities 2.4.18, restarts Home Assistant Core and refreshes Portal.
+
 ## 0.1.73
 
 **Oven confirmation.** A ready oven can accept a program before it appears in the Home Connect summary. SmartQasa Portal 7.0.22 now checks the selected program directly with Home Connect through HA Utilities 2.4.17.
