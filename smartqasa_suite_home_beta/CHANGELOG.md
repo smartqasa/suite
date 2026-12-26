@@ -75,7 +75,7 @@ Upgrading from 0.1.46 restarts Home Assistant Core. Reload Portal after installa
 
 - Tap **Assist** in the dock to try voice control on a compatible View client or secure browser. The prototype supports room commands, adding a shopping list item and tablet timers.
 - In **Edit layout**, select an Area and open **Layout → Motion automation**. Pair a sensor with an automation to pause or resume the automation while the sensor continues to report motion.
-- **SmartQasa View 0.8.0** adds a personal phone Android Auto editor, optional background sensor reports, connection diagnostics and NFC tag support. This update also brings zone reporting, timed Live Tracking and Companion-style notifications to Community Beta. Update the View app to use these features.
+- **SmartQasa View 0.8.0** adds a personal phone Android Auto editor, optional background sensor reports, connection diagnostics and NFC tag support. This update also brings zone reporting, timed Live Tracking and Companion-style notifications to Suite Home Beta. Update the View app to use these features.
 
 Upgrading from 0.1.43 restarts Home Assistant Core. Existing View devices keep their registrations. Reload Portal after the installer finishes.
 
@@ -91,6 +91,6 @@ When upgrading from 0.1.19, allow time for Home Assistant Core to restart. Reloa
 
 ## 0.1.18
 
-- First SmartQasa Suite Beta listing for Community. It starts with the same verified release as SmartQasa Suite.
+- First SmartQasa Suite Home Beta listing, with the same verified release as SmartQasa Suite Home.
 - Includes local Dash editing and controls, automatic phase transitions, modes, Scene Plus, Lucide Icons and owner-routed alerts.
 - Home Assistant manages history, backups and system maintenance. Opening Dash preserves Fully Kiosk settings.

@@ -1,5 +1,5 @@
-name: SmartQasa Suite
-slug: smartqasa_suite
+name: SmartQasa Suite Home
+slug: smartqasa_suite_home
 version: 0.1.54
 description: Local Portal controls and editor, phases, modes, owner alerts, Scene
   Plus and Lucide Icons. Home Assistant manages backups and history.

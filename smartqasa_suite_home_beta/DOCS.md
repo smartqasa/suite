@@ -1,10 +1,8 @@
-# SmartQasa Suite Beta
+# SmartQasa Suite Home Beta
 
-This is the Community preview for **SmartQasa Suite**. It has its own Home Assistant identity, `smartqasa_suite_community_beta`. Use it to test local controls and automations before their stable release.
+Try upcoming **SmartQasa Suite Home** features before the stable release. Install only one Suite app per system.
 
-The original **SmartQasa Suite (BETA)** continues as **SmartQasa Suite Pro Beta**. Choose only one app per system. These apps share configuration paths and keep separate installation records.
-
-## What Community does
+## What Suite Home includes
 
 - No site enrollment, monitoring credentials or secrets file is required. Six Home Assistant packages provide the local dashboard, schedules, modes and controls.
 - In **Settings → Automations & scenes**, create an automation from the SmartQasa battery, unavailable entity or UPS blueprint. Leave **Notification action** at its default to receive a Home Assistant notification, or enter an existing action such as `notify.mobile_app_phone`. UPS alerts only notify you.

@@ -24,7 +24,7 @@ When upgrading from 0.1.19, allow time for Home Assistant Core to restart. Reloa
 
 ## 0.1.18
 
-- The original listing now delivers Community. Review the edition in **Documentation** before updating an existing managed installation.
+- This listing delivers SmartQasa Suite Home. Review the edition in **Documentation** before updating an existing managed installation.
 - Keep Dash, its layout editor, phase and mode scheduling, Scene Plus, blueprints and local device controls. Select your own destination for battery, entity and UPS alerts.
 - Home Assistant manages history, system maintenance and backups. Opening Dash preserves Fully Kiosk settings. The installer still checks configuration and can restart Core.
 - Lucide Icons is bundled and updated with Suite. The old icon picker installation setting has retired.

@@ -1,8 +1,8 @@
-# SmartQasa Suite
+# SmartQasa Suite Home
 
-**This is the Community edition from 0.1.18 onward.** If you already use managed backups, monitoring or tablet provisioning, coordinate a manual move to Pro with your installer before updating the original Suite app.
+Manage your home locally with SmartQasa Portal, schedules and alerts.
 
-## What Community does
+## What Suite Home includes
 
 - No site enrollment, monitoring credentials or secrets file is required. Six Home Assistant packages provide the local dashboard, schedules, modes and controls.
 - In **Settings → Automations & scenes**, create an automation from the SmartQasa battery, unavailable entity or UPS blueprint. Leave **Notification action** at its default to receive a Home Assistant notification, or enter an existing action such as `notify.mobile_app_phone`. UPS alerts only notify you.
