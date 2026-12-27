@@ -1,3 +1,15 @@
+## 0.1.90
+
+**Portal 7.0.27** opens at `/smartqasa-portal`. A brief connection interruption while loading now triggers a limited automatic retry. Permission errors and invalid layouts still require attention. Saves are never repeated automatically.
+
+- Pop-ups stay open while you touch or scroll. A pending software refresh waits for the pop-up to close.
+- The layout editor keeps changes in a draft until you save. Home and Area controls share the same display rules in preview and in use.
+- Open **Recipes** to review an import before saving it. Image processing that uses an external provider requires an explicit choice.
+- **Provision Tablet** in Home and Pro uses the separate [SmartQasa View integration](https://github.com/smartqasa/view). Existing tablets should update in place.
+- Screensaver clock options have more space between them and wrap together with their labels on narrow screens.
+
+**Installation can restart Home Assistant Core.** Back up the home and app data first. Review the current Portal layout and panel registration before updating. This release has no automatic conversion of earlier installations. See [installation and recovery](DOCS.md#install-and-verify).
+
 ## 0.1.77
 
 **Home Control pop-ups stay open while you use them.** In Portal 7.0.26, touching anywhere inside a pop-up restarts the idle countdown. If you hold a button or scroll, the countdown starts when you lift your last finger. Confirmations and the Admin PIN keypad now allow a full minute. Longer timeouts are unchanged.

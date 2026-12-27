@@ -1,3 +1,14 @@
+## 0.1.90
+
+**Portal 7.0.27** opens at `/smartqasa-portal`. A brief connection interruption while loading now triggers a limited automatic retry. Permission errors and invalid layouts still require attention. Saves are never repeated automatically.
+
+- Pop-ups stay open while you touch or scroll. A pending software refresh waits for the pop-up to close.
+- The layout editor keeps changes in a draft until you save. Home and Area controls share the same display rules in preview and in use.
+- Open **Recipes** to review an import before saving it. Image processing that uses an external provider requires an explicit choice.
+- **Provision Tablet** in Home and Pro uses the separate [SmartQasa View integration](https://github.com/smartqasa/view). Existing tablets should update in place.
+
+**Installation can restart Home Assistant Core.** Back up the home and app data first. Review the current Portal layout and panel registration before updating. This release has no automatic conversion of earlier installations. See [installation and recovery](DOCS.md#install-and-verify).
+
 ## 0.1.54
 
 **SmartQasa Portal 7.0.4** is paired with SmartQasa View 0.10.0 and the Android notification commands introduced in the last beta. Update View on enrolled tablets before restarting Home Assistant. The corrected Android app retries its connection while the integration starts. On protected Managed tablets, the PIN-unlocked permission review can open Android’s microphone prompt while kiosk protection stays on.
