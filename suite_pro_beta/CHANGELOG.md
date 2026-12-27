@@ -1,3 +1,17 @@
+## 0.1.95
+
+**Portal 7.0.32** simplifies recipe editing and finds available Home Connect ovens automatically.
+
+- In Recipes, photo controls share one toolbar. Delete recipe has its own section and AI Review has an outlined button beside Save changes.
+- Each step shows Timer with minutes and seconds first, followed by an optional title. Oven options include Bake, Convection, Broil, Convection broil and Keep warm. Remote operation depends on the oven’s capabilities. Starting heat always requires confirmation at the cooking step.
+- Recipes and Timer show the oven by name when there is one. When there are several, choose which one to use. Recipes and timers also work without a connected oven.
+- Choose **Add action** on Home to add Shopping, Start timer, Recipes, Cameras, Close shades, Fans off, Pause music, All media off or a Home Assistant scene or script. Choose Both, Tablet or Phone for each action. The three default actions stay in place.
+- In the Home editor, the arrow for choosing a bar sits beside its name.
+
+**Configuration change** Remove the old `oven` field from Home and each Area. For an existing Oven shortcut, replace `oven_shortcut: true` with the previous oven entity ID as the value of `oven_shortcut`. Remove the shortcut field when unused. The shortcut is independent of Recipes and Timer.
+
+**Installation** This update includes HA Utilities 2.4.27 and restarts Home Assistant once.
+
 ## 0.1.94
 
 **Portal 7.0.31** brings recipe suggestions together and adds barcode entry to Shopping.
