@@ -1,3 +1,12 @@
+## 0.1.96
+
+**Portal 7.0.33** makes the barcode scanner easier to find in Shopping.
+
+- The scanner icon matches the height of the **+ Item** button. The plus sign stays visible on small phones.
+- The button still opens the manual entry form and is announced as “Add item” by screen readers.
+
+**Installation** Upgrading from 0.1.95 refreshes Portal without restarting Home Assistant. Upgrades from earlier versions include the oven configuration changes and restart described below.
+
 ## 0.1.95
 
 **Portal 7.0.32** simplifies recipe editing and finds available Home Connect ovens automatically.
