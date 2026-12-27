@@ -1,3 +1,21 @@
+## 0.1.93
+
+**Portal 7.0.30** simplifies recipe editing and Home controls.
+
+- Assign an oven in Home or Area settings. Recipes and Timer share the selection. Add the Oven shortcut separately if you want it.
+- In Edit recipe, open Step timers, oven and titles to add Bake or Convection to a step. Start cooking asks for confirmation at that step. The oven must already be on and ready for remote start. Skip leaves it untouched. Recipe timers only alert.
+- Open the 3× menu to choose a batch from 3× through 10×. Shopping uses the adjusted quantities.
+- Edit a recipe to change its picture, review nutrition or delete the recipe. Optional details stay collapsed until needed. Saved photos no longer have a label over the picture.
+- View phones and tablets can crop, remove or generate a dish picture. Choosing a local image requires a supported picker. You can also select a picture in your browser.
+- The Clock panel is now called Timer. Home reorder uses a single handle on the right. In the Home editor, Source appears before the aligned section selectors.
+- New Household layouts start with Recipes, Shopping, Timer and Robots. Custom site layouts keep their order.
+
+**Installation** This update includes HA Utilities 2.4.25 and restarts Home Assistant once. Existing saved recipes do not require edits.
+
+**Custom oven layouts** Set the operation sensor in each applicable room’s `oven` field, including Home if needed. To keep an Oven action, also set `oven_shortcut` to true. Remove any oven from the site-wide `timer_action` before updating. That field now accepts only scripts and scenes. An assigned area oven takes precedence over a site action. Every timer starts with automatic stop off.
+
+**Upgrading from before 0.1.92** Review the Home layout instructions below before updating a customized site.
+
 ## 0.1.92
 
 **Portal 7.0.29** groups Home controls into expandable bars.
