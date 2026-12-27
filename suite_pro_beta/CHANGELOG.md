@@ -1,3 +1,14 @@
+## 0.1.94
+
+**Portal 7.0.31** brings recipe suggestions together and adds barcode entry to Shopping.
+
+- Choose **AI Review** in the recipe editor to request a dish photo, nutrition, step timers, oven settings or prep and cook times. Review the suggestions before applying them to your draft, then save the recipe.
+- **Start cooking** starts a saved step timer when you reach that step. Timers only alert. A supported oven can offer a separate power-on prompt. Preheating still requires your confirmation of the oven, mode and temperature.
+- In Shopping, scan a barcode in an updated Android View app and review the item name before adding it. View checks saved household matches first. For an unknown product, it sends the barcode number to Open Food Facts. Camera images stay on the device.
+- The batch-size controls are evenly spaced. Portal dropdowns use a shared menu with subtle dividers.
+
+**Installation** This update includes HA Utilities 2.4.26 and restarts Home Assistant once. Android camera and gallery features require a separate View update. For upgrades from before 0.1.93, review the oven and Home layout changes below.
+
 ## 0.1.93
 
 **Portal 7.0.30** simplifies recipe editing and Home controls.
