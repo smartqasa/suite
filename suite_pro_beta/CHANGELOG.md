@@ -1,3 +1,13 @@
+## 0.1.92
+
+**Portal 7.0.29** groups Home controls into expandable bars.
+
+- The site editor lets you name and reorder bars, add your own, and choose which tiles appear in each one. Empty bars stay hidden.
+- Reorder on Home changes the bar order on this device. Your open bars return when you reopen Home. On phones, opening a bar brings its controls into view.
+- Shopping moves from Actions to Household. Scenes appears under Lighting.
+
+**Before updating** prepare any custom Home layout for the new format. Each entry in `config.layout.home.controls` now needs an `id`, a `name` and an ordered `tiles` list. For example, use `[{"id":"lighting","name":"Lighting","tiles":["light","scenes"]}]`. Move `shopping` from `actions` to a bar's `tiles` list. The previous flat control list cannot load in this release. Omit `controls` to use the default groups.
+
 ## 0.1.91
 
 **Portal 7.0.28** improves layout editing, navigation and recovery after Home Assistant reconnects.
