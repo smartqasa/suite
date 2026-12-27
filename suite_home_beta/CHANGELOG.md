@@ -1,3 +1,12 @@
+## 0.1.91
+
+**Portal 7.0.28** improves layout editing, navigation and recovery after Home Assistant reconnects.
+
+- Moving a hidden Area updates its position in the editor immediately. Showing it again keeps the new order.
+- Layout errors point to the right setting even when an Area name contains punctuation or a field name.
+- Opening Clock from the header keeps your Music screen ready when you return. The Clock shortcut in the dock opens Clock on its own.
+- Portal gives Home Assistant time to finish loading before repairing a stuck page. After the connection returns, the reconnect overlay closes within a minute.
+
 ## 0.1.90
 
 **Portal 7.0.27** opens at `/smartqasa-portal`. A brief connection interruption while loading now triggers a limited automatic retry. Permission errors and invalid layouts still require attention. Saves are never repeated automatically.
