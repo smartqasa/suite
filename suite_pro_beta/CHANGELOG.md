@@ -1,3 +1,11 @@
+## 0.1.77
+
+**Home Control pop-ups stay open while you use them.** In Portal 7.0.26, touching anywhere inside a pop-up restarts the idle countdown. If you hold a button or scroll, the countdown starts when you lift your last finger. Confirmations and the Admin PIN keypad now allow a full minute. Longer timeouts are unchanged.
+
+Unrelated Home Assistant updates leave the pop-up open. If a software update arrives while you’re using a pop-up, Portal waits until it closes before starting the 15-second reload countdown. If a device or group changes while you’re confirming a command, Portal cancels the pending request.
+
+Upgrading from 0.1.75 refreshes Portal without restarting Home Assistant Core.
+
 ## 0.1.75
 
 **Edit scenes from Home Settings.** In SmartQasa Portal 7.0.24, tap a scene on Home or in a room to run it. To change a saved scene, open **More → Home Settings → Scene Edit**. You can edit without Admin Mode if your Home Assistant account can read and control the scene and its devices.
