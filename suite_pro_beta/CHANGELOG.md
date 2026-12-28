@@ -1,3 +1,10 @@
+## 0.1.112
+
+**Portal 7.0.49** smooths the countdown bar on the camera pop-up.
+
+- The bar moves continuously as the timer counts down. Touching the pop-up or receiving another alert for the same camera resets the countdown without interrupting the video.
+- With reduced motion enabled, the bar still updates in steps.
+
 ## 0.1.111
 
 **Portal 7.0.48** fixes the extra outline in **More → Search**.
