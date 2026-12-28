@@ -1,3 +1,11 @@
+## 0.1.106
+
+**Portal 7.0.43** updates the Locks popup and the profile badge on compatible View Kiosk displays.
+
+- **Lock all doors** is the only group action in the Locks popup. You can still lock or unlock each door individually.
+- The profile badge shows the last confirmed match for 30 minutes. An unsuccessful or ambiguous scan leaves the photo and its expiration unchanged. A new confirmed match updates the badge and restarts the timer.
+- The badge clears when the timer expires, the session disconnects or View explicitly clears it.
+
 ## 0.1.105
 
 **Portal 7.0.42** combines recipe oven power and preheating into one confirmation.
