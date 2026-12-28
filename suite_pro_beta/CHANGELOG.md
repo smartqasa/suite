@@ -1,3 +1,11 @@
+## 0.1.108
+
+**Portal 7.0.45** adds a warning before remote oven control.
+
+- Check the oven name, program and temperature before choosing **Preheat remotely**. Recipes include the warning in the existing confirmation.
+- Portal checks the home Wi-Fi configured in compatible View clients. Browsers and View versions without this check show **Can’t verify home Wi-Fi**, even at home.
+- If home Wi-Fi can no longer be verified while a recipe powers the oven on, Portal asks again before heating. Pause, Stop and Turn off remain available without waiting for Wi-Fi verification.
+
 ## 0.1.106
 
 **Portal 7.0.43** updates the Locks popup and the profile badge on compatible View Kiosk displays.
