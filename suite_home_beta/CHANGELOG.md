@@ -1,3 +1,21 @@
+## 0.1.97
+
+**Before updating from 0.1.91**, back up your layout and prepare any custom settings for Portal 7.0.34. This update includes HA Utilities 2.4.27 and restarts Home Assistant once.
+
+1. Check `config.layout.home.controls`. The old flat list cannot load. Omit `controls` to use the defaults, or group tile IDs into named bars such as `[{"id":"lighting","name":"Lighting","tiles":["light","scenes"]}]`. Move the old `shopping` entry from Home `actions` into the Household bar's `tiles` list.
+2. Remove any oven from the site-wide `timer_action`. This setting now accepts only scripts and scenes.
+3. If you customized oven settings, remove `oven` from Home and each Area. To keep an Oven shortcut, set `oven_shortcut` to the operation sensor ID, for example `"oven_shortcut": "sensor.wall_oven_operation_state"`. Remove the field if unused. Recipes and Timer discover supported Home Connect ovens independently.
+
+**What's new since Home Beta 0.1.91**
+
+- Home controls expand in bars. Edit their names and contents in the layout editor. Each display remembers its open bars and local order. Use **Add action** to choose shortcuts for phones, tablets or both. Clock is now called Timer.
+- In Recipes, choose which AI suggestions to request for photos, nutrition, step timers, oven settings and prep or cook times. Review suggestions before applying and saving them. Step timers only alert. Starting heat on a supported oven requires confirmation at the cooking step.
+- Shopping supports barcode scanning in compatible Android View builds. Review the match before adding it. Unknown product lookups send the barcode number to Open Food Facts. Camera images stay on the device.
+- In portrait, the Home or Area name and photo stay together at the top by default. On a phone in landscape they scroll with the panel.
+- Home control labels are smaller. The Shopping scanner has a clearer icon and more space beside **+ Item**.
+- In Recipes, **Select all** checks or clears all available AI Review options. Generating a review and reading an imported photo now show progress.
+- Voice follow-ups allow ten seconds to detect speech and up to fifteen seconds from the first speech signal. A short audio buffer helps preserve the opening syllable. Home Assistant or the speech provider can still finish a request sooner. Native voice in View requires the matching Android update.
+
 ## 0.1.91
 
 **Portal 7.0.28** improves layout editing, navigation and recovery after Home Assistant reconnects.
