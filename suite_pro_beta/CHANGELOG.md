@@ -1,3 +1,11 @@
+## 0.1.103
+
+**Portal 7.0.40** fixes visitor camera alerts and recipe oven prompts.
+
+- The camera popup opens without a gold mark under the close button. Keyboard focus remains visible when you tab to a control.
+- When a compatible oven is off and remote operation is available, choose **Turn on oven**. Portal waits for the oven to report ready before offering **Start preheating**. Turning on power alone does not request heat.
+- When the oven cannot proceed, the popup explains why. **Check again** checks the latest status without sending an oven command. **Skip** leaves appliance settings alone.
+
 ## 0.1.99
 
 **Portal 7.0.36 and HA Utilities 2.4.28** use one Categories list for each recipe.
