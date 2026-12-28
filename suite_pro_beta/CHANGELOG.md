@@ -1,3 +1,11 @@
+## 0.1.109
+
+**Portal 7.0.46** updates the profile photo over the Home and area pictures.
+
+- View Phone shows the signed-in account’s linked Home Assistant person photo or account initial. The phone avatar does not use the camera or the tablet’s photo timeout.
+- View Kiosk shows a smaller circle without the white border. The last confirmed match keeps its original deadline after a brief interruption when a compatible View client reconnects and verifies the same sensor.
+- Portal rechecks a recognition timestamp up to two seconds ahead of the tablet clock when it becomes current.
+
 ## 0.1.108
 
 **Portal 7.0.45** adds a warning before remote oven control.
