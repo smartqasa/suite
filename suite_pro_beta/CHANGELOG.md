@@ -1,3 +1,13 @@
+## 0.1.99
+
+**Portal 7.0.36 and HA Utilities 2.4.28** use one Categories list for each recipe.
+
+- Below the recipe name, servings and time, choose **+ Add** to pick categories or enter new ones. Select a category to remove it from that recipe.
+- In the library, select **Categories** to filter recipes. **Uncategorized** finds recipes without a category. **Clear categories** keeps search and Favorites active.
+- Search, recipe imports and the assistant all use the same categories.
+
+**Before updating** This Beta requires a Home Assistant restart and a categories-only recipe book. If you have saved recipes, back up your book and arrange a one-time conversion before using the new version. The app does not convert the old two-field format. Existing collections in that format also require conversion before import.
+
 ## 0.1.98
 
 **Portal 7.0.35** updates thermostat controls, Sound tiles and Home.

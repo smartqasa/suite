@@ -1,6 +1,6 @@
 name: Suite Home Beta
 slug: suite_home_beta
-version: 0.1.98
+version: 0.1.99
 description: Preview Suite Home with local controls, schedules and owner alerts. Home
   Assistant manages backups and history.
 url: https://github.com/smartqasa/suite
