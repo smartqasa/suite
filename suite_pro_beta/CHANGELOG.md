@@ -1,3 +1,14 @@
+## 0.1.97
+
+**Portal 7.0.34** improves phone layouts, Recipes and voice follow-ups.
+
+- In portrait, the Home or Area name and photo stay together at the top by default. On a phone in landscape they scroll with the panel.
+- Home control labels are smaller. The Shopping scanner has a clearer icon and more space beside **+ Item**.
+- In Recipes, **Select all** checks or clears all available AI Review options. Generating a review and reading an imported photo now show progress.
+- Voice follow-ups allow ten seconds to detect speech and up to fifteen seconds from the first speech signal. A short audio buffer helps preserve the opening syllable. Home Assistant or the speech provider can still finish a request sooner. Native voice in View requires the matching Android update.
+
+**Installation** Upgrading from 0.1.96 refreshes Portal without a Home Assistant restart. For earlier versions, review the configuration and installation notes below.
+
 ## 0.1.96
 
 **Portal 7.0.33** makes the barcode scanner easier to find in Shopping.
