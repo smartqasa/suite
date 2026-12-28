@@ -1,3 +1,11 @@
+## 0.1.105
+
+**Portal 7.0.42** combines recipe oven power and preheating into one confirmation.
+
+- Check the oven, mode and temperature, then choose **Start preheating** once. If needed, Portal turns on the oven, waits for it to report ready and checks that it supports the exact recipe temperature before requesting heat.
+- A spinner shows progress while Portal waits for the oven, checks the settings and requests preheating. **Cancel** is available until the heat command is sent. Canceling does not switch off power.
+- **Skip** leaves the oven untouched. **Check again** reads its status without sending a command.
+
 ## 0.1.103
 
 **Portal 7.0.40** fixes visitor camera alerts and recipe oven prompts.
