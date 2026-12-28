@@ -1,3 +1,9 @@
+## 0.1.111
+
+**Portal 7.0.48** fixes the extra outline in **More → Search**.
+
+- The rounded search field highlights while you type or use the keyboard. The square outline around the text is gone.
+
 ## 0.1.110
 
 **Portal 7.0.47** adjusts the profile photo in Home and area headers.

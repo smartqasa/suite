@@ -1,3 +1,10 @@
+## 0.1.111
+
+**Portal 7.0.48** fixes the extra outline in **More → Search**.
+
+- The rounded search field highlights while you type or use the keyboard. The square outline around the text is gone.
+- On View Phone, Home and area headers show the signed-in user’s linked profile photo or initial. It appears beside the title when there is no area photo.
+
 ## 0.1.108
 
 **Portal 7.0.45** adds a warning before remote oven control.
