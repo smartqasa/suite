@@ -1,3 +1,13 @@
+## 0.1.98
+
+**Portal 7.0.35** updates thermostat controls, Sound tiles and Home.
+
+- In Heat/Cool, the heating and cooling targets can meet. Keep raising Heat to raise both targets together, or keep lowering Cool to lower both. Lowering Heat or raising Cool separates them again. The thermostat may enforce its own minimum gap.
+- Each Sound tile shows the confirmed group size under its playback status, including when paused or playing TV audio. A line-in source does not add to the speaker count. Volume and mute still control the individual speaker.
+- Collapsed Home control bars show status text in lowercase. Category names keep their original capitalization.
+
+**Installation** Upgrading from 0.1.97 refreshes Portal without a Home Assistant restart. For older versions, review the layout and oven configuration notes below.
+
 ## 0.1.97
 
 **Portal 7.0.34** improves phone layouts, Recipes and voice follow-ups.
