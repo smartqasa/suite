@@ -1,3 +1,10 @@
+## 0.1.110
+
+**Portal 7.0.47** adjusts the profile photo in Home and area headers.
+
+- Avatars measure 50 pixels on View Phone and 70 pixels on View Kiosk. A soft shadow adapts to the light or dark theme.
+- Where the area photo is missing or hidden, the avatar sits at the right edge of the header, vertically centered with the area name. Where a photo is shown, the avatar stays over it.
+
 ## 0.1.109
 
 **Portal 7.0.46** updates the profile photo over the Home and area pictures.
