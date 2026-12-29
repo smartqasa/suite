@@ -1,3 +1,9 @@
+## 0.1.117
+
+**Portal 7.0.54** adds **Find My Phone** under **More**. With one View phone, tap to ring it at maximum alarm volume. With several phones, choose which one to ring. Unavailable phones are disabled.
+
+Tablet avatars now measure 65px, down from 70px. Phone avatars remain 50px.
+
 ## 0.1.116
 
 **Portal 7.0.53** gives Actions and Controls matching space above and below each heading on Home. Both use 12px margins on tablets and 8px on phones. Reorder and Expand all or Collapse all keep their full touch targets.
