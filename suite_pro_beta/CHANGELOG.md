@@ -1,3 +1,9 @@
+## 0.1.121
+
+**HA Utilities 2.4.29** expands authenticated MCP Device Control for the kitchen, shopping lists, recipes, music, speaker groups, floor thermostats, pool heat and laundry. Existing SmartQasa tool names and arguments are preserved.
+
+Oven power and heating require an owner grant and independent approval on a registered personal iPhone. Pool adjustments require owner grants. Timer, queue transfer and laundry alert availability depend on verified site configuration. Review existing Assist device exposure separately. Refresh connected clients after installation.
+
 ## 0.1.120
 
 **Portal 7.0.57** keeps the tablet greeting visible wherever it fits, even without an avatar. A face match adds the person's first name and avatar. When the profile expires, the time-of-day greeting stays in place.
