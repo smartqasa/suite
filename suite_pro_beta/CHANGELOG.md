@@ -1,3 +1,7 @@
+## 0.1.116
+
+**Portal 7.0.53** gives Actions and Controls matching space above and below each heading on Home. Both use 12px margins on tablets and 8px on phones. Reorder and Expand all or Collapse all keep their full touch targets.
+
 ## 0.1.115
 
 **Portal 7.0.52** uses 12px between tiles on tablets and 8px on phones. The spacing stays the same when you rotate the display.
