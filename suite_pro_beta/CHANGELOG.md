@@ -1,3 +1,7 @@
+## 0.1.122
+
+**Portal 7.0.58** shows a tablet greeting only for a recognized person. The words appear from left to right, then the avatar fades in. Both remain until the match expires or clears. Phones continue to greet the signed-in user.
+
 ## 0.1.121
 
 **HA Utilities 2.4.29** expands authenticated MCP Device Control for the kitchen, shopping lists, recipes, music, speaker groups, floor thermostats, pool heat and laundry. Existing SmartQasa tool names and arguments are preserved.
