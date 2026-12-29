@@ -1,3 +1,11 @@
+## 0.1.115
+
+**Portal 7.0.52** uses 12px between tiles on tablets and 8px on phones. The spacing stays the same when you rotate the display.
+
+- Home actions, expanded and collapsed control bars, Area scenes, shortcuts and device cards share the same spacing.
+- Music keeps the speaker selector and player controls at the top of the card.
+- On supported Android phones, the wallpaper extends behind the display cutout while controls remain clear of it.
+
 ## 0.1.112
 
 **Portal 7.0.49** smooths the countdown bar on the camera pop-up.
