@@ -1,3 +1,9 @@
+## 0.1.119
+
+**Portal 7.0.56** uses each device's clock for greetings. Phones keep the signed-in user's greeting visible. Shared View tablets without recognition show a greeting without a name. A recognized person gets a brief personal greeting beside their avatar.
+
+Choose **Greeting** under **Site settings → Panel defaults → Header settings** for tablets, phones, both or neither. Without an area photo, the greeting appears only when it fits. Avatars require a linked Home Assistant person.
+
 ## 0.1.118
 
 **Portal 7.0.55** briefly greets a recognized person by first name beside the tablet avatar. The greeting follows the site phase and switches from morning to afternoon at local noon during Day. Night uses “Hello”.
