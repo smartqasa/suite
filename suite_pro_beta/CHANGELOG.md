@@ -1,3 +1,9 @@
+## 0.1.118
+
+**Portal 7.0.55** briefly greets a recognized person by first name beside the tablet avatar. The greeting follows the site phase and switches from morning to afternoon at local noon during Day. Night uses “Hello”.
+
+A new profile or the first fresh match after the screensaver shows the greeting. Repeat scans keep the avatar up without repeating the greeting.
+
 ## 0.1.117
 
 **Portal 7.0.54** adds **Find My Phone** under **More**. With one View phone, tap to ring it at maximum alarm volume. With several phones, choose which one to ring. Unavailable phones are disabled.
