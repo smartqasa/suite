@@ -1,3 +1,7 @@
+## 0.1.120
+
+**Portal 7.0.57** keeps the tablet greeting visible wherever it fits, even without an avatar. A face match adds the person's first name and avatar. When the profile expires, the time-of-day greeting stays in place.
+
 ## 0.1.119
 
 **Portal 7.0.56** uses each device's clock for greetings. Phones keep the signed-in user's greeting visible. Shared View tablets without recognition show a greeting without a name. A recognized person gets a brief personal greeting beside their avatar.
