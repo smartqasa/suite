@@ -1,3 +1,20 @@
+## 0.1.115
+
+**Before updating from 0.1.91**, back up Home Assistant, including your Portal layout and recipe book. This release includes HA Utilities 2.4.28 and restarts Home Assistant during the upgrade.
+
+- **Saved recipes** now use a single Categories list. If your recipe book or an imported collection has a separate `tags` field, convert it before updating. Merge the tags into each recipe’s `categories` list and remove the `tags` field. Suite cannot read or automatically convert the old format.
+- **Custom Home controls** now use named bars. If `config.layout.home.controls` is a flat list, remove that setting to use the defaults or replace it with groups. For example, `[{"id":"lighting","name":"Lighting","tiles":["light","scenes"]}]` creates one bar.
+- **Custom oven settings** have moved. Remove oven assignments from `timer_action`, which now accepts scripts or scenes. Remove the old `oven` field from Home and each Area. To keep an Oven shortcut, set `oven_shortcut` to the oven’s operation sensor ID instead of `true`. Remove the shortcut field if unused.
+
+**What’s new in Portal 7.0.52**
+
+- Expand and reorder Home control bars on each display. Choose which actions appear on phones, tablets or both.
+- Tiles have 12px gaps on tablets and 8px gaps on phones, in portrait and landscape.
+- Music puts the full-width speaker selector at the top of the player. On phones, use it to manage the group. Sound tiles show the confirmed speaker count.
+- Recipes and Timer discover supported ovens automatically. Review the oven, program and temperature before starting heat. Portal asks for confirmation when heating remotely.
+- Shopping supports barcode scanning in compatible Android View apps. Review the match before adding an item.
+- The camera alert countdown runs smoothly and resets when you touch the alert or receive another alert for that camera.
+
 ## 0.1.91
 
 **Portal 7.0.28** improves layout editing, navigation and recovery after Home Assistant reconnects.
