@@ -1,3 +1,11 @@
+## 0.1.123
+
+**Portal 7.0.59 and HA Utilities 2.4.30** add source details to Activity and its Home preview. Locks, garage doors and site modes can show a verified account, View device, automation or script. Supported locks can report manual operation. Location changes can show which integration reported them.
+
+Choose **Site Phase** in **Manage activity** to include phase changes and see when the schedule ran them. Existing selections and camera postings stay unchanged.
+
+Shopping now offers **Wine & Spirits** before **Other** in Portal and in the shopping tools. Existing items keep their categories.
+
 ## 0.1.122
 
 **Portal 7.0.58** shows a tablet greeting only for a recognized person. The words appear from left to right, then the avatar fades in. Both remain until the match expires or clears. Phones continue to greet the signed-in user.
