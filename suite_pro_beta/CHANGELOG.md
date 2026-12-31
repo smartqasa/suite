@@ -1,3 +1,11 @@
+## 0.1.129
+
+After this version has started successfully, you can remove Suite Pro from **Settings → Apps → Suite Pro Beta → Uninstall**. HA Utilities 2.4.34 removes unchanged Suite software and keeps your layouts, photos, automations and edited files. If Home Assistant Core was stopped during removal, confirm **Finish removing SmartQasa Suite** in **Settings → Repairs**.
+
+New installations enable **Start on boot** after the first successful start. **Auto-update** defaults to off. Upgrades keep your choices.
+
+**Portal 7.0.65** adds separate light and dark tints for each illustrated wallpaper. Open **More → Home Settings → Background** and choose **Panel** or **Screensaver**. Each keeps its own settings. **Reset tint** restores the defaults for the selected wallpaper.
+
 ## 0.1.128
 
 **Portal 7.0.64** removes the background and blur behind Home and area names in light and dark modes. Still and animated wallpapers now show through the heading. When the heading is pinned, tiles scroll below the name and photo.

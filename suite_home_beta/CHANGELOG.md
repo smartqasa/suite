@@ -1,3 +1,11 @@
+## 0.1.129
+
+After this version has started successfully, you can remove Suite Home from **Settings → Apps → Suite Home Beta → Uninstall**. HA Utilities 2.4.34 removes unchanged Suite software and keeps your layouts, photos, automations and edited files. If Home Assistant Core was stopped during removal, confirm **Finish removing SmartQasa Suite** in **Settings → Repairs**.
+
+New installations enable **Start on boot** after the first successful start. **Auto-update** defaults to off. Upgrades keep your choices.
+
+**Portal 7.0.65** adds animated backgrounds and separate light and dark tints for each illustrated wallpaper. Open **More → Home Settings → Background** to adjust them. You can also press and hold a Home control bar to reorder it, and tap an Activity entry to see details and any confirmed source.
+
 ## 0.1.115
 
 **Portal 7.0.52** uses 12px between tiles on tablets and 8px on phones. The spacing stays the same when you rotate the display.
