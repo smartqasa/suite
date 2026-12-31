@@ -1,3 +1,11 @@
+## 0.1.125
+
+**Portal 7.0.61** shows the latest Activity event and its time on Home, with a date for earlier days. Tap a row in Activity to see the device, action, exact time and any verified source. Expanded details now have consistent shading in light and dark modes across Activity, Policies, Phase Schedule, Oven, Recipes, Layout Editor and Music.
+
+**HA Utilities 2.4.32** helps Activity ignore state reports caused by a Home Assistant restart while retaining verified actions. For supported View tablet lock commands, Activity can show the last person recognized on that tablet and the recognition time when permissions allow. Recognition alone does not establish who used the tablet.
+
+To reorder Home controls, press and hold a control bar, drag the bars into place and tap **Done**.
+
 ## 0.1.124
 
 **Portal 7.0.60** uses the parent device's area when a Home Assistant child device has no area of its own. Explicit area assignments still take priority. Supported cameras can use shared pan, tilt and zoom controls, and locks can use battery readings from their parent device.
