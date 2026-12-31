@@ -1,3 +1,9 @@
+## 0.1.127
+
+**Portal 7.0.63** keeps animated backgrounds moving when a display cannot report its power source, including Chrome on a local HTTP connection. A battery report pauses animation. Your saved Panel and Screensaver choices and accessibility preferences stay in effect.
+
+Home Assistant administrators can now select **More → Administration → Maintenance → Refresh all browsers**. Confirm once to refresh all Portal displays at the site. Each display gets a 15-second countdown and waits for open dialogs to close.
+
 ## 0.1.126
 
 **Portal 7.0.62 and HA Utilities 2.4.33** let you animate the panel and screensaver independently in light and dark modes. For a still panel and moving screensaver, open **More → Home Settings → Background**, leave **Animate** off on **Panel**, turn it on for an illustrated **Screensaver** background and tap **Save**.
