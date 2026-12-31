@@ -1,3 +1,7 @@
+## 0.1.130
+
+In light mode, **Portal 7.0.66** gives the menu rows in **More** and the buttons in **Administration** the same warm gray as **Activity** details. Search and editor fields also stand out against the off-white background. Read-only status rows stay transparent.
+
 ## 0.1.129
 
 After this version has started successfully, you can remove Suite Pro from **Settings → Apps → Suite Pro Beta → Uninstall**. HA Utilities 2.4.34 removes unchanged Suite software and keeps your layouts, photos, automations and edited files. If Home Assistant Core was stopped during removal, confirm **Finish removing SmartQasa Suite** in **Settings → Repairs**.
