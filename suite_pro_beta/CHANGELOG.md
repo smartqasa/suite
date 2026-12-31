@@ -1,3 +1,11 @@
+## 0.1.124
+
+**Portal 7.0.60** uses the parent device's area when a Home Assistant child device has no area of its own. Explicit area assignments still take priority. Supported cameras can use shared pan, tilt and zoom controls, and locks can use battery readings from their parent device.
+
+**HA Utilities 2.4.31** matches Z-Wave lock activity to the correct node and endpoint. Oven controls stay tied to the verified appliance so one oven cavity cannot control another.
+
+Automated release tests now verify that Suite installs, updates and repairs itself with Home Assistant's reduced app permissions on both AMD64 and ARM64.
+
 ## 0.1.123
 
 **Portal 7.0.59 and HA Utilities 2.4.30** add source details to Activity and its Home preview. Locks, garage doors and site modes can show a verified account, View device, automation or script. Supported locks can report manual operation. Location changes can show which integration reported them.
