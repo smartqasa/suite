@@ -1,3 +1,11 @@
+## 0.1.126
+
+**Portal 7.0.62 and HA Utilities 2.4.33** let you animate the panel and screensaver independently in light and dark modes. For a still panel and moving screensaver, open **More → Home Settings → Background**, leave **Animate** off on **Panel**, turn it on for an illustrated **Screensaver** background and tap **Save**.
+
+Celebration adds fireworks and rippling reflections. Holiday, previously called Christmas, adds drifting snow, soft tree lights and a subtle twinkle to the star. Coast adds rolling surf and swaying palm fronds. Pines adds mist and lake reflections. Skyline brings the water and city lights to life.
+
+Animation starts off. It pauses on battery power and resumes when the display reports external power. Existing background choices stay in place.
+
 ## 0.1.125
 
 **Portal 7.0.61** shows the latest Activity event and its time on Home, with a date for earlier days. Tap a row in Activity to see the device, action, exact time and any verified source. Expanded details now have consistent shading in light and dark modes across Activity, Policies, Phase Schedule, Oven, Recipes, Layout Editor and Music.
