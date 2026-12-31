@@ -1,3 +1,7 @@
+## 0.1.128
+
+**Portal 7.0.64** removes the background and blur behind Home and area names in light and dark modes. Still and animated wallpapers now show through the heading. When the heading is pinned, tiles scroll below the name and photo.
+
 ## 0.1.127
 
 **Portal 7.0.63** keeps animated backgrounds moving when a display cannot report its power source, including Chrome on a local HTTP connection. A battery report pauses animation. Your saved Panel and Screensaver choices and accessibility preferences stay in effect.
