@@ -1,6 +1,6 @@
 name: Suite Pro Beta
 slug: suite_pro_beta
-version: 0.1.134
+version: 0.1.135
 description: Test the full Suite Pro candidate with managed services and site policies.
 url: https://github.com/smartqasa/suite
 image: ghcr.io/smartqasa/suite-pro
