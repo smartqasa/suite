@@ -1,3 +1,7 @@
+## 0.1.131
+
+**Portal 7.0.67** makes the bottom dock easier to see. Light mode uses darker, slightly thicker icons. A soft gradient helps the icons stand out against illustrated wallpapers in both themes. The Default background stays clear.
+
 ## 0.1.130
 
 In light mode, **Portal 7.0.66** gives the menu rows in **More** and the buttons in **Administration** the same warm gray as **Activity** details. Search and editor fields also stand out against the off-white background. Read-only status rows stay transparent.
